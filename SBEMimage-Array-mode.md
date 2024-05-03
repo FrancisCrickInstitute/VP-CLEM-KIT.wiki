@@ -1,5 +1,9 @@
 # SBEMimage Array mode
 
+General SBEMimage information and documentation can be found here:
+* https://github.com/SBEMimage/SBEMimage/
+* https://sbemimage.readthedocs.io/
+
 MASS data can be imported in SBEMimage, in the Array tab.
 
 Key sections are annotated and referred to below.

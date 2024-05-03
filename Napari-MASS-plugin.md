@@ -1,0 +1,50 @@
+# Napari MASS plugin
+
+The Microscopy Array Section Setup (MASS) napari plugin, source code and installation notes can be found on github:
+https://github.com/FrancisCrickInstitute/napari-mass
+
+After installation, a Plugin can be found in the Plugins menu called:
+**Microscopy Array Section Setup (napari-mass)**
+
+When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
+
+![napari MASS layout](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/8335155a-a2eb-4af7-b615-cb15dfd6b904)
+
+## Project tab
+
+When opening, first the project file needs to be selected. This can either be a new project, or an existing one, which will store information like which images to use and other parameters. To select the project file select the […] button to the right of ‘Filename’.
+After selecting a project file, other parameters can be set, and then the ‘Initialise project’ button to enable the next tab.
+
+![MASS plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/d184d95d-25f1-4ed0-ab9d-47d9567222ce)
+
+## Input tab
+
+On the Input tab, the desired layers can be set, normally removing any undesired layers. The source images can be selected next using the controls, or alternatively drag & dropped into the main napari view. When using a single layered image, only ‘Source’ needs to be set. Next the layers can be initialised by selecting the ‘Initialise layers’ button.
+This will load the image(s) and any existing annotation data, display the layers in the main viewer, and enable the relevant layer tabs.
+
+![MASS plugin input](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/c9c180c9-87ec-4bda-b407-071d69e939d4)
+
+## Layer tabs
+
+Each layer tab has control relevant to the corresponding layer. For layer operations such as adding, removing and modifying shapes please see general napari user manual.
+https://napari.org/stable/tutorials/fundamentals/viewer.html
+
+![MASS plugin sample](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/b7653897-17d4-41f3-b382-7b51f1b6913a)
+
+For the sample layer, sections can be copied as follows:
+* Select one of the shape modification modes:
+![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
+* Select a shape
+* Select the ‘Copy’ button
+* Click on the view at the desired (centre) position
+* A copy of the selected shape will be created
+
+To populate the template view at the bottom right, select the desired layer first (e.g. Sample), then select the ‘Populate’ button at the bottom.
+This will populate the template view with the image data based on annotated shapes of the selected layer.
+Now the desired layer for template annotation needs to be selected (e.g. Rois), and shapes can be drawn in the template view in the same way as in the main view. To add a polygon shape, select the create polygon mode:
+![napari create shape mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/4b6a1b56-4aa6-400d-8757-80d8ef0e5949)
+
+Then click to add polygon edges, finally pressing Escape to exit polygon creation.
+
+When done annotating template shapes, while the same layer is selected (e.g. Rois), the bottom ‘Propagate’ button can be selected to propagate the template annotation(s) to all the sections.
+The output data is automatically stored in the folder/file that was selected on the ‘Project’ tab. (e.g. /mass/data.mass.json). This is the file that can be imported into e.g. SBEMimage.

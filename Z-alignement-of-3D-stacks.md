@@ -20,11 +20,11 @@ Before, performing the alignment manually, the first attempt should be to feed t
 
 2- Open or drag the folder in FIJI and open it selecting "use as virtual stack"
 
-<img src="./Images/import_vstack.png" alt="Set display range" width="400"/>
+<img width="400" alt="import_vstack" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/668a0ca1-c878-4af8-a013-debdecdf172d">
 
 3- If needed, crop the ROI, by selecting a square in FIJI and pressing command+shift+X
 
-<img src="./Images/ex_fullROI_WF.png" alt="Set display range" width="400"/>
+<img width="400" alt="ex_fullROI_WF" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/3d3560ea-95ac-489d-8da4-0f89f23578bb">
 
 ### Stackreg
 
@@ -67,7 +67,7 @@ To work with TrakEM2 the image stack has to be in a separate folder.
 
 5. Import the stack: right click on the black area, select Import --> Import stack
 
-<img src="./Images/trakem2_import.png" alt="Set display range" width="400"/>
+<img width="400" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
 
 ### Automatic alignment with TrakEM2
 
@@ -85,7 +85,7 @@ If after this proces, some slices are not well aligned, we have to transform the
 
 2. On "Patches" mode, untick the chain incon to unlink this image from the other in the stack (always do this for the sections being transformed)
 
-<img src="./Images/trakem2_link.png" alt="Set display range" width="400"/>
+<img width="400" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
 3. Right click on image 
 
@@ -93,7 +93,7 @@ If after this proces, some slices are not well aligned, we have to transform the
     - Use the central line to rotate and simply drag the image by clicking in the outside to move it. You can scale it by clicking on the external yellow box and transforming it
     - Once the transformation is completed, press enter or "Apply transform".
 
-<img src="./Images/trakem2_transform.png" alt="Set display range" width="400"/>
+<img width="400" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 
 5. In the layer mode, on the left bar, where the sections are, right click on the section and select the reference image as the red channel and play with the transparencies (you can choose any image to have as reference)
     - Note that the moving image is the green, and the red is the reference, you can use any as a reference

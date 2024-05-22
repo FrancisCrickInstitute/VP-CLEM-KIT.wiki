@@ -84,7 +84,4 @@ Open the notebook manager by typing `jupyter lab` on the terminal/console. Navig
 
 To run the notebook, run the cells one by one by cliking on the buttom play, or "shift+enter" keys. When a small gui appears, interact with it as explained in the notebook. Keep in mind that the images are saved in the folder where is the localizations file.
 
-#### Important disclaimer:
-It can happen that the output from the cells a
-
 Alternatively, the functionalities provided by Picasso can also be used, as explained in https://picassosr.readthedocs.io/ in the sections "filter" and "render".

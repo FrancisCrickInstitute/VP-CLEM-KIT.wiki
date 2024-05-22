@@ -17,7 +17,9 @@ To have enough contrast in the overlayed images, we need comparable contrast in 
 1.	Open the folder as virtual stack as explained in the Z-alignement
 2.	Click on Image --> Adjust --> Brightness/Contrast and set the right contrast (typically bringing max to 0.5, but may change for different measurements)
     - Make sure the brightest pixel of interest is not salurated (i.e. is bellow the maximum value)
-<img src="./Images/fiji_maxvalue.png" alt="Set display range" width="400"/>
+
+<img width="400" alt="fiji_maxvalue" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/c6a98624-7821-4590-b5a1-a31ac09c60b8">
+
 3.	Set image to 8 bit by clicking Image --> Type --> 8-bit.
     - If there is need of more bit depth, then, it can be set to 16-bit. We usually keep the WF image at 16 bits to refine the contrast better and because it has a smaller number of pixels and is therefore lighter.
 4.	Duplicate and create new stack
@@ -31,14 +33,14 @@ At this point, we can we can improve the SR image with a simple background subst
     - Click on Analize --> Measure 
     - Store the Mean value (in this case 17.3)
 
-<img src="./Images/mean_background.png" alt="Example measurement background" width="400"/>
+<img width="400" alt="mean_background" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/2d93ee28-1b3a-45f0-a6ea-139a90a440a8">
 
 2. Subtract the maximum value of the ring around the dust in the camera using processing subtract
     - Click on Process --> Math --> Subtract
     - Subtract 17.3 (in the example)
     - Note that subtraction of higher values may result in loss of relevant signal
 
-<img src="./Images/fiji_background_substracted.png" alt="Filtered image" width="400"/>
+<img width="400" alt="fiji_background_substracted" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/6aaa7650-6da5-4837-843c-2901cdf2e92d">
 
 ## Transform images with landmarks in BigWarp
 
@@ -72,7 +74,7 @@ BigWarp need all the functionalities of the mouse, therefore it is convenient to
 7. Having selected the EM image, press **T** and **F** keys to transform and overlay the image
 8. If the overlay is satisfactory, export the image in File --> "Export moving image" and select Target resolution. This will generate a new image ready to be ovelap with the EM 
 
-<img src="./Images/bigwarp_export.png" alt="Export image in BigWarp" width="300"/>
+<img width="300" alt="bigwarp_export" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/02594ea6-de72-43c7-9860-d7b6a1563421">
 
 9. Save the image
 10. If the overlay is not satisfactory, repeat the process, add or subtract landmarks until a proper overlay is found

@@ -1,0 +1,90 @@
+# Installing Python 
+
+The basic requirement for this pipeline is to have Python installed in the computer. One option is to install a package manager that will install python for us. One of the best and fastest current package manager is Mamba: https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html. Nevertheless other ways to install python can be used if desired.
+
+To install pyhton from scratch, read the part "how to install Mamba", or follow the instructions in https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer.
+
+Once installed, the command prompt will display the word (base) in front of every prompt, indicating that the environment by default is the base environment, containing the basic libraries to work with Python and is not meant for coding. Python and Mamba allow creating environments, which are isolated "coding" spaces that enable the installation of more advanced libraries. These environments allow you to start afresh without affecting fundamental components if something goes wrong.
+
+# Super-resolution imaging (SR) reconstruction
+
+Requirements: Picasso, Nanopyx libraries and Python > 3.10
+
+To perform the localization and reconstruction of the blinking fluorophores measured, the libraries Picasso and Nanopyx will be used. First, create a new environment and install the libraries to be used in this section.
+
+1. Open the console/terminal and create a new conda environment: `mamba create --name localize_render python=3.10`
+2. Activate the environment: `mamba activate localize_render`
+3. Install Picasso package using: `pip install picassosr`
+4. Install Nanopyx package using: `pip install nanopyx[jupyter]`
+
+### Parameter selection and localization
+
+Activate the correct environment with `conda activate localize_render` and run `picasso localize`. An empty window will open with an option pannel. Open the measurement to analyze by clicking on File --> Open movie. To select the localization parameters, click on Analize --> Parameters. 
+
+To check the goodness of the parameters, enable "Preview". 
+
+<img src="./Images/picasso_params.png" alt="Example of localization parameters" width="300"/>
+
+The important parameters to change are
+
+- **Box side length**: the size of the box used to fit any spot found. A good practice is to have a box size > 3 times the typical size of the  spots. For instance, for a pixel size of 65nm with a PSF of around 200nm of full width at half maximum, a box size of 21 pixels is a safe choice.
+- **Min. Net Gradient**: This is the minimum gradient for a spot to be considered. A good typical value for the samples tried so far oscillates between 900 and 2000.
+
+In this example, the fitting method is set to "MLE, integrated Gaussian", which has proven efficient in these images. Similarly, to have the correct photon values of the detected spots, input the correct camera parameters in the section "Photon Conversion". The parameters under the category "Photon conversion" are determined by the camera.
+
+Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
+
+#### Undrift the localizations
+
+If the file needs to be drift corrected, close Picasso localize and open Picasso: Render by typing `picasso render`. Open the localization file (it is a **.hdf5** file) and select Postprocess > Undrift by RCC. For more details on this process, read https://picassosr.readthedocs.io/en/latest/render.html#drift-correction 
+
+### Batch process measurements
+
+The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
+
+To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all *.ome.tif files in the folder. If the files have consecutive names (e.g., File.ome.tif, File_1.ome.tif, File_2.ome.tif), they will be treated as one. For instance, the following command will analyze all the Files within the folder /path-to-folder/storm_1/ with the following selected parameters (the unmentioned parameters are set to default values): 
+
+- method "integrated gaussian" (mle)
+- gradient 1000
+- Baseline 100
+- Sensitivity 0.458
+- Quantum Efficiency 0.82
+- Box length 27 pixels
+- Pixel Size 65nm
+
+```
+python -m picasso localize /path-to-folder/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+```
+
+This command will analyse the files in the folder and save the localization files with and without drift correction.
+
+#### Bash scripts
+
+To run several folders in a row, one option is to create a bash script.
+
+1- Create a bash file **bash.sh** (the name is not important, but the extensino has to be ***.sh**)
+
+2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
+
+```
+conda activate localize_render
+
+python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+
+python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+```
+
+3- In the folder of the file, run `chmod u+x bash.sh` to set it as executable 
+
+4- Run `./bash.sh`, and the terminal will run one by one the commands on the file
+
+### Filter localizations and render images
+
+Open the notebook manager by typing `jupyter lab` on the terminal/console. Navigate to the notebook filter_render.ipynb and open it. 
+
+To run the notebook, run the cells one by one by cliking on the buttom play, or "shift+enter" keys. When a small gui appears, interact with it as explained in the notebook. Keep in mind that the images are saved in the folder where is the localizations file.
+
+#### Important disclaimer:
+It can happen that the output from the cells a
+
+Alternatively, the functionalities provided by Picasso can also be used, as explained in https://picassosr.readthedocs.io/ in the sections "filter" and "render".

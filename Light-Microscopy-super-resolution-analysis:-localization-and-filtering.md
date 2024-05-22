@@ -23,7 +23,7 @@ Activate the correct environment with `conda activate localize_render` and run `
 
 To check the goodness of the parameters, enable "Preview". 
 
-<img src="Images/picasso_params.png" alt="Example of localization parameters" width="300"/>
+<img width="300" alt="picasso_params" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/51c80659-9882-48ec-b7b7-a30a0c956be1">
 
 The important parameters to change are
 

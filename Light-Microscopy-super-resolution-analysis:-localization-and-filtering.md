@@ -16,7 +16,8 @@ To perform the localization and reconstruction of the blinking fluorophores meas
 2. Activate the environment: `mamba activate localize_render`
 3. Install Picasso package using: `pip install picassosr`
 4. Install Nanopyx package using: `pip install nanopyx[jupyter]`
-    - If you are using zsh, please type `pip install "nanopyx[jupyter]"` 
+    - Tip: If you are using zsh and 4. did not work, please type `pip install "nanopyx[jupyter]"`
+    - If this did not work again, type `pip install nanopyx` and `pip install jupyter`
 
 ### Parameter selection and localization
 

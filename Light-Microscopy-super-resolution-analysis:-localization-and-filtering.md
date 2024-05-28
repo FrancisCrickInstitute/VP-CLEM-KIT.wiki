@@ -19,7 +19,7 @@ To perform the localization and reconstruction of the blinking fluorophores meas
 
 ### Parameter selection and localization
 
-Activate the correct environment with `conda activate localize_render` and run `picasso localize`. An empty window will open with an option pannel. Open the measurement to analyze by clicking on File --> Open movie. To select the localization parameters, click on Analize --> Parameters. 
+Activate the correct environment with `mamba activate localize_render` and run `picasso localize`. An empty window will open with an option pannel. Open the measurement to analyze by clicking on File --> Open movie. To select the localization parameters, click on Analize --> Parameters. 
 
 To check the goodness of the parameters, enable "Preview". 
 

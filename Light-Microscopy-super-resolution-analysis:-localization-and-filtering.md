@@ -37,13 +37,17 @@ The important parameters to change are
 
 In this example, the fitting method is set to "MLE, integrated Gaussian", which has proven efficient in these images. Similarly, to have the correct photon values of the detected spots, input the correct camera parameters in the section "Photon Conversion". The parameters under the category "Photon conversion" are determined by the camera.
 
-### Optimal parameters
+#### Optimal parameters
 
-The optimal parameters should maximise the number of valid detections found and minimise the number of detections on the background -where there are no visible detections-. Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
+The optimal parameters should maximize the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimizing the number of false detections in the background, where no actual molecules are present. In single molecule localization microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximizing valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimize false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
+
+Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
 
 #### Undrift the localizations
 
-If the file needs to be drift corrected, close Picasso localize and open Picasso: Render by typing `picasso render`. Open the localization file (it is a **.hdf5** file) and select Postprocess > Undrift by RCC. For more details on this process, read https://picassosr.readthedocs.io/en/latest/render.html#drift-correction 
+During the long imaging sessions required for SMLM, the sample or the microscope may move slightly. This unintentional movement, or "drift," can distort the final image by misplacing the detected positions of the molecules. Drift correction will thus improve the accuracy and reliability of the measurements.
+
+For this, close Picasso localize and open Picasso: Render by typing `picasso render`. Open the localization file (it is a **.hdf5** file) and select Postprocess > Undrift by RCC. For more details on this process, read https://picassosr.readthedocs.io/en/latest/render.html#drift-correction 
 
 ### Batch process measurements
 

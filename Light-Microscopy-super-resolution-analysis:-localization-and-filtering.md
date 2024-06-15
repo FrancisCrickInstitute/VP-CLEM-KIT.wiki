@@ -37,7 +37,9 @@ The important parameters to change are
 
 In this example, the fitting method is set to "MLE, integrated Gaussian", which has proven efficient in these images. Similarly, to have the correct photon values of the detected spots, input the correct camera parameters in the section "Photon Conversion". The parameters under the category "Photon conversion" are determined by the camera.
 
-Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
+### Optimal parameters
+
+The optimal parameters should maximise the number of valid detections found and minimise the number of detections on the background -where there are no visible detections-. Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
 
 #### Undrift the localizations
 

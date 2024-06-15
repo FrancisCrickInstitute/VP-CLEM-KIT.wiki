@@ -2,9 +2,12 @@
 
 The basic requirement for this pipeline is to have Python installed in the computer. One option is to install a package manager that will install python for us. One of the best and fastest current package manager is Mamba: https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html. Nevertheless other ways to install python can be used if desired.
 
-To install pyhton from scratch, read the part "how to install Mamba", or follow the instructions in https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer.
+To install pyhton from scratch, read the part "how to install Mamba", or follow the instructions in https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer. 
 
 Once installed, the command prompt will display the word (base) in front of every prompt, indicating that the environment by default is the base environment, containing the basic libraries to work with Python and is not meant for coding. Python and Mamba allow creating environments, which are isolated "coding" spaces that enable the installation of more advanced libraries. These environments allow you to start afresh without affecting fundamental components if something goes wrong.
+
+### Using conda instead of mamba
+Another popular package manager is Conda. Mamba and conda commands can be used interchangeably for the purposes if this guide. Any command listed in the following manual using `mamba` will work equally well if you use `conda` instead.
 
 # Super-resolution imaging (SR) reconstruction
 
@@ -12,7 +15,7 @@ Requirements: Picasso, Nanopyx libraries and Python > 3.10
 
 To perform the localization and reconstruction of the blinking fluorophores measured, the libraries Picasso and Nanopyx will be used. First, create a new environment and install the libraries to be used in this section.
 
-1. Open the console/terminal and create a new conda environment: `mamba create --name localize_render python=3.10`
+1. Open the console/terminal and create a new mamba environment: `mamba create --name localize_render python=3.10`
 2. Activate the environment: `mamba activate localize_render`
 3. Install Picasso package using: `pip install picassosr`
 4. Install Nanopyx package using: `pip install nanopyx[jupyter]`

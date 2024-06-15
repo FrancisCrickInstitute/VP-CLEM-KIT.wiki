@@ -26,9 +26,7 @@ To perform the localization and reconstruction of the blinking fluorophores meas
 
 Activate the correct environment with `mamba activate localize_render` and run `picasso localize`. An empty window will open with an option pannel. Open the measurement to analyze by clicking on File --> Open movie. You only need to select one of the "*.ome.tif" files in the folder. If there are several files belonging to the same experiment named '[name]_1.ome.tif', '[name]_2.ome.tif', etc., Picasso will open all of them sequentially and join them into a single file by summing all the frames.
 
-To select the localization parameters, click on Analize --> Parameters. 
-
-To check the goodness of the parameters, enable "Preview". 
+A time stack should open. To navigate in in the image, use left and right arrows. In case the contrast of the image needs to be changed, click on View --> Contrast and select the desired min and max values. Next, to select the localization parameters, click on Analize --> Parameters. To check how the parameters work in the image, enable "Preview". 
 
 <img width="300" alt="picasso_params" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/51c80659-9882-48ec-b7b7-a30a0c956be1">
 

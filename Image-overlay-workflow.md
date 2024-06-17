@@ -73,7 +73,7 @@ BigWarp need all the functionalities of the mouse, therefore it is convenient to
 6. Repeat the process until 4 or more landmarks are set
 7. Having selected the EM image, press **T** and **F** keys to transform and overlay the image
 
-<img width="1508" alt="Screenshot 2024-06-17 at 15 31 32" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/9e722051-7d39-4828-ba80-0db0914ceeaa">
+<img width="1506" alt="Screenshot 2024-06-17 at 17 36 18" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e036b1d2-441e-44c1-8dd9-b5393bf69dda">
 
 8. If the overlay is satisfactory, export the image in File --> "Export moving image" and select Target resolution. This will generate a new image ready to be ovelap with the EM 
 

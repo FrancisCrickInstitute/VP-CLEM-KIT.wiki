@@ -89,10 +89,13 @@ python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0
 
 4- Run `./bash.sh`, and the terminal will run one by one the commands on the file
 
-### Filter localizations and render images
+## Filter localizations and render images
 
 Open the notebook manager by typing `jupyter lab` on the terminal/console. Navigate to the notebook filter_render.ipynb and open it. 
 
 To run the notebook, run the cells one by one by cliking on the buttom play, or "shift+enter" keys. When a small gui appears, interact with it as explained in the notebook. Keep in mind that the images are saved in the folder where is the localizations file.
 
 Alternatively, the functionalities provided by Picasso can also be used, as explained in https://picassosr.readthedocs.io/ in the sections "filter" and "render".
+
+### About magnification
+

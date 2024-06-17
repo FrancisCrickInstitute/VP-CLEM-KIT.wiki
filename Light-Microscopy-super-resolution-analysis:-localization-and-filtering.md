@@ -41,7 +41,7 @@ In this example, the fitting method is set to "MLE, integrated Gaussian", which 
 
 The optimal parameters should maximize the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimizing the number of false detections in the background, where no actual molecules are present. In single molecule localization microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximizing valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimize false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
 
-![Screenshot 2024-06-17 at 17 39 25](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/c83285b5-ce65-4044-859b-c12befb71efb)
+<img src="[./Images/picasso_params.png](ttps://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/5301446c-a22d-44aa-a734-e54e12cdf18f)" alt="Example of optimal localization parameters" width="300"/>
 
 Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
 

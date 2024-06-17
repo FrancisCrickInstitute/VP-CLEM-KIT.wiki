@@ -33,7 +33,7 @@ A time stack should open. To navigate in in the image, use left and right arrows
 The important parameters to change are
 
 - **Box side length**: the size of the box used to fit any spot found. A good practice is to have a box size > 3 times the typical size of the  spots. For instance, for a pixel size of 65nm with a PSF of around 200nm of full width at half maximum, a box size of 21 pixels is a safe choice.
-- **Min. Net Gradient**: This is the minimum gradient for a spot to be considered. A good typical value for the samples tried so far oscillates between 900 and 2000.
+- **Min. Net Gradient**: This is the minimum gradient for a spot to be considered. A good typical value for the samples tried so far oscillates between 900 and 2000. It can be considered as the _sensitivity_ of the algorithm.
 
 In this example, the fitting method is set to "MLE, integrated Gaussian", which has proven efficient in these images. Similarly, to have the correct photon values of the detected spots, input the correct camera parameters in the section "Photon Conversion". The parameters under the category "Photon conversion" are determined by the camera.
 

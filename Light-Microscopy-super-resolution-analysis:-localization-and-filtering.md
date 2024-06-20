@@ -101,7 +101,7 @@ Alternatively, the functionalities provided by Picasso can also be used, as expl
 
 ### About magnification in SMLM
 
-When adjusting the magnification of the rendered image in SMLM, it is crucial to consider that this magnification determines the new pixel size. For instance, a magnification factor of 2 will result in pixels that are half the size in each dimension. Consequently, the Gaussian functions representing each fitted localization will be binned four times more densely.
+When adjusting the magnification of the rendered image in SMLM, it is crucial to consider that this magnification determines the new pixel size. For instance, a magnification factor of 2 will result in pixels that are half the size in each dimension. Consequently, the Gaussian functions representing each fitted localization will be binned four times more densely. The magnification parameter should be chosen based on an estimate of the smallest feature size expected in the sample. According to the Nyquist criterion, this results in a pixel size that is half the size of the smallest feature. Given the resolution capabilities of SMLM and the need to optimize computation time, the pixel size should not be smaller than 10 nm in principle.
 
 <img width="1071" alt="Screenshot 2024-06-17 at 15 09 04" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e40cbc3a-8c8f-4d95-9574-b2024f5e6b60">
 

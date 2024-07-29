@@ -57,17 +57,20 @@ To work with TrakEM2 the image stack has to be in a separate folder.
 2. Make sure the image stack has the correct pixel size in the metadata and has the correct bit depth
 
     - Click on Properties and insert the correct values
-    - Select Image --> Type --> 8-bit format
+    - [Optional] Set contrast
+    - [Optional] Select Image --> Type --> 8-bit format
 
-3. Create a new folder with the tiff stack
+3. Create a new working folder with the tiff stack
 
-4. Close all images
-
-5. Open TrackEM (in FIJI) by clicking File --> New --> TrackEM (then choose the folder with the images)
+5. Open TrackEM (in FIJI) by clicking File --> New --> TrackEM (--> then choose the folder with the images)
 
 5. Import the stack: right click on the black area, select Import --> Import stack
 
 <img width="400" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
+
+6. To better work with individual sections without affecting others, right click on the image and select "Unlink all"
+
+7. To start aligning them with respect to the first image, on the Option "Layers", select the first image as the red channel and the second as the green channel.
 
 ### Automatic alignment with TrakEM2
 

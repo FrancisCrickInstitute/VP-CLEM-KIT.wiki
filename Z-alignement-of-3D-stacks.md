@@ -90,6 +90,8 @@ If after this proces, some slices are not well aligned, we have to transform the
 
 <img width="400" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
+- Alternatively, you can right-click on the image --> Link --> Unlink all
+
 3. Right click on image 
 
 4. Press T (or select "transform")

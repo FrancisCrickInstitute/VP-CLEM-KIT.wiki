@@ -54,9 +54,10 @@ The output data is automatically stored in the folder/file that was selected on 
 
 ## Modifying section order
 
-To manually modify the section order, in the Sample tab select the Order mode checkbox to activate it (see Layer tabs screenshot above).
-Initially, the current order will be shown by a numeric label in the centre of each section.
-Note that all of the sections need to be selected.
-Select one of the shape modification modes as above to be able to select sections.
-Change the ordering by mouse click inside all sections in order. Once started ordering, new labels are shown in the sections that have been selected so far.
-When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.
+The section order can be modified using the Order mode checkbox in the Sample tab (see the Layer tab screenshot above). This will show the current order by a numeric label in the centre of each section. Once started ordering, new labels are shown in the sections that have been selected so far. Note that once started, all of the sections need to be selected.
+
+* Select one of the shape modification modes:
+![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
+* In the Sample tab select the Order mode checkbox to activate it
+* Perform a mouse click inside each sections in order
+* When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.

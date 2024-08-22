@@ -59,5 +59,5 @@ The section order can be modified using the Order mode checkbox in the Sample ta
 * Select one of the shape modification modes:
 ![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
 * In the Sample tab select the Order mode checkbox to activate it
-* Perform a mouse click inside each sections in order
+* Perform a mouse click inside each of the sections in the desired order
 * When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.

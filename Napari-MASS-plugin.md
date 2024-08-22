@@ -50,3 +50,13 @@ Then click to add polygon edges, finally pressing Escape to exit polygon creatio
 
 When done annotating template shapes, while the same layer is selected (e.g. Rois), the bottom ‘Propagate’ button can be selected to propagate the template annotation(s) to all the sections.
 The output data is automatically stored in the folder/file that was selected on the ‘Project’ tab. (e.g. /mass/data.mass.json). This is the file that can be imported into e.g. SBEMimage.
+
+
+## Modifying section order
+
+To manually modify the section order, in the Sample tab select the Order mode checkbox to activate it (see Layer tabs screenshot above).
+Initially, the current order will be shown by a numeric label in the centre of each section.
+Note that all of the sections need to be selected.
+Select one of the shape modification modes as above to be able to select sections.
+Change the ordering by mouse click inside all sections in order. Once started ordering, new labels are shown in the sections that have been selected so far.
+When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.

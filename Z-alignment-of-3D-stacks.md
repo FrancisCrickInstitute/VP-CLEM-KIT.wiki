@@ -18,7 +18,7 @@ Before, performing the alignment manually, the first attempt should be to feed t
 
 1- Prepare the images to be aligned in one folder. The image names should contain numbers related to the order of the sections
 
-2- Open or drag the folder in FIJI and open it selecting "use as virtual stack"
+2- Open or drag the folder in FIJI and open it selecting "use virtual stack"
 
 <img width="400" alt="import_vstack" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/668a0ca1-c878-4af8-a013-debdecdf172d">
 
@@ -28,7 +28,7 @@ Before, performing the alignment manually, the first attempt should be to feed t
 
 ### Stackreg
 
-4- Go to a slice that has a clear shape (normally in the middle of the stack) to act as a refference section for the algorithm. It will align the rest of sections with respect to that one
+4- Go to a slice that has a clear shape (normally in the middle of the stack) to act as a reference section for the algorithm. It will align the rest of sections with respect to that one
 
 5- Go to Plugins --> Registration --> **StackReg**
 

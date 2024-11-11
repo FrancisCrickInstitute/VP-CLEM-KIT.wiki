@@ -62,3 +62,12 @@ The section order can be modified using the Order mode checkbox in the Sample ta
 * In the Sample tab select the Order mode checkbox to activate it
 * Perform a mouse click inside each of the sections in the desired order
 * When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.
+
+
+## Define ROIs
+
+* Select Sample layer/tab
+* Select Populate button in bottom template view
+* Select ROIs layer/tab
+* Define ROIs by drawing shapes in template view
+* When done, select Propagate button in bottom template view

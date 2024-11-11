@@ -24,7 +24,8 @@ After selecting a project file, other parameters can be set, and then the ‘Ini
 On the Input tab, the desired layers can be set, normally removing any undesired layers. The source images can be selected next using the controls, or alternatively drag & dropped into the main napari view. When using a single layered image, only ‘Source’ needs to be set. Next the layers can be initialised by selecting the ‘Initialise layers’ button.
 This will load the image(s) and any existing annotation data, display the layers in the main viewer, and enable the relevant layer tabs.
 
-![MASS plugin input](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/c9c180c9-87ec-4bda-b407-071d69e939d4)
+![MASS plugin input](https://github.com/user-attachments/assets/a537e8c7-a10c-4127-973b-f7adb53f3d01)
+
 
 ## Layer tabs
 

@@ -1,14 +1,14 @@
 # Installing Python 
 
-### Using mamba
-
 The basic requirement for this pipeline is to have Python installed in the computer. One option is to install a package manager that will install python for us. Currently, the best and fastest current package manager are Conda (https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) and Mamba (https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). Nevertheless other ways to install python can be used if desired.
+
+### Using Mamba
 
 To install pyhton from scratch, read the part "how to install Mamba" from the Mamba documentation provided, or follow the instructions in https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer. 
 
 Once installed, the command prompt will display the word (base) in front of every prompt, indicating that the environment by default is the base environment, containing the basic libraries to work with Python and is not meant for coding. Python and Mamba allow creating environments, which are isolated "coding" spaces that enable the installation of more advanced libraries. These environments allow you to start afresh without affecting fundamental components if something goes wrong.
 
-### Using conda instead of mamba
+### Using Conda
 
 Another popular package manager is Conda. Mamba and conda commands can be used interchangeably for the purposes if this guide. Any command listed in the following manual using `mamba` will work equally well if you use `conda` instead.
 

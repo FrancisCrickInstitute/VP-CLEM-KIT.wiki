@@ -48,6 +48,22 @@ The optimal parameters should maximize the number of valid detections, ensuring 
 
 Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
 
+#### Photon conversion parameters
+
+These parameters are used to compute the absolute value of photons detected by the camera. Briefly:
+
+- **EM Gain** is a parameter used in EMCCD cameras and is set in the acquisition software. CMOS cameras have EM Gain = 1
+- **Gain** is the conversion factor between the electrons and the digital number (DN) output from the camera. It depends on the well capacity of the camera and the bit depth of the camera's Analog-to-digital converter. For instance 
+
+The parameters for the HubScope used in the study are
+
+EM Gain = 1
+Gain (e-/DN)=7500/(2^12-1)=1.83
+Sensitivity(DN/e-) = 1/Gain = 0.546
+Quantum efficiency = 0.85
+Pixel size = 145nm
+
+
 #### Undrift the localizations
 
 During the long imaging sessions required for SMLM, the sample or the microscope may move slightly. This unintentional movement, or "drift," can distort the final image by misplacing the detected positions of the molecules. Drift correction will thus improve the accuracy and reliability of the measurements.

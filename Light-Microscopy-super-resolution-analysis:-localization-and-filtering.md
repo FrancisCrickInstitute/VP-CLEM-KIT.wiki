@@ -57,6 +57,12 @@ These parameters are used to compute the absolute value of photons detected by t
 
 $$ \text{Gain} (e^{-}/DN) = \frac{\text{Full well capacity} (e^{-})}{2^{Bit_{depth}-1}} =\frac{7500}{2^{12}-1}=1.83 $$
 
+- **Sensitivity** is the inverse of the Gain: 
+
+$$ \text{Sensitivity} = \frac{1}{\text{Gain}} $$
+
+- **Quantum efficiency** is the measure of the effectiveness of the camera converting incident photons into electrons, its value should be provided in the camera's datasheet.
+
 The parameters for the HubScope used in the study are
 
 - EM Gain = 1

@@ -53,16 +53,17 @@ Once the correct parameters are set, click on Analize --> Localize. After the an
 These parameters are used to compute the absolute value of photons detected by the camera. Briefly:
 
 - **EM Gain** is a parameter used in EMCCD cameras and is set in the acquisition software. CMOS cameras have EM Gain = 1
-- **Gain** is the conversion factor between the electrons and the digital number (DN) output from the camera. It depends on the well capacity of the camera and the bit depth of the camera's Analog-to-digital converter. For instance a camera with a full-well capacity of $7500 e^{-1}$
+- **Gain** is the conversion factor between the electrons and the digital number (DN) output from the camera. It depends on the well capacity of the camera and the bit depth of the camera's Analog-to-digital converter. Both parameters are provided in the camera's datasheet. For instance a camera with a full-well capacity of $7500 e^{-}$, working in 12-bit mode (which represent digital counts from $0$ to $2^{12}=4096$) means that the gain is:
+
+$$ \text{Gain} (e^{-}/DN) = \frac{\text{Full well capacity} (e^{-})}{2^{Bit_{depth}-1}} =\frac{7500}{2^{12}-1}=1.83 $$
 
 The parameters for the HubScope used in the study are
 
-EM Gain = 1
-Gain (e-/DN)=7500/(2^12-1)=1.83
-Sensitivity(DN/e-) = 1/Gain = 0.546
-Quantum efficiency = 0.85
-Pixel size = 145nm
-
+- EM Gain = 1
+- $\text{Gain} (e^{-}/DN)=\frac{7500}{2^{12}-1}=1.83$
+- Sensitivity(DN/e-) = 1/Gain = 0.546
+- Quantum efficiency = 0.85
+- Pixel size = 145nm
 
 #### Undrift the localizations
 

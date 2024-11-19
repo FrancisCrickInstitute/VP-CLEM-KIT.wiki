@@ -85,7 +85,7 @@ For this, close Picasso localize and open Picasso: Render by typing `picasso ren
 
 The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
 
-To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all *.ome.tif files in the folder. If the files have consecutive names (e.g., File.ome.tif, File_1.ome.tif, File_2.ome.tif), they will be treated as one. For instance, the following command will analyze all the Files within the folder /path-to-folder/storm_1/ with the following selected parameters (the unmentioned parameters are set to default values): 
+To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all *.ome.tif files in the folder. If the files have consecutive names (e.g., File.ome.tif, File_1.ome.tif, File_2.ome.tif), they will be treated as one. For instance, the following command will analyze all the Files within the folder /path-to-folder/storm_1/ with the following selected example parameters (the unmentioned parameters are set to default values): 
 
 - method "integrated gaussian" (mle)
 - gradient 1000

@@ -137,7 +137,9 @@ python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0
 python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
-3- Open Windows PowerShell
+3- Open Windows PowerShell (https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows)
+
+4- In the folder of the file, run `.\bash.ps1`, and the terminal will run one by one the commands on the file
 
 ## Filter localizations and render images
 

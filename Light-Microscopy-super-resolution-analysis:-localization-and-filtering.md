@@ -101,11 +101,11 @@ python -m picasso localize /path-to-folder/storm_1/ -a mle -g 1000 -bl 100 -s 0.
 
 This command will analyse the files in the folder and save the localization files with and without drift correction.
 
-#### Bash scripts
+#### Bash scripts (macOS)
 
 To run several folders in a row, one option is to create a bash script.
 
-1- Create a bash file **bash.sh** (the name is not important, but the extensino has to be ***.sh**)
+1- Create a bash file **bash.sh** (the name is not important, but the extension has to be ***.sh**)
 
 2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
 
@@ -120,6 +120,24 @@ python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0
 3- In the folder of the file, run `chmod u+x bash.sh` to set it as executable 
 
 4- Run `./bash.sh`, and the terminal will run one by one the commands on the file
+
+#### Bash scripts (Windows)
+
+To run several folders in a row, one option is to create a bash script.
+
+1- Create a bash file **bash.ps1** (the name is not important, but the extension has to be ***.ps1**)
+
+2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
+
+```
+conda activate localize_render
+
+python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+
+python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+```
+
+3- Open Windows PowerShell
 
 ## Filter localizations and render images
 

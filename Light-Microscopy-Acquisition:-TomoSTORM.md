@@ -20,8 +20,9 @@ Below is a link to a video demostraing how to assemble an example motorised _ope
 
 [Assembly of an example motorised _openFrame_ ](https://www.youtube.com/watch?v=SLn4tWKQTuk&t=314s)
 
-The component part numbers for the layers used in this pipeline to construct a _openFrame_ "Hubscope" are shown in the list below:
+The component part numbers for the layers used in this pipeline to construct a _openFrame_ "Hubscope" are shown in the excel sheet attached below:
 
+[Hubscope_part_numbers.xlsx](https://github.com/user-attachments/files/17992964/Hubscope_part_numbers.xlsx)
 
 
 ## Installing MicroManager
@@ -29,4 +30,8 @@ The component part numbers for the layers used in this pipeline to construct a _
 &mu;Manager 2.0 is used to control the microscope hardware during image acquisition. &mu;Manager 2.0 can be downloaded and installed from the following address
 
 [https://micro-manager.org/Download_Micro-Manager_Latest_Release](https://micro-manager.org/Download_Micro-Manager_Latest_Release)
+
+Before beginning to use &mu;Manager to control the hardware, you will have to create a configuration file using the hardware configuration wizard found under the Devices tab in &mu;Manager.
+
+
 

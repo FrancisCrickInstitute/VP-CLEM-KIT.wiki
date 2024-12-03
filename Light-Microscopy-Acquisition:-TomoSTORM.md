@@ -24,14 +24,27 @@ The component part numbers for the layers used in this pipeline to construct a _
 
 [Hubscope_part_numbers.xlsx](https://github.com/user-attachments/files/17992964/Hubscope_part_numbers.xlsx)
 
-
 ## Installing MicroManager
 
 &mu;Manager 2.0 is used to control the microscope hardware during image acquisition. &mu;Manager 2.0 can be downloaded and installed from the following address
 
 [https://micro-manager.org/Download_Micro-Manager_Latest_Release](https://micro-manager.org/Download_Micro-Manager_Latest_Release)
 
-Before beginning to use &mu;Manager to control the hardware, you will have to create a configuration file using the hardware configuration wizard found under the Devices tab in &mu;Manager.
+Before beginning to use &mu;Manager to control the hardware, you will have to create a configuration file using the hardware configuration wizard found under the Devices tab in &mu;Manager. If your device is "unavailable", check that you have the correct version of micromanager installed for your hardware, you have all the dependenices for your device adapter installed and that the appropriate device adapter "dll" files are in the micromanager folder. Please see the below links to guides to using configurations in &mu;Manager:
+
+[&mu;Manager Configuration Guide](https://micro-manager.org/Micro-Manager_Configuration_Guide)
+
+The &mu;Manager User guide is also given in the link below:
+
+[&mu;Manager User Guide](https://micro-manager.org/Micro-Manager_User's_Guide)
+
+A tutorial guide is available from the [&mu;Manager Documentation](https://micro-manager.org/Version_2.0) along with explainations for the pre-installed [plugins](https://micro-manager.org/Version_2.0_Plugins):
+
+[uManager tutorial.pdf](https://github.com/user-attachments/files/17994377/uManager.tutorial.pdf)
+
+
+
+
 
 
 

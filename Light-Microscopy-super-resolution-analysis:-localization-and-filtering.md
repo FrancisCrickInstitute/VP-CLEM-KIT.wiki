@@ -18,7 +18,11 @@ Requirements: Picasso, Nanopyx libraries and Python > 3.10
 
 To perform the localization and reconstruction of the blinking fluorophores measured, the libraries Picasso and Nanopyx will be used. First, create a new environment and install the libraries to be used in this section.
 
-1. Open the console/terminal and create a new mamba environment: `mamba create --name localize_render python=3.10`
+1. Open the console/terminal and create a new mamba environment: 
+
+```
+mamba create --name localize_render python=3.10
+```
 2. Activate the environment: `mamba activate localize_render`
 3. Install Picasso package using: `pip install picassosr`
 4. Install Nanopyx package using: `pip install nanopyx[jupyter]`

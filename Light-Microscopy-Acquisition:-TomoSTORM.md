@@ -81,5 +81,6 @@ In order to use MicroMagellan you will need to calibrate your pixel size first. 
 
 First using the explore button, navigate across the coverslip until you have found all the sections. 
 
+![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 
 

@@ -22,9 +22,12 @@ Below is a link to a video demostraing how to assemble an example motorised _ope
 
 [Assembly of an example motorised _openFrame_ ](https://www.youtube.com/watch?v=SLn4tWKQTuk)
 
-The component part numbers for the layers used in this pipeline to construct a _openFrame_ "Hubscope" are shown in the excel sheet attached below:
+The component part numbers for the layers used in this pipeline to construct a _openFrame_ "Hubscope" are shown in the excel sheet attached below and the figure shows the assembled openframe a schematic diagram:
 
 [Hubscope_part_numbers.xlsx](https://github.com/user-attachments/files/17992964/Hubscope_part_numbers.xlsx)
+
+![image](https://github.com/user-attachments/assets/4c1ad01e-88e9-4405-9832-b02c5260f56b)
+
 
 ## Installing MicroManager
 
@@ -61,6 +64,11 @@ You will need to setup a python environment with the appropriate dependencies an
 TomoSTORM is an approach combining a single molecule localisation microscopy (SMLM) super-resolution technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. Here resin embedded samples have been thinly sectioned (approx 100-200nm) and arrayed onto a coverslip in ribbons. As you move laterally along the ribbons on the coverslip, you are able to image the next axially section of the sample. A FOV of interest within a section can be chosen and imaged. Then that FOV can be followed axially by acquiring the same region on each section along the ribbon of sections in order. Then a 3D volume can be reconstructed by aligning the acquired axially sectioned images. 
 
 In order to image the sections, they will need to be arrayed on an Indium Tin Oxide (ITO) coated coverslip. You will need to attach the coverslip to a metal microscope slide. You can use a non adhesive leaving tape to attach the coverslip to the surface of the slide. Place the coverlsip onto the XY stage slide holding insert with the coverslip facing downwards towards the objective. Initially you will need to image the coverslip at low magnification to create a tiled map of all the sections.
+
+The diagram below shows the steps involved in sectioning a resin embedded sample, arraying those sections in ribbons on an ITO coverlsip and attaching the coverslip to a microscope slide-like mount using non-residue scotch tape. The coverslip is positioned in the microscope so the coverslip is facing downwards towards the objective and the sections in free space above the coverslip.
+
+![image](https://github.com/user-attachments/assets/952b87a8-c8c6-4809-8491-190d3bf9c55c)
+
 
 ### Low magnification acquisition
 

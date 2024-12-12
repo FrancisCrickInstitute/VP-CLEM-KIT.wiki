@@ -9,11 +9,20 @@ To perform the localization and reconstruction of the blinking fluorophores meas
 ```
 mamba create --name localize_render python=3.10
 ```
-2. Activate the environment: `mamba activate localize_render`
-3. Install Picasso package using: `pip install picassosr`
-4. Install Nanopyx package using: `pip install nanopyx[jupyter]`
-    - Tip: If you are using zsh and 4. did not work, please type `pip install "nanopyx[jupyter]"`
-    - If this did not work again, run `pip install nanopyx` and then `pip install jupyter`
+2. Activate the environment: 
+```
+mamba activate localize_render
+```
+3. Install Picasso package using:
+```
+pip install picassosr
+```
+4. Install Nanopyx package using:
+```
+pip install nanopyx[jupyter]
+```
+  * Tip: If you are using zsh and 4. did not work, please type `pip install "nanopyx[jupyter]"`
+  * If this did not work again, run `pip install nanopyx` and then `pip install jupyter`
 
 ### Parameter selection and localization
 
@@ -75,7 +84,11 @@ For this, close Picasso localize and open Picasso: Render by typing `picasso ren
 
 The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
 
-To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all *.ome.tif files in the folder. If the files have consecutive names (e.g., File.ome.tif, File_1.ome.tif, File_2.ome.tif), they will be treated as one. For instance, the following command will analyze all the Files within the folder /path-to-folder/storm_1/ with the following selected example parameters (the unmentioned parameters are set to default values): 
+To batch process a folder simply type the folder name (or drag in drop into the console), e.g. 
+```
+python -m picasso localize foldername parameters
+``` 
+Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all *.ome.tif files in the folder. If the files have consecutive names (e.g., File.ome.tif, File_1.ome.tif, File_2.ome.tif), they will be treated as one. For instance, the following command will analyze all the Files within the folder /path-to-folder/storm_1/ with the following selected example parameters (the unmentioned parameters are set to default values): 
 
 - method "integrated gaussian" (mle)
 - gradient 1000
@@ -107,9 +120,15 @@ python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0
 python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
-3- In the folder of the file, run `chmod u+x bash.sh` to set it as executable 
+3- In the folder of the file, set the file as executable by running
+```
+chmod u+x bash.sh
+```
 
-4- Run `./bash.sh`, and the terminal will run one by one the commands on the file
+4- Running the following command, the terminal will run one by one the commands on the file:
+```
+./bash.sh
+```
 
 #### Bash scripts (Windows)
 
@@ -129,8 +148,10 @@ python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0
 
 3- Open Windows PowerShell (https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows)
 
-4- In the folder of the file, run `.\bash.ps1`, and the terminal will run one by one the commands on the file
-
+4- In the folder of the file, run the following command. The terminal will run one by one the commands on the file:
+```
+.\bash.ps1
+```
 ## Filter localizations and render images
 
 Open the notebook manager by typing `jupyter lab` on the terminal/console. Navigate to the notebook filter_render.ipynb and open it. 

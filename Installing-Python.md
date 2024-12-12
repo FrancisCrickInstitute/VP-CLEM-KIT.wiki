@@ -1,4 +1,4 @@
-# The basic requirement for this pipeline is to have Python installed in the computer. One option is to install a package manager that will install python for us. Currently, the best and fastest current package manager are Conda (https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) and Mamba (https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). Nevertheless other ways to install python can be used if desired.
+The basic requirement for this pipeline is to have Python installed in the computer. One option is to install a package manager that will install python for us. Currently, the best and fastest current package manager are Conda (https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) and Mamba (https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). Nevertheless other ways to install python can be used if desired.
 
 ### Using Mamba
 

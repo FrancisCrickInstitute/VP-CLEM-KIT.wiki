@@ -1,6 +1,12 @@
 # Super-resolution imaging (SR) reconstruction
 
-Requirements: Picasso, Nanopyx libraries and Python > 3.10
+In this section we will explain how to 
+
+## Requirements 
+
+Picasso, Nanopyx libraries and Python > 3.10. Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python with the corresponding libraries.
+
+## Spot localization
 
 To perform the localization and reconstruction of the blinking fluorophores measured, the libraries Picasso and Nanopyx will be used. First, create a new environment and install the libraries to be used in this section.
 

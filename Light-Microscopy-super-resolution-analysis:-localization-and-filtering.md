@@ -1,6 +1,6 @@
 # Super-resolution imaging (SR) reconstruction
 
-In this section we will explain how to 
+In this section we will explain how to do detect and filter the single molecule localizations imaged in a STORM experiment.
 
 ## Requirements 
 

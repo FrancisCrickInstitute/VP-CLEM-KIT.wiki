@@ -107,7 +107,7 @@ Then, when they are overlayed, as the EM is aligned, and the WF is overlayed to 
 Before overlaying images of different resolutions, it is crucial to ensure that the lower resolution image is scaled to match the higher resolution image. In FIJI, this can be done as follows:
 
 1. Open both the high-resolution and low-resolution images in FIJI.
-1. Check the pixel size of each image by navigating to Image > Properties.
+1. Check the pixel size of each image by navigating to **Image > Properties**.
 1. Calculate the scaling factor required to match the pixel size of the higher resolution image.
-1. Resize the lower-resolution image by selecting Image > Scale, entering the scaling factor, and ensuring the option 'None' is selected to avoid interpolation and display the true pixelation of the image.
+1. Resize the lower-resolution image by selecting **Image > Scale**, entering the scaling factor, and ensuring the option 'None' is selected to avoid interpolation and display the true pixelation of the image.
 1. Save the scaled image and proceed with the overlay steps as described above.

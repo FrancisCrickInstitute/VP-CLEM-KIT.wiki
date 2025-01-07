@@ -21,12 +21,12 @@ This guide provides a step-by-step example using widefield images, but the same 
 
 2. **Open Images in FIJI**  
    Drag the folder into FIJI, or open it using **File > Import > Virtual Stack**.  
-   ![import_vstack](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/668a0ca1-c878-4af8-a013-debdecdf172d)
+<img width="500" alt="import_vstack" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/668a0ca1-c878-4af8-a013-debdecdf172d">
 
 3. **Crop the ROI (if needed)**  
    - Use the rectangle selection tool to select the region of interest (ROI).  
    - Press `Command + Shift + X` (or equivalent on your OS) to crop.  
-   ![ex_fullROI_WF](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/3d3560ea-95ac-489d-8da4-0f89f23578bb)
+<img width="400" alt="ex_fullROI_WF" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/3d3560ea-95ac-489d-8da4-0f89f23578bb">
 
 ### Aligning with StackReg
 
@@ -61,7 +61,9 @@ If automatic alignment doesn't provide satisfactory results, you can manually al
 
 4. **Import the Stack**  
    - Right-click in the workspace and choose **Import > Import Stack**.  
-   ![trakem2_import](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00)
+
+<img width="500" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
+
 
 5. **Unlink Sections**  
    - To independently transform sections, right-click on the image and select **Link > Unlink All**.
@@ -84,13 +86,13 @@ For sections requiring manual adjustments:
 1. **Adjust Individual Sections**  
    - Scroll to the image you want to transform.  
    - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**.  
-   ![trakem2_link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f)
+<img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
 2. **Transform the Section**  
    - Right-click the image and press `T` (or select **Transform**).  
    - Drag, rotate, or scale the image using the yellow box handles.  
    - Press `Enter` or **Apply Transform** to save changes.  
-   ![trakem2_transform](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9)
+<img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 
 3. **Overlay for Reference**  
    - In the **Layers** mode, set the reference image to the red channel and adjust transparency to check alignment.  

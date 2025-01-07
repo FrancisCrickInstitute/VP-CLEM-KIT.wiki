@@ -1,3 +1,78 @@
+## Overlay Images Using BigWarp
+
+To overlay 3D stacks (e.g., WF, SR, or EM), the **BigWarp** plugin in FIJI is used. Below is an example workflow for overlaying super-resolution and electron microscopy images. The same steps can be applied to other image types.
+
+### Prepare SR Images
+
+1. **Adjust Contrast and Bit Depth**:
+   - Open the folder as a virtual stack (see Z-alignment guide).
+   - Navigate to **Image > Adjust > Brightness/Contrast** and adjust the contrast (e.g., set the maximum to 0.5).
+   - Ensure the brightest pixel of interest is not saturated.
+   - Convert the image to 8-bit via **Image > Type > 8-bit**. If higher bit depth is needed, select 16-bit.
+
+2. **Optional: Filter Background**:
+   - Measure the mean intensity of background features (e.g., dust artifacts).
+     - Select ROI and navigate to **Analyze > Measure** to store the mean value.
+   - Subtract the background via **Process > Math > Subtract** and input the measured value. Be cautious to avoid signal loss.
+
+3. Work with the processed stack for alignment.
+
+### Transform Images with BigWarp
+
+1. Open the SR and EM images.
+2. Navigate to **Plugins > Big Data Viewer > BigWarp**.
+3. Set the SR image as the moving image and the EM image as the target.
+
+#### BigWarp Controls
+
+- **Right click**: rotate
+- **Left click**: move
+- **Command + Scroll**: zoom
+- **Space**: toggle landmark mode
+- **T**: transform
+- **F**: fuse mode (shows overlay in real-time)
+
+### BigWarp Process
+
+1. Identify a feature recognizable in both images.
+2. Press **Space** to enter landmark mode.
+3. Click the feature in the SR image to create a landmark.
+4. Exit landmark mode and find the same feature in the EM image.
+5. Repeat until 4 or more landmarks are set.
+6. Press **T** and **F** to transform and overlay the images.
+7. Export the aligned image via **File > Export Moving Image**.
+
+### Notes:
+
+- Landmarks can be adjusted by dragging in landmark mode or deleted via right-click.
+- Typically, 4–5 landmarks suffice; excessive landmarks may introduce artifacts.
+
+### Apply Landmarks to Multiple Images
+
+1. Save landmarks after aligning one section via **File > Export Landmarks**.
+2. For other sections, import landmarks via **File > Import Landmarks**.
+3. Transform and export the new image.
+
+---
+
+## Overlay Images in FIJI
+
+1. **Using "Overlay Image":**
+   - Open the two images.
+   - Navigate to **Image > Overlay > Add Image**.
+   - Set opacity (e.g., 50%) and choose "zero transparent".
+
+2. **Using Merge Channels (Recommended):**
+   - Open both images.
+   - Navigate to **Image > Color > Merge Channels**.
+   - Assign channels to different colors.
+
+---
+
+## Overlay Order
+
+Start by aligning the highest resolution image first (e.g., EM). Transform lower-resolution images (e.g., WF) to match the higher resolution. Overlay these to ensure alignment consistency.
+
 # Overlay images
 
 Requirements: FIJI and plugin BigWarp 

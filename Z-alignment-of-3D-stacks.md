@@ -1,5 +1,3 @@
-# Z Alignment of 3D Stacks
-
 This guide explains how to align 3D stacks of widefield (WF), super-resolution (SR), or electron microscopy (EM) images using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**.
 
 ## Requirements

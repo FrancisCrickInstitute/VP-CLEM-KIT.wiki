@@ -13,7 +13,7 @@ For this guide, we will use the sample EM04788_02_substrate_02_section7, imaged 
 ### 1. Preparation of the images
 
 1. Create a separate folder for each section to be stitched and copy the corresponding tiles into it.
-2. Open TrakEM2 in FIJI by navigating to File > New > TrakEM2 (blank).
+2. Open TrakEM2 in FIJI by navigating to **File > New > TrakEM2 (blank)**.
 3. In the dialog box that appears, select the folder containing the tiles.
 
 ### 2. Import the images on TrakEM2

@@ -26,12 +26,12 @@ To have enough contrast in the overlayed images, we need comparable contrast in 
 2. **Optional: Filter Background**:
 At this point, we can we can improve the SR image with a simple background substraction. 
 
-    - Measure the mean intensity of background features (e.g., dust artifacts).
-    - Select ROI and navigate to **Analyze > Measure** to store the mean value.
+* Measure the mean intensity of background features (e.g., dust artifacts).
+* Select ROI and navigate to **Analyze > Measure** to store the mean value.
 
 <img width="400" alt="mean_background" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/2d93ee28-1b3a-45f0-a6ea-139a90a440a8">
 
-And subtract the background via **Process > Math > Subtract** and input the measured value. Be cautious to avoid signal loss.
+* You can then subtract the background via **Process > Math > Subtract** and input the measured value. Be cautious to avoid signal loss.
 
 <img width="400" alt="fiji_background_substracted" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/6aaa7650-6da5-4837-843c-2901cdf2e92d">
 

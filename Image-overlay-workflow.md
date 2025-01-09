@@ -111,3 +111,13 @@ Before overlaying images of different resolutions, it is crucial to ensure that 
 1. Calculate the scaling factor required to match the pixel size of the higher resolution image.
 1. Resize the lower-resolution image by selecting **Image > Scale**, entering the scaling factor, and ensuring the option 'None' is selected to avoid interpolation and display the true pixelation of the image.
 1. Save the scaled image and proceed with the overlay steps as described above.
+
+## Overlaying difficult images
+
+When overlaying unknown structures from super-resolution microscopy onto electron microscopy images, the process can be challenging if the structure of interest is ambiguous. To achieve an accurate overlay, a stepwise approach can be used:
+
+1. First, overlay the widefield image of the cell onto the EM image. This step is generally easier because the cell membrane structure, which is more recognizable, provides a clear reference point.
+1. Next, overlay the super-resolution image onto the previously aligned widefield image.
+1. Before closing BigWarp, save the landmarks from this intermediate alignment.
+1. Then, open the EM and SRM images directly, and import the saved landmarks. These landmarks should roughly align the structures to their correct positions.
+1. Finally, refine the landmarks further to ensure a seamless overlay of the images.

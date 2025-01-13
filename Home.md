@@ -14,10 +14,10 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 ## 2. Super resolution image
 
-# 2. How to localize single molecules
+# 2. How generate super resolved images
 
 * Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install python.
-* [Find the spots to be localized](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#spot-localization).
+* [Localize and fit the single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#spot-localization).
 * Filter the localizations and render the super resolved image using [this jupyter lab (windows version)](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or [its version for mac](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb).
 
 FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#parameter-selection-and-localization) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).

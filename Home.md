@@ -4,18 +4,23 @@ Information about the various steps of the workflow is linked in the menu to the
 
 This guide provides a step-by-step workflow for performing a CLEM (Correlative Light and Electron Microscopy) measurement and processing the resulting images. Whether you’re new to CLEM or looking for a clear and organized reference, this resource covers everything from sample preparation and imaging techniques to data analysis.
 
-# TODO: How to use
+# 1. How to take a light microscopy image 
 
-- LM part
-1. (experimental part)
 * Installation...
 * Starting...
-* Taking a measurement
-2. (image processing and analysis part)
-* Follow installation...
-* Steps for image reconstruction
+* Taking a measurement...
 
-...
+## 1. Wide Field
 
-[Each bullet point has a link to the corresponding Wiki page]
+## 2. Super resolution image
+
+# 2. How to localize single molecules
+
+* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install python.
+* [Find the spots to be localized](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#spot-localization).
+* Filter the localizations and render the super resolved image using [this jupyter lab (windows version)](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or [its version for mac](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb).
+
+FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#parameter-selection-and-localization) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
+
+
 

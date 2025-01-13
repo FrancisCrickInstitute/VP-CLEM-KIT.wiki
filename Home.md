@@ -22,5 +22,13 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#parameter-selection-and-localization) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
+# 3. How to align 3D stacks in z
+
+* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks).
+
+# 4. How to overlay light images onto electron microscopy images
+
+* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow).
+
 
 

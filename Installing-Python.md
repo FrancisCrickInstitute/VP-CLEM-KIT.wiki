@@ -10,3 +10,37 @@ Once installed, the command prompt will display the word (base) in front of ever
 
 Another popular package manager is Conda. Mamba and conda commands can be used interchangeably for the purposes if this guide. Any command listed in the following manual using `mamba` will work equally well if you use `conda` instead.
 
+## Install the required packages
+
+To localize and reconstruct the blinking fluorophores measured in STORM, you will use the libraries **Picasso** and **Nanopyx**. These need to be installed only once.
+
+**Steps**:
+
+1. **Create a new environment** in the terminal:
+
+```
+mamba create --name localize_render python=3.10
+```
+2. Activate the environment: 
+```
+mamba activate localize_render
+```
+3. Install Picasso:
+```
+pip install picassosr
+```
+4. Install Nanopyx:
+```
+pip install nanopyx[jupyter]
+```
+  * Tip: If you are using `zsh` and this comand does not work, please type 
+```
+pip install "nanopyx[jupyter]"
+```
+  * If this did not work again, run 
+```
+pip install nanopyx
+pip install jupyter
+```
+
+

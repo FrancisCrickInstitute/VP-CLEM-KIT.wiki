@@ -14,8 +14,6 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 ## 2. Super resolution image measurement 
 
----
-
 # 2. How to Generate Super-Resolved Images 
 
 1. **Install Python**  
@@ -35,19 +33,13 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 - For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
 - For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
----
-
 # 3. Stitching Tiles of EM Images
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
----
-
 # 4. Aligning 3D Stacks in Z
 
 To align 3D stacks along the Z-axis, refer to [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks).
-
----
 
 # 5. Overlaying Light Microscopy onto EM Images
 

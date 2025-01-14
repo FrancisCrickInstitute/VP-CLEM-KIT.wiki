@@ -12,11 +12,11 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 ## 1. Wide Field
 
-## 2. Super resolution measurement 
+## 2. Super resolution image measurement 
 
 ---
 
-# 2. Super-Resolution Images
+# 2. How to render Super-Resolution Images
 
 ## How to Generate Super-Resolved Images
 

@@ -57,7 +57,7 @@ During the long imaging sessions required for SMLM, the sample or the microscope
 
 For this, close Picasso localize and open Picasso: Render by typing `picasso render`. Open the localization file (it is a **.hdf5** file) and select Postprocess > Undrift by RCC. For more details on this process, read https://picassosr.readthedocs.io/en/latest/render.html#drift-correction 
 
-## Filter localizations and render images
+# 2. Filter localizations and render images
 
 Open the notebook manager by typing `jupyter lab` on the terminal/console. Navigate to the notebook filter_render.ipynb and open it. 
 
@@ -65,7 +65,7 @@ To run the notebook, run the cells one by one by cliking on the buttom play, or 
 
 Alternatively, the functionalities provided by Picasso can also be used, as explained in https://picassosr.readthedocs.io/ in the sections "filter" and "render".
 
-# Batch analysis
+# Optional: Batch analysis
 
 ## Batch process measurements
 

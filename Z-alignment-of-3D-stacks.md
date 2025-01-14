@@ -3,10 +3,10 @@ This guide explains how to align 3D stacks of widefield (WF), super-resolution (
 ## Requirements
 
 Make sure you have the following software and plugins installed:  
-- [[FIJI](https://imagej.net/software/fiji/)](https://imagej.net/software/fiji/)  
-- [[StackReg plugin](https://bigwww.epfl.ch/thevenaz/stackreg/)](https://bigwww.epfl.ch/thevenaz/stackreg/)  
-- [[Linear Stack Alignment with SIFT plugin](https://imagej.net/plugins/linear-stack-alignment-with-sift)](https://imagej.net/plugins/linear-stack-alignment-with-sift)  
-- [[TrakEM2 plugin](https://imagej.net/plugins/trakem2/)](https://imagej.net/plugins/trakem2/)  
+- [FIJI](https://imagej.net/software/fiji/)  
+- [StackReg plugin](https://bigwww.epfl.ch/thevenaz/stackreg/)
+- [Linear Stack Alignment with SIFT plugin](https://imagej.net/plugins/linear-stack-alignment-with-sift)
+- [TrakEM2 plugin](https://imagej.net/plugins/trakem2/)
 
 This guide provides a step-by-step example using widefield images, but the same process applies to SR or EM images. For more advanced cases, consult the previous documentation.
 

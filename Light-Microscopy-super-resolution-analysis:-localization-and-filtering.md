@@ -1,16 +1,24 @@
-In this section we will explain how to do detect and filter single molecule localizations imaged in a STORM experiment to generate Super-resolution image.
+This guide explains how to detect and filter single-molecule localizations from a STORM experiment to create a super-resolution image.
 
 ## Requirements 
 
-Picasso, Nanopyx libraries and Python > 3.10. Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python with the corresponding libraries.
+You need the following software and tools: 
+ 
+- **Picasso** and **Nanopyx** libraries  
+- **Python** (version 3.10 or higher)  
+
+Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to set up Python and the required libraries.
+
 
 # 1. Spot localization
 
 ## Install the packages (only once)
 
-To perform the localization and reconstruction of the blinking fluorophores measured, the libraries Picasso and Nanopyx will be used. This step has to be done only once. First, create a new environment and install the libraries to be used in this section.
+To localize and reconstruct the blinking fluorophores measured in STORM, you will use the libraries **Picasso** and **Nanopyx**. These need to be installed only once.
 
-1. Open the console/terminal and create a new mamba environment: 
+**Steps**:
+
+1. **Create a new environment** in the terminal:
 
 ```
 mamba create --name localize_render python=3.10
@@ -19,47 +27,56 @@ mamba create --name localize_render python=3.10
 ```
 mamba activate localize_render
 ```
-3. Install Picasso package using:
+3. Install Picasso:
 ```
 pip install picassosr
 ```
-4. Install Nanopyx package using:
+4. Install Nanopyx:
 ```
 pip install nanopyx[jupyter]
 ```
-  * Tip: If you are using zsh and 4. did not work, please type `pip install "nanopyx[jupyter]"`
-  * If this did not work again, run `pip install nanopyx` and then `pip install jupyter`
+  * Tip: If you are using `zsh` and this comand does not work, please type 
+```
+pip install "nanopyx[jupyter]"
+```
+  * If this did not work again, run 
+```
+pip install nanopyx
+pip install jupyter
+```
 
-## Process the blinking image
+## Process the Blinking Image
 
-Activate the correct environment with 
+1. **Activate the environment**: 
 ```
 mamba activate localize_render
 ``` 
-and run 
+2. **Run Picasso** 
 ```
 picasso localize
 ``` 
-An empty window will open with an option pannel. Open the measurement to analyze by clicking on File --> Open movie. You only need to select one of the "*.ome.tif" files in the folder. If there are several files belonging to the same experiment named '[name]_1.ome.tif', '[name]_2.ome.tif', etc., Picasso will open all of them sequentially and join them into a single file by summing all the frames.
+This will open a window.
 
-A time stack should open. To navigate in in the image, use left and right arrows. In case the contrast of the image needs to be changed, click on View --> Contrast and select the desired min and max values. Next, to select the localization parameters, click on Analize --> Parameters. To check how the parameters work in the image, enable "Preview". 
+3. **Open your STORM data**: Go to `File > Open movie`, then select one of the `*.ome.tif` files. Picasso will automatically combine all related files (e.g., `[name]_1.ome.tif`, `[name]_2.ome.tif`) into a single time stack.
+
+4. **Adjust image contrast (if needed)**: Navigate to `View > Contrast` and set the minimum and maximum values.
+
+5. **Set Localization Parameters**: Go to `Analyze > Parameters`. Use the "Preview" feature to see how the parameters affect the image.
 
 <img width="300" alt="picasso_params" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/51c80659-9882-48ec-b7b7-a30a0c956be1">
 
 ### Parameter selection and localization
 
-The important parameters to change are
+Key parameters to adjust:
 
-- **Box side length**: the size of the box used to fit any spot found. A good practice is to have a box size > 3 times the typical size of the  spots. For instance, for a pixel size of 65nm with a PSF of around 200nm of full width at half maximum, a box size of 21 pixels is a safe choice. For a pixel size of 145nm with a PSF of around 200nm of full width at half maximum, boxes between 9 to 13 pixels are a safe option. Note that Picasso only accepts odd numbers for this parameter.
-- **Min. Net Gradient**: This is the minimum gradient for a spot to be considered. A good typical value for the samples tried so far oscillates between 900 and 2000. It can be considered as the _sensitivity_ of the algorithm.
-
-In this example, the fitting method is set to "MLE, integrated Gaussian", which has proven efficient in these images. Similarly, to have the correct photon values of the detected spots, input the correct camera parameters in the section "Photon Conversion". The parameters under the category "Photon conversion" are determined by the camera.
-
-### Optimal parameters
-
-The optimal parameters should maximize the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimizing the number of false detections in the background, where no actual molecules are present. In single molecule localization microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximizing valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimize false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
-
-![Screenshot 2024-06-17 at 17 42 40](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/86992684-9abb-4414-9c30-457799186316)
+* **Box side length**: Size of the box used to fit detected spots.
+    * Ensure the box size is at least 3× the spot size.
+    * Example: For a pixel size of 65 nm and a spot size (PSF) of 200 nm, use a box size of 21 pixels. For a pixel size of 145 nm, use 9–13 pixels.
+    * _Important_: The box size must be an odd number.
+* **Min. Net Gradient**: The minimum gradient required to recognize a spot.
+    * Suggested range: 900–2000. Higher values reduce noise but might miss faint spots.
+* **Fitting Method**: Use "MLE, integrated Gaussian" for efficient fitting.
+* **Photon Conversion Parameters**: Enter your camera-specific values to get accurate photon counts. Details on these parameters are explained in the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#faq) section.
 
 Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
 
@@ -153,6 +170,12 @@ python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0
 ```
 
 # FAQ
+
+## Optimal parameters
+
+The optimal parameters should maximize the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimizing the number of false detections in the background, where no actual molecules are present. In single molecule localization microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximizing valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimize false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
+
+![Screenshot 2024-06-17 at 17 42 40](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/86992684-9abb-4414-9c30-457799186316)
 
 ## Photon conversion parameters
 

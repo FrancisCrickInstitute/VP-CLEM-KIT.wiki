@@ -17,10 +17,11 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 # 2. How generate super resolved images
 
 * Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install python.
-* [Localize and fit the single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#spot-localization).
-* Filter the localizations and render the super resolved image using [this jupyter lab (windows version)](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or [its version for mac](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb).
+* [Localize and fit the single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
+* To filter the localizations and render the super resolved image, use [this jupyter lab (windows version)](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or [its version for mac](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb). You can find a short prior explanation [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
+* As an optional step, when many samples have to be analysed, [batch analysis](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis) can be used.
 
-FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#parameter-selection-and-localization) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
+FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
 # 3. How to align 3D stacks in z
 

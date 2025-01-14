@@ -65,6 +65,9 @@ This will open a window.
 
 <img width="300" alt="picasso_params" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/51c80659-9882-48ec-b7b7-a30a0c956be1">
 
+6. Once the correct parameters are set, click on `Analize > Localize`. After the analysis is finished, save the results in `File > Save localizations`.
+
+
 ### Parameter selection and localization
 
 Key parameters to adjust:
@@ -78,21 +81,33 @@ Key parameters to adjust:
 * **Fitting Method**: Use "MLE, integrated Gaussian" for efficient fitting.
 * **Photon Conversion Parameters**: Enter your camera-specific values to get accurate photon counts. Details on these parameters are explained in the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#faq) section.
 
-Once the correct parameters are set, click on Analize --> Localize. After the analysis is finished, save the results in File --> Save localizations.
+You can read [this reference](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optimal-parameters) as a guide to look for your optimal parameters.
 
 ### Undrift the localizations
 
-During the long imaging sessions required for SMLM, the sample or the microscope may move slightly. This unintentional movement, or "drift," can distort the final image by misplacing the detected positions of the molecules. Drift correction will thus improve the accuracy and reliability of the measurements.
+During long imaging sessions, slight movements (drift) can distort results. Correct this by:
 
-For this, close Picasso localize and open Picasso: Render by typing `picasso render`. Open the localization file (it is a **.hdf5** file) and select Postprocess > Undrift by RCC. For more details on this process, read https://picassosr.readthedocs.io/en/latest/render.html#drift-correction 
+1. Closing `Picasso: Localize`.
+2. Opening `Picasso: Render` via:
+```
+picasso render
+```
+Load the localization file (`.hdf5`).
+Go to `Postprocess > Undrift by RCC`. For more information, see the [Picasso documentation](https://picassosr.readthedocs.io/en/latest/render.html#drift-correction).
 
 # 2. Filter localizations and render images
 
-Open the notebook manager by typing `jupyter lab` on the terminal/console. Navigate to the notebook filter_render.ipynb and open it. 
+1. Open the notebook manager:
+```
+jupyter lab
+```
+2. Navigate to the `filter_render.ipynb` notebook and open it.
+3. Run each cell by clicking "Play" or pressing `Shift + Enter`.
+4. Interact with the GUI as described in the notebook.
 
-To run the notebook, run the cells one by one by cliking on the buttom play, or "shift+enter" keys. When a small gui appears, interact with it as explained in the notebook. Keep in mind that the images are saved in the folder where is the localizations file.
+Filtered images will be saved in the same folder as your localization file.
 
-Alternatively, the functionalities provided by Picasso can also be used, as explained in https://picassosr.readthedocs.io/ in the sections "filter" and "render".
+Alternatively, use Picasso's built-in filter and render tools: [Picasso Documentation](https://picassosr.readthedocs.io/en/latest/).
 
 # Optional: Batch analysis
 
@@ -114,17 +129,21 @@ Parameters sould be written in the form `-parameter_name parameter_value`.  Pica
 - Box length 27 pixels
 - Pixel Size 65nm
 
+Example command:
+
 ```
 python -m picasso localize /path-to-folder/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
 This command will analyse the files in the folder and save the localization files with and without drift correction.
 
-### Bash scripts (macOS)
+### Automating with Scripts
+
+#### Bash scripts (macOS)
 
 To run several folders in a row, one option is to create a bash script.
 
-1- Create a bash file **bash.sh** (the name is not important, but the extension has to be ***.sh**)
+1- Create a bash file `bash.sh` (the name is not important, but the extension has to be `*.sh`)
 
 2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
 
@@ -146,11 +165,11 @@ chmod u+x bash.sh
 ./bash.sh
 ```
 
-### Bash scripts (Windows)
+#### Bash scripts (Windows)
 
 To run several folders in a row, one option is to create a bash script.
 
-1- Create a bash file **bash.ps1** (the name is not important, but the extension has to be ***.ps1**)
+1- Create a bash file `bash.ps1` (the name is not important, but the extension has to be `*.ps1`)
 
 2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
 

@@ -1,8 +1,8 @@
 To overlay 3D stacks (e.g., WF, SR, or EM), the **BigWarp** plugin in FIJI is used. Below is an example workflow for overlaying super-resolution and electron microscopy images. The same steps can be applied to other image types.
 
 Make sure you have the following software and plugins installed:  
-- [[FIJI](https://imagej.net/software/fiji/)](https://imagej.net/software/fiji/)  
-- [[BigWarp plugin](https://imagej.net/plugins/bigwarp/)](https://imagej.net/plugins/bigwarp/)  
+- [FIJI](https://imagej.net/software/fiji/)
+- [BigWarp plugin](https://imagej.net/plugins/bigwarp/) 
 
 This manual is orientative and shows a limited example. For further information or for different cases, we recommend looking the previuous documentation.
 

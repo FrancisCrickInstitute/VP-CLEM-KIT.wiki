@@ -16,9 +16,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 ---
 
-# 2. How to render Super-Resolution Images
-
-## How to Generate Super-Resolved Images
+# 2. How to Generate Super-Resolved Images 
 
 1. **Install Python**  
    Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.

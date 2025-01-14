@@ -78,8 +78,6 @@ Alternatively, use Picasso's built-in filter and render tools: [Picasso Document
 
 # Optional: Batch analysis
 
-## Batch process measurements
-
 The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
 
 To batch process a folder simply type the folder name (or drag in drop into the console), e.g. 

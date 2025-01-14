@@ -12,28 +12,43 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 ## 1. Wide Field
 
-## 2. Super resolution image
+---
 
-# 2. How generate super resolved images
+# 2. Super-Resolution Images
 
-* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install python.
-* [Localize and fit the single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
-* To filter the localizations and render the super resolved image, use [this jupyter lab (windows version)](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or [its version for mac](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb). You can find a short prior explanation [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
-* As an optional step, when many samples have to be analysed, [batch analysis](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis) can be used.
+## How to Generate Super-Resolved Images
 
-FAQ: If you have questions regarding the parameters to use or about magnification in SMLM, read [the parameters selection](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters) or [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
+1. **Install Python**  
+   Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.
 
-# 3. How to stitch the tiles of the EM images
+2. **Localize and Fit Single Molecules**  
+   Follow this guide: [Localize and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
 
-* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
+3. **Filter Localizations and Render the Image**  
+   - Use the [Windows Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or the [macOS version](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb).  
+   - For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
 
-# 4. How to align 3D stacks in z
+4. **Optional: Batch Analysis**  
+   If analyzing multiple datasets, follow the [batch analysis instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis).
 
-* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks).
+## FAQ
+- For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
+- For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
-# 5. How to overlay light images onto electron microscopy images
+---
 
-* Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow).
+# 3. Stitching Tiles of EM Images
 
+To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
+---
 
+# 4. Aligning 3D Stacks in Z
+
+To align 3D stacks along the Z-axis, refer to [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks).
+
+---
+
+# 5. Overlaying Light Microscopy onto EM Images
+
+For overlaying light microscopy images onto electron microscopy data, follow [this workflow](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow).

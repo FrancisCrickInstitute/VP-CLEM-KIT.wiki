@@ -2,7 +2,7 @@ To overlay 3D stacks (e.g., WF, SR, or EM), the **BigWarp** plugin in FIJI is us
 
 Make sure you have the following software and plugins installed:  
 - [FIJI](https://imagej.net/software/fiji/)
-- [BigWarp plugin](https://imagej.net/plugins/bigwarp/) 
+- [BigWarp plugin](https://imagej.net/plugins/bigwarp) 
 
 This manual is orientative and shows a limited example. For further information or for different cases, we recommend looking the previuous documentation.
 

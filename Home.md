@@ -43,4 +43,15 @@ To align 3D stacks along the Z-axis, refer to [this guide](https://github.com/Fr
 
 # 5. Overlaying Light Microscopy onto EM Images
 
-For overlaying light microscopy images onto electron microscopy data, follow [this workflow](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow).
+1. **Prepare Super-Resolution (SR) Images for Transformation**  
+   - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  
+   - *Note: This step is optional but recommended to ensure better alignment.*
+
+2. **Transform Images Using BigWarp**  
+   - Learn how to transform the images with BigWarp by following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#2-transform-images-with-bigwarp).  
+
+3. **Overlay the EM onto the LM**  
+   - Complete the process by overlaying the electron microscopy (EM) images onto the light microscopy (LM) images using [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#3-overlay-images-in-fiji).
+
+Refer to the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#faq) for detailed explanations, tips, and troubleshooting guidance.
+

@@ -45,7 +45,7 @@ Once the contrast is set in both images, we can transform them.
 
 ## BigWarp Process
 
-BigWarp need all the functionalities of the mouse, therefore it is convenient to use a mouse instead of a trackpad for this process.
+BigWarp need all the functionalities of the mouse, therefore it is convenient to use a mouse instead of a trackpad for this process. You can find all the needed controls and shortcuts [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).
 
 1. Identify a feature recognizable in both images.
 2. Press **Space** to enter landmark mode.

@@ -37,9 +37,16 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
-# 4. Aligning 3D Stacks in Z
+# 4. Aligning 3D Stacks Along the Z-Axis
 
-To align 3D stacks along the Z-axis, refer to [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks).
+### Available Approaches
+
+1. **Automatic Alignment Using FIJI Plugins**  
+   - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
+
+2. **Manual Alignment Using TrakEM2**  
+   - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
+
 
 # 5. Overlaying Light Microscopy onto EM Images
 

@@ -79,10 +79,11 @@ For sections requiring manual adjustments:
 
 1. **Adjust Individual Sections**  
    - Scroll to the image you want to transform.  
-   - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**.  
+   - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
 <img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
 2. **Transform the Section**  
+   - Click on Layers.
    - Right-click the image and press `T` (or select **Transform**).  
    - Drag, rotate, or scale the image using the yellow box handles.  
    - Press `Enter` or **Apply Transform** to save changes.  

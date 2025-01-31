@@ -44,8 +44,8 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
   The LM image(s) can then be defined and imported [as explained here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#input-tab).  
 
 - **Define Regions Of Interest (ROIs) in MASS**  
-  Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#layer-tabs)  
-  The ROI data is stored as defined in the MASS project settings
+  Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#layer-tabs).  
+  The ROI data is stored as defined in the MASS project settings.  
 
 - **Install SBEMimage**  
   To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).  

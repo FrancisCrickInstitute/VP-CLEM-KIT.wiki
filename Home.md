@@ -35,22 +35,32 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 3. EM Targeted imaging
 
-- **Setup napari-mass plugin**
-   To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html)
-   The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#napari-mass)
+- **Setup the Microscopy Array Section Setup (MASS) napari plugin**  
+  To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
+  The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#napari-mass).  
 
-- Create napari-mass project
+- **Create MASS project**  
+  First create a MASS project to store image settings etc, so you can continue at a later time with the same setup. Follow [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#mass-interface).  
+  The LM image(s) can then be defined and imported [as explained here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#input-tab).  
 
-- Define ROIs in napari-mass
+- **Define Regions Of Interest (ROIs) in MASS**  
+  Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#layer-tabs)  
+  The ROI data is stored as defined in the MASS project settings
 
-- Setup SBEMimage
+- **Install SBEMimage**  
+  To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).  
 
-- Importing ROIs into SBEMimage
+- **Setup SBEMimage**  
+  (General instructions on SBEMimage setup for hardware etc as part of pipeline?)
 
-- EM imaging
+- **Importing ROIs into SBEMimage**  
+  ROIs can be imported in the SBEMimage Array mode following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode). Note that the location of the ROIs is defined in the napari MASS project settings, in the previous steps.
+
+- **EM imaging**  
+  (General instructions on SBEMimage imaging as part of pipeline?)
 
 ## FAQ
-- napari-mass
+- MASS
 - SBEMimage
 
 # 4. Stitching Tiles of EM Images

@@ -37,7 +37,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 - **Setup the Microscopy Array Section Setup (MASS) napari plugin**  
   To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
-  The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#napari-mass).  
+  The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#installation).  
 
 - **Create MASS project**  
   First create a MASS project to store image settings etc, so you can continue at a later time with the same setup. Follow [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#mass-interface).  

@@ -33,11 +33,29 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 - For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
 - For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
-# 3. Stitching Tiles of EM Images
+# 3. EM Targeted imaging
+
+* Setup napari-mass plugin
+
+* Create napari-mass project
+
+* Define ROIs in napari-mass
+
+* Setup SBEMimage
+
+* Importing ROIs into SBEMimage
+
+* EM imaging
+
+* napari-mass FAQ
+
+* SBEMimage FAQ
+
+# 4. Stitching Tiles of EM Images
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
-# 4. Aligning 3D Stacks Along the Z-Axis
+# 5. Aligning 3D Stacks Along the Z-Axis
 
 ### Available Approaches
 
@@ -48,7 +66,7 @@ To manually stitch EM image tiles, follow [these instructions](https://github.co
    - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
 
 
-# 5. Overlaying Light Microscopy onto EM Images
+# 6. Overlaying Light Microscopy onto EM Images
 
 1. **Prepare Super-Resolution (SR) Images for Transformation**  
    - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  

@@ -35,23 +35,23 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 3. EM Targeted imaging
 
-* Setup napari-mass plugin
+- **Setup napari-mass plugin**
+  To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html)
+  The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass)
 
-* Create napari-mass project
+- Create napari-mass project
 
-* Define ROIs in napari-mass
+- Define ROIs in napari-mass
 
-* Setup SBEMimage
+- Setup SBEMimage
 
-* Importing ROIs into SBEMimage
+- Importing ROIs into SBEMimage
 
-* EM imaging
+- EM imaging
 
 ## FAQ
-
-* napari-mass
-
-* SBEMimage
+- napari-mass
+- SBEMimage
 
 # 4. Stitching Tiles of EM Images
 

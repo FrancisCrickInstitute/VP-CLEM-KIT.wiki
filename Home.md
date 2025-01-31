@@ -35,6 +35,9 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 3. EM Targeted imaging
 
+- ** General requirements **  
+  LM images are needed for targeted EM imaging. These LM images need to have metadata such as pixel size and position information. Ideally OME-Tiff format is used.  
+
 - **Setup the Microscopy Array Section Setup (MASS) napari plugin**  
   To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
   The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#installation).  

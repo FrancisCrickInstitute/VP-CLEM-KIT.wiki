@@ -47,9 +47,11 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 * EM imaging
 
-* napari-mass FAQ
+## FAQ
 
-* SBEMimage FAQ
+* napari-mass
+
+* SBEMimage
 
 # 4. Stitching Tiles of EM Images
 

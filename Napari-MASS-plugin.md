@@ -8,6 +8,8 @@ The Microscopy Array Section Setup (MASS) napari plugin, source code and install
 After installation, a Plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**
 
+## MASS interface
+
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 
 ![napari MASS layout](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/8335155a-a2eb-4af7-b615-cb15dfd6b904)

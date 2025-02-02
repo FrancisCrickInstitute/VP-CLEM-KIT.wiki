@@ -25,7 +25,7 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
 1. **Load and Adjust Images**:  
    - Open all images and adjust their contrast if necessary.  
    - If all images were captured with the same parameters, they should have uniform contrast and display levels.
-   - Use [this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2#adjusting-contrast-for-all-open-images) macro in FIJI to change all images at the same time.  
+   - Optional: use [this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2#adjusting-contrast-for-all-open-images) macro in FIJI to change all images at the same time.  
 
 2. **Import Images**:  
    - Right-click on the black workspace and select **Import > Image**.  

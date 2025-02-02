@@ -31,11 +31,15 @@ For this guide, we will use the sample EM04788_02_substrate_02_section7, imaged 
 
 ### 3. Finalizing the Stitching
 
-1. Adjust the positions of the tiles to achieve a seamless stitch, as illustrated in the following image:
+1. **Fine-Tune Tile Positions**  
+   - Adjust the tile positions to achieve a seamless stitch.  
+   - When two images overlap, click on one and press **Space** to decrease its opacity—this helps with precise alignment.
 
-<img width="800" alt="TrakEM2 to stitch tiles aligned" src="https://github.com/user-attachments/assets/f8036d25-28eb-4463-a9db-200977ff1606" />
+   <img width="800" alt="TrakEM2 to stitch tiles aligned" src="https://github.com/user-attachments/assets/f8036d25-28eb-4463-a9db-200977ff1606" />
 
-2. Once satisfied with the result, you can resize the canvas again for a clean fit.
-3. Export the stitched image:
+2. **Resize the Canvas (Optional)**  
+   - If needed, resize the canvas again to ensure a clean, well-fitted final image.
 
-    * Right-click on the canvas and select **Export > Make flat**.
+3. **Export the Stitched Image**  
+   - Right-click on the canvas and select **Export > Make Flat** to generate the final stitched image.
+

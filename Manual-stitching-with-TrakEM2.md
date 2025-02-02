@@ -90,3 +90,24 @@ for (i = 0; i < imageIDs.length; i++) {
     run("8-bit");
     run("Invert");
 }
+```
+
+### How to Use the Macro in FIJI  
+
+Before running the macro, **adjust the `minLevel` and `maxLevel` values** to match the intensity range of your images.  
+
+#### Step 1: Determine the Correct Contrast Levels  
+1. Open one of your images in **FIJI**.  
+2. Go to **Image > Adjust > Brightness/Contrast**.  
+3. Manually adjust the contrast until the image looks correct.  
+4. Note the **Minimum** and **Maximum** values from the Brightness/Contrast window.  
+5. Replace `minLevel` and `maxLevel` in the macro with these values.  
+
+#### Step 2: Run the Macro  
+1. Open **FIJI**.  
+2. Go to **Plugins > New > Macro**.  
+3. Copy and paste the macro code into the editor.  
+4. Click **Run** to apply the changes to all open images.  
+
+This method ensures a consistent contrast adjustment across all images.
+

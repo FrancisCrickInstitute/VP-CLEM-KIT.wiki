@@ -12,6 +12,14 @@ Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT
 
 # 1. Spot localization
 
+### 🎥 Spot Localization Video Tutorial
+
+Watch this video to get started on the different steps of the process explained below. 
+
+[![How to Use This Wiki](https://img.youtube.com/vi/3kUN8sQPe20/0.jpg)](https://www.youtube.com/watch?v=3kUN8sQPe20)
+
+*(Click the image to watch the video.)*
+
 ## Process the Blinking Image
 
 1. **Activate the environment**: 
@@ -62,6 +70,14 @@ picasso render
 Load the localization file (`.hdf5`).
 Go to `Postprocess > Undrift by RCC`. For more information, see the [Picasso documentation](https://picassosr.readthedocs.io/en/latest/render.html#drift-correction).
 
+### 🎥 Undrift Video Tutorial
+
+Watch this video to learn how to correct the drift. 
+
+[![How to Use This Wiki](https://img.youtube.com/vi/_rD9vtOBxvE/0.jpg)](https://www.youtube.com/watch?v=_rD9vtOBxvE)
+
+*(Click the image to watch the video.)*
+
 # 2. Filter localizations and render images
 
 1. Open the notebook manager:
@@ -75,6 +91,14 @@ jupyter lab
 Filtered images will be saved in the same folder as your localization file.
 
 Alternatively, use Picasso's built-in filter and render tools: [Picasso Documentation](https://picassosr.readthedocs.io/en/latest/).
+
+### 🎥 Filter and Render Video Tutorial
+
+Watch this video to get started with the various steps of the process explained below. 
+
+[![How to Use This Wiki](https://img.youtube.com/vi/2fv7I0ncuYQ/0.jpg)](https://www.youtube.com/watch?v=2fv7I0ncuYQ)
+
+*(Click the image to watch the video.)*
 
 # Optional: Batch analysis
 

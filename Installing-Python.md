@@ -10,6 +10,11 @@ Once installed, the command prompt will display the word (base) in front of ever
 
 Another popular package manager is Conda. Mamba and conda commands can be used interchangeably for the purposes if this guide. Any command listed in the following manual using `mamba` will work equally well if you use `conda` instead.
 
+### 🎥 Watch this video to get started
+[![How to Use This Wiki](https://img.youtube.com/vi/_m7KlJy_dVM/0.jpg)](https://www.youtube.com/watch?v=_m7KlJy_dVM)
+
+*(Click the image to watch the video.)*
+
 ## Install the required packages
 
 To localize and reconstruct the blinking fluorophores measured in STORM, you will use the libraries **Picasso** and **Nanopyx**. These need to be installed only once.

@@ -6,23 +6,33 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 1. How to Acquire a Light Microscopy Image
 
-1. **Assemble an _openFrame_**  
-   Learn how to assemble its components step by step the _openFrame_ modular microscope system used for TomoSTORM imaging: [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe).
+### Installing and Setting Up the **_openFrame_**
+
+1. **Assemble the _openFrame_**  
+   Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging:  
+   [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe).
 
 2. **Build the _openFrame_ System**  
-   Once the individual components are assembled, to  configure the system for imaging, follow the guide: [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe).
+   Once the individual components are assembled, configure the system for imaging by following this guide:  
+   [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe).
 
 3. **Install &mu;Manager**  
-   &mu;Manager 2.0 is the primary software used for controlling the hardware components of the microscope. Learn how to install and configure it: [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager).
+   &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here:  
+   [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager).
 
-4. **Install OpenAF Autofocus Plugin**  
-   The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Use this guide to install it: [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin).
+4. **Install the OpenAF Autofocus Plugin**  
+   The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it:  
+   [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin).
 
-5. **Perform the Imaging Procedure**  
-   This section explains how to capture images using TomoSTORM, integrating STORM with array tomography for optimal results: [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).
+### Acquiring the Images
 
-6. **Acquire Low Magnification Images**  
-   Low-magnification images provide a broad view of sample sections and aid in locating regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition: [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
+1. **Perform the Imaging Procedure**  
+   Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
+   [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).
+
+2. **Acquire Low-Magnification Images**  
+   Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
+   [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 
 # 2. How to Generate Super-Resolved Images 
 

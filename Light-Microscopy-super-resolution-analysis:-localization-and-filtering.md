@@ -16,7 +16,7 @@ Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT
 
 Watch this video to get started on the different steps of the process explained below. 
 
-[![How to Use This Wiki](https://img.youtube.com/vi/3kUN8sQPe20/0.jpg)](https://www.youtube.com/watch?v=3kUN8sQPe20)
+[![How to Do Spot Localization](https://img.youtube.com/vi/uoVVcyfaDkU/0.jpg)](https://www.youtube.com/watch?v=uoVVcyfaDkU)
 
 *(Click the image to watch the video.)*
 
@@ -74,7 +74,7 @@ Go to `Postprocess > Undrift by RCC`. For more information, see the [Picasso doc
 
 Watch this video to learn how to correct the drift. 
 
-[![How to Use This Wiki](https://img.youtube.com/vi/_rD9vtOBxvE/0.jpg)](https://www.youtube.com/watch?v=_rD9vtOBxvE)
+[![How to Undrift](https://img.youtube.com/vi/jNttDbdg7vM/0.jpg)](https://www.youtube.com/watch?v=jNttDbdg7vM)
 
 *(Click the image to watch the video.)*
 
@@ -96,7 +96,7 @@ Alternatively, use Picasso's built-in filter and render tools: [Picasso Document
 
 Watch this video to get started with the various steps of the process explained below. 
 
-[![How to Use This Wiki](https://img.youtube.com/vi/2fv7I0ncuYQ/0.jpg)](https://www.youtube.com/watch?v=2fv7I0ncuYQ)
+[![How to Filter and Render](https://img.youtube.com/vi/rtNpmQzQY1Y/0.jpg)](https://www.youtube.com/watch?v=rtNpmQzQY1Y)
 
 *(Click the image to watch the video.)*
 

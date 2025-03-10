@@ -12,7 +12,7 @@ Another popular package manager is Conda. Mamba and conda commands can be used i
 
 ### 🎥 Watch this video to get started
 
-[![How to Use This Wiki](https://img.youtube.com/vi/IcAprEYYdkY/0.jpg)](https://www.youtube.com/watch?v=IcAprEYYdkY)
+[![How to Install Python](https://img.youtube.com/vi/aKGkRPRFIc0/0.jpg)](https://www.youtube.com/watch?v=aKGkRPRFIc0)
 
 *(Click the image to watch the video.)*
 

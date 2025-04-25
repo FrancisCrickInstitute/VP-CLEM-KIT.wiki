@@ -82,10 +82,6 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 - **EM imaging**  
   (General instructions on SBEMimage imaging as part of pipeline?)
 
-## FAQ
-- MASS
-- SBEMimage
-
 # 4. Stitching Tiles of EM Images
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).

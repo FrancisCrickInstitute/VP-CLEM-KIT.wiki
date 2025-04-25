@@ -43,7 +43,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
    Follow this guide: [Localize and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
 
 3. **Filter Localizations and Render the Image**  
-   - Use the [Windows Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_Win.ipynb) or the [macOS version](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render_macOS.ipynb).  
+   - Use the [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb).
    - For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
 
 4. **Optional: Batch Analysis**  

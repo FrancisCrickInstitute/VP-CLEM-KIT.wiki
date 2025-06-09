@@ -6,7 +6,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 1. Sample preparation
 
-1. **List of parts, consumables and reagents and their costs for the kit** [link to the sheet](https://drive.google.com/drive/folders/1NdHYhytE0WlnLYokhPNGX7myCizIBrbU)
+1. [**List of parts, consumables and reagents and their costs for the kit**](https://drive.google.com/drive/folders/1NdHYhytE0WlnLYokhPNGX7myCizIBrbU)
 2. [**The easyIRF protocol for cell monolayers**](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
 3. [**The easyIRF protocol for tissue**]()
 4. To serial section the easyIRF blocks, follow [this link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)

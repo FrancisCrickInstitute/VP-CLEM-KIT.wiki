@@ -4,7 +4,14 @@ Information about the various steps of the workflow is linked in the menu to the
 
 This guide provides a step-by-step workflow for performing a CLEM (Correlative Light and Electron Microscopy) measurement and processing the resulting images. Whether you’re new to CLEM or looking for a clear and organized reference, this resource covers everything from sample preparation and imaging techniques to data analysis.
 
-# 1. How to Acquire a Light Microscopy Image
+# 1. Sample preparation
+
+1. **List of parts, consumables and reagents and their costs for the kit** [link to the sheet](https://drive.google.com/drive/folders/1NdHYhytE0WlnLYokhPNGX7myCizIBrbU)
+2. [**The easyIRF protocol for cell monolayers**](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
+3. [**The easyIRF protocol for tissue**]()
+4. To serial section the easyIRF blocks, follow [this link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)
+
+# 2. How to Acquire a Light Microscopy Image
 
 ### Installing and Setting Up the **_openFrame_**
 
@@ -34,7 +41,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
    Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
    [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 
-# 2. How to Generate Super-Resolved Images 
+# 3. How to Generate Super-Resolved Images 
 
 1. **Install Python**  
    Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.
@@ -53,7 +60,7 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 - For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
 - For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
-# 3. EM Targeted imaging
+# 4. EM Targeted imaging
 
 - **General requirements**  
   LM images are needed for targeted EM imaging. These LM images need to have metadata such as pixel size and position information. Ideally OME-Tiff format is used.  
@@ -82,11 +89,11 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 - **EM imaging**  
   (General instructions on SBEMimage imaging as part of pipeline?)
 
-# 4. Stitching Tiles of EM Images
+# 5. Stitching Tiles of EM Images
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
-# 5. Aligning 3D Stacks Along the Z-Axis
+# 6. Aligning 3D Stacks Along the Z-Axis
 
 ### Available Approaches
 
@@ -97,7 +104,7 @@ To manually stitch EM image tiles, follow [these instructions](https://github.co
    - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
 
 
-# 6. Overlaying Light Microscopy onto EM Images
+# 7. Overlaying Light Microscopy onto EM Images
 
 1. **Prepare Super-Resolution (SR) Images for Transformation**  
    - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  

@@ -6,59 +6,73 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 # 1. Sample preparation
 
-1. [**List of parts, consumables and reagents and their costs for the kit**](https://drive.google.com/drive/folders/1NdHYhytE0WlnLYokhPNGX7myCizIBrbU)
-2. [**The easyIRF protocol for cell monolayers**](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
-3. [**The easyIRF protocol for tissue**]()
+1. [List of parts, consumables and reagents and their costs for the kit](https://drive.google.com/drive/folders/1NdHYhytE0WlnLYokhPNGX7myCizIBrbU)
+2. [The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
+3. [The easyIRF protocol for tissue]()
 4. To serial section the easyIRF blocks, follow [this link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)
 
-# 2. How to Acquire a Light Microscopy Image
+# 2. TomoSTORM
 
-### Installing and Setting Up the **_openFrame_**
+1. [Parts list for tomoSTORM]()
+2. Design and build of tomoSTORM light microscope 
 
-1. **Assemble the _openFrame_**  
+    1. **Assemble the _openFrame_**  
    Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging:  
    [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe).
 
-2. **Build the _openFrame_ System**  
+    2. **Build the _openFrame_ System**  
    Once the individual components are assembled, configure the system for imaging by following this guide:  
    [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe).
 
-3. **Install &mu;Manager**  
+3. Software to control imaging instruction 
+
+   1. **Install &mu;Manager**  
    &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here:  
    [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager).
 
-4. **Install the OpenAF Autofocus Plugin**  
+    2. **Install the OpenAF Autofocus Plugin**  
    The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it:  
    [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin).
 
-### Acquiring the Images
-
-1. **Perform the Imaging Procedure**  
-   Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
-   [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).
-
-2. **Acquire Low-Magnification Images**  
+4. **10x tiled imaging in Reflection Light (RL) and Widefield Fluorescence (WF) modes** 
    Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
    [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 
-# 3. How to Generate Super-Resolved Images 
+1. Lateral stitching of RL and WF images and overlay (to be completed in the page of image acquisition? - Jonny)
+7. Power titration for imaging in SMLM mode on the tomoSTORM -microscope - needs to be prepared - Jonny
+8. 100x WF acquisition on a section - Jonny
+9. SMLM acquisition on the same section – Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
+   [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).   
 
-1. **Install Python**  
+10. SMLM reconstruction 
+
+    1. **Install Python**  
    Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.
 
-2. **Localize and Fit Single Molecules**  
+    2. **Localize and Fit Single Molecules**  
    Follow this guide: [Localize and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
 
-3. **Filter Localizations and Render the Image**  
-   - Use the [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localizations, perform analysis, and save rendered images at different magnifications.
-   - For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
+    3. **Filter Localizations and Render the Image**  
+       - Use the [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localizations, perform analysis, and save rendered images at different magnifications.
+       - For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
 
-4. **Optional: Batch Analysis**  
+    4. **Optional: Batch Analysis**  
    If analyzing multiple datasets, follow the [batch analysis instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis).
 
-## FAQ
-- For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
-- For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
+    FAQ
+      - For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
+      - For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
+
+10. Axial alignment of WF and SMLM images 
+    Available Approaches
+
+    1. **Automatic Alignment Using FIJI Plugins**  
+       - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
+
+    2. **Manual Alignment Using TrakEM2**  
+       - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
+
+11. Propagate steps 8 and 10 for all the sections within the same ROI
 
 # 4. EM Targeted imaging
 
@@ -92,17 +106,6 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 # 5. Stitching Tiles of EM Images
 
 To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
-
-# 6. Aligning 3D Stacks Along the Z-Axis
-
-### Available Approaches
-
-1. **Automatic Alignment Using FIJI Plugins**  
-   - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
-
-2. **Manual Alignment Using TrakEM2**  
-   - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
-
 
 # 7. Overlaying Light Microscopy onto EM Images
 

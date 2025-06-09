@@ -74,50 +74,45 @@ This guide provides a step-by-step workflow for performing a CLEM (Correlative L
 
 11. Propagate steps 8 and 10 for all the sections within the same ROI
 
-# 4. EM Targeted imaging
+# 3. Array tomography 
 
-- **General requirements**  
-  LM images are needed for targeted EM imaging. These LM images need to have metadata such as pixel size and position information. Ideally OME-Tiff format is used.  
+1. Napari install
 
-- **Setup the Microscopy Array Section Setup (MASS) napari plugin**  
-  To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
-  The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#installation).  
+    1. To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
+    1. The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#installation).
 
-- **Create MASS project**  
+2. Tracking sections and fluorescent ROIs from LM to EM - needs more screengrabs to illustrate the process
+    1. **Create MASS project**  
   First create a MASS project to store image settings etc, so you can continue at a later time with the same setup. Follow [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#mass-interface).  
   The LM image(s) can then be defined and imported [as explained here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#input-tab).  
 
-- **Define Regions Of Interest (ROIs) in MASS**  
+    1. **Define Regions Of Interest (ROIs) in MASS**  
   Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#layer-tabs).  
   The ROI data is stored as defined in the MASS project settings.  
 
-- **Install SBEMimage**  
-  To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).  
+3. **Post-staining the sections** to add electron contrast follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast).
 
-- **Setup SBEMimage**  
-  (General instructions on SBEMimage setup for hardware etc as part of pipeline?)
+4. **SBEMimage install on Phenom Pharos**. To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).
 
-- **Importing ROIs into SBEMimage**  
-  ROIs can be imported in the SBEMimage Array mode following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode). Note that the location of the ROIs is defined in the napari MASS project settings, in the previous steps.
+5. **Array tomography on the Phenom Pharos**
+    - Importing ROIs into SBEMimage: ROIs can be imported in the SBEMimage Array mode following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode). Note that the location of the ROIs is defined in the napari MASS project settings, in the previous steps.
 
-- **EM imaging**  
-  (General instructions on SBEMimage imaging as part of pipeline?)
+6. **EM image processing: Manual lateral tile stitching**
+    - To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
 
-# 5. Stitching Tiles of EM Images
+7. **EM Image processing: Manual axial image registration**
+    - Perform a manual axial alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
 
-To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
+# 4. Correlative image processing: Overlay of LM and EM images
 
-# 7. Overlaying Light Microscopy onto EM Images
+  1. **Prepare Super-Resolution (SR) Images for Transformation**  
+       - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  
+       - *Note: This step is optional but recommended to ensure better alignment.*
 
-1. **Prepare Super-Resolution (SR) Images for Transformation**  
-   - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  
-   - *Note: This step is optional but recommended to ensure better alignment.*
+  2. **Transform Images Using BigWarp**  
+       - Learn how to transform the images with BigWarp by following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#2-transform-images-with-bigwarp).  
 
-2. **Transform Images Using BigWarp**  
-   - Learn how to transform the images with BigWarp by following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#2-transform-images-with-bigwarp).  
-
-3. **Overlay the EM onto the LM**  
-   - Complete the process by overlaying the electron microscopy (EM) images onto the light microscopy (LM) images using [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#3-overlay-images-in-fiji).
+  3. **Overlay light microscopy (LM) images onto the electron microscopy (EM) images** using [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#3-overlay-images-in-fiji).
 
 Refer to the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#faq) for detailed explanations, tips, and troubleshooting guidance.
 

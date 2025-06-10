@@ -2,7 +2,7 @@ Welcome to the VP-CLEM-KIT wiki!
 
 Information about the various steps of the workflow is linked in the menu to the right of this page.
 
-This guide provides a step-by-step workflow for performing a CLEM (Correlative Light and Electron Microscopy) measurement and processing the resulting images. Whether you’re new to CLEM or looking for a clear and organized reference, this resource covers everything from sample preparation and imaging techniques to data analysis.
+This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workflow (Visual Proteomics Correlative Light and Electron Microscopy)from everything you need to get started in the laboratory, from list of parts, consumables and reagents to preparing samples for imaging with light and electron microscopy and  data processing the resulting images. Whether you’re new to CLEM or looking for a clear and organised reference, this resource covers everything to get you started.
 
 # 1. Sample preparation
 

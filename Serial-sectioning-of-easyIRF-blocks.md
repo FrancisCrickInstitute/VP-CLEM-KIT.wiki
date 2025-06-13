@@ -1,4 +1,4 @@
-Sectioning for array tomography requires skill, time and resources, therefore as part of the VP-CLEM KIT pipeline, we suggest sending polymerised blocks to your local Electron Microscopy facility for sectioning by the specialist. We are, however, providing guidelines and resources to get started if you are interested to learn about ultra-microtomy. Below are the guidelines that we have used to produce ribbons for the VP -CLEM KIT pipeline. Before getting started on the protocol below, read these guidelines to get familiar with different parts of the ultramicrotome 
+Sectioning for array tomography requires skill, time and resources, therefore as part of the VP-CLEM KIT pipeline, we suggest sending polymerised blocks to your local Electron Microscopy facility for sectioning by the specialist. Below are the guidelines and resources we have used to produce ribbons for the VP -CLEM KIT pipeline. 
 
 # Sectioning easy-IRF blocks for Array tomography
 
@@ -54,21 +54,29 @@ Safety critical: All procedure designated safety critical must be performed in t
 ### Sample Trimming
 * Insert and secure the sample holder into the cantilever
 * Insert and secure the 90 degree diamond trimmer knife into the knife holder
-* Align the sample into the trimmer (see resources about on how to align a knife into the sample)
-* Trim the block to produce parallel sides, a leading and trail edge (500 micronmeter to 1mm2 max) and asymetrical sides (~ 500 micronmeters for orientation) using 90 degree diamond trimmer. 
+* Align the sample into the trimmer 
+* Trim the block to produce parallel sides, a leading and trail edge (500 micronmeter to 1mm2 max)
+* Trim asymetrical sides ~ 500 micronmeters (for orientation of sections)
 
 Note
 A 90 degree diamond trimmer was used to trim the sides of the mesa so that the section size stayed the same across the ribbons for downstream analysis. However, a glass knife or a razor blade can be used if a 90 degree trimmer is not available.
 
 ### Sectioning
-* Remove the trimmer and Secure the 45 degree ultra histo Jumbo diamond knife onto the knife holder (make sure the clearance angle is zero degrees).
+* Remove the trimmer and secure the 45 degree ultra histo Jumbo diamond knife onto the knife holder (make sure the clearance angle is set to zero degrees).
 * Align the block into the knife
-*  an ITO coverslip onto a petri dish using tweezers
-* Check which side of the coverslip is coated with the ITO using a multimeter
+* Place ITO coverslip onto a petri dish using tweezers
+* Check which side of the coverslip is coated with the ITO using a multimeter (settings used....)
 * Glow discharge the ITO (settings used ......)
-* Secure the 45 degree ultra histo diamond knife on the **chuck**
-* Place the paper clip at the back of the boat
+* Place the paper clip at the back of the knife boat
 * Place the ITO into the boat with the coated and glow discharge side facing up
+* Fill the boat with water
+* Place the cover....
+* Cut sections at 200 nm feed at speed 0.8 mm/sec
+* Remove cover and pry the sections towards the end of the boat using an eye lash and secure them to the back
+* Remove the water on the boat slowly using a syringe
+* Lift up the ITO with sections using twizzers
+* Let the coverslip dry and place it in the petri dish and store in the dark at 4 degrees and image within 48hrs (sections can be imaged up to a week later......)
+
 
 
 

@@ -9,31 +9,30 @@ Ensure you are familiar with all the relevant local Health and Safety documents 
 Safety critical: All procedure designated safety critical must be performed in the fume hood (where appropriate) and the following PPE - lab coats, gloves, eye protection.
 
 ## Materials and Chemicals
+* Liquid Nitrogen (LN2)
+* Jeweller Saw
+* Saw and Blades
 * Dummy resin blocks (made with LR White or Epon resin)
 * Superglue
-* Blu Tack
+* Blu Tac
 * Parafilm
-* 13 mm Indium Tin Oxide (ITO)coverslips
-* Paper clip
-* Razor blade
-* 90 degree diamond trimming knife (Diatome) or Glass-knives or Razor blades
+* 13 mm Indium Tin Oxide (ITO) coverslips
+* Paper clips
+* Razor blades
+* 90 degree diamond trimming knife (Diatome)
 * 45 degree Ultra-Histo Jumbo Knife (Diatome)
+* Reverse fine tip tweezer (e.g. Dumont Type 7 Stainless Steel 0.17 x 0.10 mm) Agar Scientific
 * 20 ml syringes
 * 22 micrometer filters
 * Distilled water
 * Needles
-* Tweezer (e.g. Dumont Type 7 Stainless Steel 0.17 x 0.10 mm) Agar Scientific
-* Liquid Nitrogen (LN2)
-* Jeweller Saw and Blades
 * Petri dishes
 * Sanding paper
-* Multimeter
-
 
 ## Equipment needed
-* Ultra microtome
-* Glow discharge 
-
+* Ultramicrotome
+* Glow discharger
+ 
 ## Procedure:
 ### Coverslip Removal
 * Locate the coverslips from the polymerised blocks
@@ -45,37 +44,51 @@ Safety critical: All procedure designated safety critical must be performed in t
 
 ### Sample Mounting
 * Orientate cells using the ultramicrotome
-* Cut a piece of a polymerised block with cells (~2 mm2) using a razor blade
-* Rough the dummy block on a sand paper and secure on the chuck holder
+* Rough the dummy block on a sand paper
+* Cut a piece of a polymerised block with cells (~2 mm2) using a razor blade and place aside
+* Secure the dummy block into chuck holder
 * Mount the piece of polymerised block into a dummy resin block using superglue
 
-![2](https://github.com/user-attachments/assets/518c1d59-5a0a-474b-888e-0c9da807f6b6)
+![Untitled](https://github.com/user-attachments/assets/94d8a11c-28a6-47cd-91e3-cf896db0f5f3)
 
 ### Sample Trimming
+* Trim the block with a razor blade to about 1.5 mm2
 * Insert and secure the sample holder into the cantilever
+* Set the clearance angle to 6 degrees
 * Insert and secure the 90 degree diamond trimmer knife into the knife holder
-* Align the sample into the trimmer 
-* Trim the block to produce parallel sides, a leading and trail edge (500 micronmeter to 1mm2 max)
-* Trim asymetrical sides ~ 500 micronmeters (for orientation of sections)
+* Decide which sides will be parallel
+* Rotate the block until the longest side is parallel to the knife
+* Align the longest side of the sample into the knife trimmer 
+* Move to the far right of the block and trim 10 micrometer deep at 500nm, speed 1.0mm/sec (leading edge)
+* Move to the far left of the block and trim 10 micrometer deep at 100nm, speed 1.0mm/sec (trail edge)
+* Rotate the block 90 degrees clockwise 
+* Move to the far left of the block and trim 10 micrometer deep at 500nm, speed 1.0mm/sec (trail edge)
+* Move to the far right of the block and rotate clockwise by 10 - 20 degrees and trim 10 micrometer deep at 500nm, speed 1.0mm/sec (trail edge) to produce asymetrical sides (for orientation of sections)
 
 Note
 A 90 degree diamond trimmer was used to trim the sides of the mesa so that the section size stayed the same across the ribbons for downstream analysis. However, a glass knife or a razor blade can be used if a 90 degree trimmer is not available.
 
 ### Sectioning
-* Remove the trimmer and secure the 45 degree ultra histo Jumbo diamond knife onto the knife holder (make sure the clearance angle is set to zero degrees).
+* Remove the knife trimmer and set clearance angle to zero degrees
+* Secure the 45 degree ultra-histo Jumbo diamond knife onto the knife holder 
 * Align the block into the knife
-* Place ITO coverslip onto a petri dish using tweezers
-* Check which side of the coverslip is coated with the ITO using a multimeter (settings used....)
+* Place and secure the paper clip at the back of the knife boat
+* Place ITO coverslip onto a petri dish with parafilm using tweezers and check which side of the ITO coverslip is coated with the ITO using a multimeter
 * Glow discharge the ITO (settings used ......)
-* Place the paper clip at the back of the knife boat
 * Place the ITO into the boat with the coated and glow discharge side facing up
 * Fill the boat with water
-* Place the cover....
+
+![Untitled](https://github.com/user-attachments/assets/b9a347e7-c018-4bd6-8f65-fc950a098be9)
+
+* Place the cover over the bath ....
 * Cut sections at 200 nm feed at speed 0.8 mm/sec
-* Remove cover and pry the sections towards the end of the boat using an eye lash and secure them to the back
-* Remove the water on the boat slowly using a syringe
-* Lift up the ITO with sections using twizzers
-* Let the coverslip dry and place it in the petri dish and store in the dark at 4 degrees and image within 48hrs (sections can be imaged up to a week later......)
+* Remove cover, and using an eye lash, push sections towards the ITO and secure the first section onto the ITO
+* Remove the water on the boat slowly using a syringe, sections should stay on the ITO
+* Carefully remove the ITO with sections using twizzers
+* Let the coverslip dry and place it in the petri dish and store in the dark at 4 degrees and image within 48hrs
+
+Note 
+Sections can be stored and imaged up to 2 weeks later, however we advise to image them within 48 hours.
 
 
 

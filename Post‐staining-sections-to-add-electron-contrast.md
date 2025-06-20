@@ -19,7 +19,7 @@ Safety critical: All procedure designated safety critical must be performed in t
 * Hot plate
 * Beakers
 * SEM Stubs
-* Carbon sticky tape
+* Carbon sticky tab
 * Silver paint
 * Twizzers for stubs
  

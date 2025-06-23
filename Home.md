@@ -95,7 +95,7 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
 4. **SBEMimage install on Phenom Pharos**. To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).
 
 5. **Array tomography on the Phenom Pharos**
-    - Importing ROIs into SBEMimage: ROIs can be imported in the SBEMimage Array mode following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode). Note that the location of the ROIs is defined in the napari MASS project settings, in the previous steps.
+    - To perform array tomography on the Phenon Pharos, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode).
 
 6. **EM image processing: Manual lateral tile stitching**
     - To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).

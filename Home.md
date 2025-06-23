@@ -39,7 +39,7 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
    Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
    [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 
-1. Lateral stitching of RL and WF images and overlay (to be completed in the page of image acquisition? - Jonny)
+1. **Lateral stitching of RL and WF images and overlay** 
    Stitching of low-magnification images produces a single image of all the sections and helps to locate region of interests and to navigate the sample.
 
    [Lateral stitching](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Lateral-stitching-of-RL-and-WF-images-and-overlay).

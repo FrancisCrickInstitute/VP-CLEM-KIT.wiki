@@ -40,6 +40,9 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
    [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 
 1. Lateral stitching of RL and WF images and overlay (to be completed in the page of image acquisition? - Jonny)
+   Stitching of low-magnification images produces a single image of all the sections and helps to locate region of interests and to navigate the sample.
+   [Lateral stitching](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Lateral stitching of RL and WF images and overlay).
+
 7. Power titration for imaging in SMLM mode on the tomoSTORM -microscope - needs to be prepared - Jonny
 8. 100x WF acquisition on a section - Jonny
 9. SMLM acquisition on the same section – Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  

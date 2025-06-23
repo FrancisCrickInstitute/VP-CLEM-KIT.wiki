@@ -1,6 +1,6 @@
 # Assembly of an _openFrame_
 
-The TomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/). This technique can also be implemented on any automated epi-illuminated microscope. More details can be found in the [_openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219).
+The tomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/). This technique can also be implemented on any automated epi-illuminated microscope. More details can be found in the [_openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219).
 
 This page contains some general assembly guidance for completed openFrame layers and transillumination parts and shows how to connect the individual layers. The openFrame is composed of stackable layers. These layers have dove-tail connections and screwable locking clamps to attach the stacked layers together in position. 
 
@@ -28,11 +28,11 @@ The diagram below shows the assembled layers used in the openFrame used for Tomo
 
 The video below describes the role of all the layers and components in the TomoSTORM openFrame.
 
-
+- [tomoSTORm openFrame layer and components explanation (video) need to add youtube!!!!]()
 
 The tomoSTORM light microscope, based on the modular low-cost open-source openFrame
-microscope stand, was designed to image serial ultrathin easyIRF sections in Reflection, Widefield fluorescence and SMLM modalities.
-tomoSTORM was built on an openFrame base layer (OF-LL-BP) with M6 screw mounting holes to attach the frame to an optical bench or breadboard. 
+microscope stand, is designed to image serial ultrathin easyIRF sections in reflection, widefield fluorescence and SMLM modalities.
+The tomoSTORM microscope is built on an openFrame base layer (OF-LL-BP) with M6 screw mounting holes to attach the frame to an optical bench or breadboard. 
 
 Above the base layer is the detection layer (OF-LL-65) which contains a a 100% reflective 45 degree mirror. This mirrors reflects the reflected or fluorescence signal to the imaging camera. 
 
@@ -40,42 +40,26 @@ The camera used is the TE-cooled CellCam Kikker 100MT CMOS camera, combined with
 
 The tube lens (Olympus 180mm tube lens, SWTLU-C) is mounted vertically on the side of the openFrame detection layer inside the adapter before the motic demagnifier. 
 
-The openFrame epi illumination layer (Cairn Research Ltd, DCG/UNI/EMA) is directly above the detection layer. The imaging modality can be manually switched by sliding the cubes into position using the external handle. 
+The openFrame epi illumination layer (Cairn Research Ltd, DCG/UNI/EMA) is directly above the detection layer. The imaging modality can be manually switched by sliding the cubes into position using the external slider handle (see photo below). 
 
-The RF cube incorporated
-a 10:90 R:T beamsplitter (Thorlabs BSN10R) and a neutral density ND4 filter (Thorlabs ND40B)
-positioned in the excitation filter port of the cube to limit the excitation laser power to avoid
-photobleaching the sample. The reflection contrast was due to the refractive index difference at the
-sample/substrate and sample/air interface. A multiband fluorescent cube included a dichroic
-beamsplitter for excitation laser lines at 405 nm, 465 nm and 635 nm (Chroma
-ZT405/465/625/825rpc-UF2) and complementary multiband excitation (Chroma
-ZET405/465/625/825x) and emission filters (Chroma ZET405/465/625/825m).
-The optical fibre-coupled excitation source entered through the side port of the epi-illumination layer
-via a critical illumination unit. The multiline multimode diode laserbank provided excitation at 405 nm
-(0.35 W), 465 nm (3.5 W), 520 nm (1 W) and 635 nm (0.7 W) via a single multimode optical fibre
-(Thorlabs M59L02 1000 um 0.5 NA). This optical fibre was vibrated using a de-speckler unit (Cairn
-Research Ltd) to mix the propagating optical modes, and was butt-coupled to a 20 cm long square
-core fibre (OBS Fiber, 1000 μm core, 0.22 NA). The square core optical fibre further enhanced the
-mixing of the optical modes to provide approximately uniform power density via critical illumination
-across the ~70 μm x 70 μm FOV, and therefore approximately uniform achievable resolution. The
-critical illumination module included a zoom lens to image the square core of the fibre onto an
-adjustable rectangular aperture to maximise the power transmitted to the sample. This aperture was
-imaged onto the sample to enable accurate tessellation for tiled imaging with minimal photobleaching
-outside the square FOV that was set to match the observable FOV on the rectangular CMOS sensor.
-The focus layer (Cairn Research Ltd, P1500/OBJ/NEC) incorporated a stepper motor-based z-stage
-(Cairn Z-Act) that supported a manually adjustable objective lens turret for 4 RMS thread objectives
-(Thorlabs OT1). The objective lenses used were a 10x/ 0.3 NA objective lens (Amscope PF10X-INF) and
-a 100x/ 1.3 NA objective lens (Amscope PF100X-INF). The focus layer also contained a 775 nm short
-pass dichroic beamsplitter (Chroma ZT775sp-2p) to introduce infrared radiation from a
-superluminescent diode (SLD) source (Lightley et al., 2023) which was focused onto the microscope
-sample plane to provide an autofocus signal. The autofocus was used to continuously correct for drift
-during SMLM acquisitions.
-The stage adapter layer sat above the focus layer, and supported an encoded motorised microscope
-xy stage (Märzhäuser Wetzlar GmbH, SCAN IM 130 x 85) used for image tiling and moving between
-selected ROIs in sequential serial sections. A Märzhäuser TANGO 2 DT controller was used to control
+Inside the epi-illumination layer is 2 dichroic cubes, a reflection imaging cube and a fluorescence cube. The cubes can be added by removing the magnetic covers on the side of the epi illumination layer and placing the cairn dichroic cubes inside their respective mounts on either side of the layer.
 
-26
-the xy stage and interface to the 2-axis joystick. A transillumination pillar was positioned above the
+The reflection cube is assembled using a 10:90 Reflection:Transmission beamsplitter (Thorlabs BSN10R) and a neutral density ND4 filter (Thorlabs ND40B)
+positioned in the excitation filter port of the cube.
+
+The fluorescence cube can be changed depending on the fluorescent label being used. The cube used in the tomoSTORM paper is a multiband fluorescent cube composed from a dichroic beamsplitter for excitation laser lines at 405 nm, 465 nm and 635 nm (Chroma ZT405/465/625/825rpc-UF2) and complementary multiband excitation (Chroma ZET405/465/625/825x) and emission filters (Chroma ZET405/465/625/825m). The tip and tilt of both cube mounts, for the reflection and fluorescent cubes, can be adjusted independently using an allen key and the external silver adjustments outside the layer.
+
+The critical illuminator is mounted to the side port of the epi-illuminator layer and locked in place using the screw clamp. The critical illuminator is has a square core fibre which is imaged to a square mask inside the critical illuminator body. The size of the square core fibre image can be adjusted by using the zoom lens controls inside the illuminator. Ensure the fluorescent signal is below the ELV when adjusting the zoom lens. The square mask size and position in both XY axes can be adjusted using external screw adjusters. The square core should be adjusted in size to be within the viewable region within the sensor of the camera and the image of the fibre core should be slightly larger than the aperture of the mask. The tip contorls on the mirror allow position of the illumination in the centre of the FOV.
+
+The focus layer (Cairn Research Ltd, P1500/OBJ/NEC) is the next layer which incorporates a stepper motor-based z-stage
+(Cairn Z-Act) that can support a manually adjustable objective lens turret for 4 RMS thread objectives
+(Thorlabs OT1). The objective lenses used are a 10x/ 0.3 NA objective lens (Amscope PF10X-INF) and
+a 100x/ 1.3 NA objective lens (Amscope PF100X-INF). 
+
+The focus layer also contained a 775 nm short pass dichroic beamsplitter (Chroma ZT775sp-2p) in a cairn dichroic cube to introduce infrared radiation from a superluminescent diode (SLD) autofocus source. The autofocus unit (Cairn) is attached to the side port of the focus layer. The SLD is fibre coupled and the fibre should be connected into the fibre adapter plate (thorlabs SM1FCA) in the autofocus unit. The cylindrical lens positions are adjusted respectively using the non-rotating translating mount on the autofocus unit and the screws inside the slots located on the bottom of the unit. This allows independent positioning of the two cylindrical lenses. See the OpenAF publication (Lightley et al., 2023) for more information on the required alignment for the autofocus. However the beam should be an almost collimated ellipse. The unit has two tip and tilt controls to control the beam propogation to the back of the objective. Ensure the beam is collimated and in the centre of the axis at the back of the objective. The reflected signal from the sample is imaged onto the autofocus camera (FLIR Chameleon). The position of the image on the camera is adjusted using the third set of tip and tilt mirror controls on the back of the autofocus unit.
+
+The stage adapter layer sits above the focus layer, and supports an encoded motorised microscope xy stage (Märzhäuser Wetzlar GmbH, SCAN IM 130 x 85) used for image tiling and moving between selected ROIs in sequential serial sections. A Märzhäuser TANGO 2 DT controller was used to control 
+the xy stage and interface to the 2-axis joystick. A transillumination pillar is mounted using screws above the
 sample supporting a white LED source (Cairn MonoLED).
 
 ---
@@ -105,7 +89,9 @@ A dedicated tutorial guide can also be downloaded here:
 
 # Installing OpenAF Autofocus Plugin
 
-The OpenAF autofocus system is used to maintain focus during TomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219).
+The OpenAF autofocus system is used to maintain focus during TomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219) and shown in this example video 
+
+- [openAF example video](https://www.youtube.com/watch?v=7eGxwots9gM&t=5s).
 
 ### Installation and Setup  
 To install and operate OpenAF, follow the instructions in the [OpenAF GitHub repository](https://github.com/ImperialCollegeLondon/openAF).  

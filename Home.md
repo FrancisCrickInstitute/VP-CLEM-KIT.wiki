@@ -13,7 +13,8 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
 
 # 2. TomoSTORM
 
-1. [Parts list for tomoSTORM]()
+1. [Parts list for tomoSTORM](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)
+
 2. Design and build of tomoSTORM light microscope 
 
     1. **Assemble the _openFrame_**  

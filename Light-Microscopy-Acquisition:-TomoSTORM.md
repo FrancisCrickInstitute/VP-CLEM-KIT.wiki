@@ -28,7 +28,7 @@ The diagram below shows the assembled layers used in the openFrame used for Tomo
 
 The video below describes the role of all the layers and components in the TomoSTORM openFrame.
 
-- [tomoSTORm openFrame layer and components explanation (video) need to add youtube!!!!]()
+- [tomoSTORM openFrame layer and components explanation (video) need to add youtube!!!!]()
 
 The tomoSTORM light microscope, based on the modular low-cost open-source openFrame
 microscope stand, is designed to image serial ultrathin easyIRF sections in reflection, widefield fluorescence and SMLM modalities.
@@ -138,6 +138,8 @@ A tiled image should be captured using [MicroMagellan](https://micro-manager.org
 - [MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)
 - [MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
 
+You need to have done a pixel size calibration prior to using MicroMagellan for both the 10x and 100x objectives respectively.
+
 ### Pixel Size Calibration
 Before using MicroMagellan, **calibrate the pixel size** for each objective and camera combination.  
 This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://micro-manager.org/Pixel_Calibrator_Plugin).
@@ -152,6 +154,15 @@ This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://m
    - Create a configuration group to manually switch between objectives and update metadata.
 
 ### Locating Sample Sections
-Using the "Explore" button in MicroMagellan, navigate across the coverslip to identify and map the sections.
+Using the "Explore" button in MicroMagellan, navigate across the coverslip to identify and map the sections. You can use a 0 percent overlap and use the accuracy of the encoded XY stage to make a naive stitch of the image. If you want to have an overlap percentage between tiles, you will need to use a stitching software like BigSTitcher in FIJI. This can be challenging as the sections ay not always be in perfect ribbons and there can be whole FOVs between section without structure or sections needed in order to fully stitch the whole FOV.
+
+Once the area you want to image has all been explored, you can use the grid and surfaces tab to create a new grid. You can increase the number of rows and columns to cover the whole area to be imaged. You can then name the grid and on the main microMagella tab export the positions to the MicroManager Position List.
+
+Then using the multi-dimensional acquisition software, you can select to image the multiple positions and save the images. 
+
+To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations.
+
+[transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
+
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)

@@ -92,8 +92,8 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
 
 1. Napari install
 
-    1. To install napari, please follow [these instructions](https://napari.org/stable/tutorials/fundamentals/installation.html).  
-    1. The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/napari-mass?tab=readme-ov-file#installation).
+    1. To install napari, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-plugin).  
+    1. The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-plugin).
 
 2. Tracking sections and fluorescent ROIs from LM to EM - needs more screengrabs to illustrate the process
     1. **Create MASS project**  
@@ -106,7 +106,7 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
 
 3. **Post-staining the sections** to add electron contrast follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast).
 
-4. **SBEMimage install on Phenom Pharos**. To install SBEMimage, please follow [these instructions](https://sbemimage.readthedocs.io/en/latest/installation.html).
+4. **SBEMimage install on Phenom Pharos**. To install SBEMimage, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-SBEMimage).
 
 5. **Array tomography on the Phenom Pharos**
     - To perform array tomography on the Phenon Pharos, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode).

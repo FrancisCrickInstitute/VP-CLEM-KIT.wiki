@@ -32,6 +32,7 @@ When opening, first the project file needs to be selected. This can either be a 
 After selecting a project file, other parameters can be set, and then the ‘Initialise project’ button to enable the next tab.
 
 ![MASS plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/d184d95d-25f1-4ed0-ab9d-47d9567222ce)
+
 ![MASS plugin project](https://github.com/user-attachments/assets/facdc980-323d-4d4e-adcc-000e437a8cd6)
 
 ## Input tab

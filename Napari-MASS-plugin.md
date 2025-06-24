@@ -50,7 +50,7 @@ Each MASS layer tab has controls relevant to the corresponding layer.
 
 ![MASS plugin sample](https://github.com/user-attachments/assets/bfee4fad-7ef2-4eec-b157-2b1195e36f6c)
 
-Matching layers in napari layer controls
+Matching layers in napari layer controls.
 
 ![napari layer controls](https://github.com/user-attachments/assets/ca44b7c9-2367-46d4-8a74-26abd8129e37)
 
@@ -63,6 +63,8 @@ https://napari.org/stable/tutorials/fundamentals/viewer.html
 
 Sample sections can be defined using the standard napari layer controls.
 
+![napari plugin 4 sections](https://github.com/user-attachments/assets/5a45ee35-8c87-42b9-aa9f-1368457ac567)
+
 For the sample layer, sections can be copied as follows:
 * Select one of the shape modification modes:
 ![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
@@ -71,6 +73,8 @@ For the sample layer, sections can be copied as follows:
 * Click on the view at the desired (centre) position
 * A copy of the selected shape will be created
 
+## Defining Regions of Interest (ROIs)
+
 To populate the template view at the bottom right, select the desired layer first (e.g. Sample), then select the ‘Populate’ button at the bottom.
 This will populate the template view with the image data based on annotated shapes of the selected layer.
 Now the desired layer for template annotation needs to be selected (e.g. Rois), and shapes can be drawn in the template view in the same way as in the main view. To add a polygon shape, select the create polygon mode:
@@ -78,7 +82,12 @@ Now the desired layer for template annotation needs to be selected (e.g. Rois), 
 
 Then click to add polygon edges, finally pressing Escape to exit polygon creation.
 
+![napari plugin 4 roi](https://github.com/user-attachments/assets/1151cde9-d052-452b-ae0c-1d01f7056674)
+
 When done annotating template shapes, while the same layer is selected (e.g. Rois), the bottom ‘Propagate’ button can be selected to propagate the template annotation(s) to all the sections.
+
+![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
+
 The output data is automatically stored in the folder/file that was selected on the ‘Project’ tab. (e.g. /mass/data.mass.json). This is the file that can be imported into e.g. SBEMimage.
 
 

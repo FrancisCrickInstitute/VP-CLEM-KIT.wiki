@@ -53,7 +53,7 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
    [100x Widefield fluorescence (WF) acquisition on a section](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#100x-Widefield-fluorescence-(WF)-acquisition-on-a-section).
 
 9. SMLM acquisition on the same section – Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
-   [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).   
+   [SMLM acquisition on the same section](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#SMLM-acquisition-on-the-same-section).   
 
 10. SMLM reconstruction 
 

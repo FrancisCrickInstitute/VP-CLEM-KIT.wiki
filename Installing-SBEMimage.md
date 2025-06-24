@@ -12,7 +12,7 @@ Phenom Pharos support will be included in the main Windows installer version NEW
 
 This involves using git clone as also described in the above installation instructions.
 The ['main'](https://github.com/SBEMimage/SBEMimage) branch of SBEMimage will only support Phenom Pharos in the release LATER THEN 2020.12.
-This being the case, the ['dev'](https://github.com/SBEMimage/SBEMimage/tree/dev) branch should be used to clone for Phenom Pharos support.
+Alternatively, the ['dev'](https://github.com/SBEMimage/SBEMimage/tree/dev) branch should be used to clone for Phenom Pharos support.
 
 For reference
 * SBEMimage github page: https://github.com/SBEMimage/SBEMimage

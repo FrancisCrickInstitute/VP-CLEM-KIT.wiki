@@ -109,7 +109,7 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
 4. **SBEMimage install on Phenom Pharos**. To install SBEMimage, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-SBEMimage).
 
 5. **Array tomography on the Phenom Pharos**
-    - To perform array tomography on the Phenon Pharos, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/SBEMimage-Array-mode#sbemimage-array-mode).
+    - To perform array tomography on the Phenon Pharos, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Array tomography#array tomography).
 
 6. **EM image processing: Manual lateral tile stitching**
     - To manually stitch EM image tiles, follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).

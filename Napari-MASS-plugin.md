@@ -59,11 +59,13 @@ https://napari.org/stable/tutorials/fundamentals/viewer.html
 
 ## Defining sample sections
 
-![MASS sample controls](https://github.com/user-attachments/assets/6353cff1-6b1a-4bd6-877c-478987eb0bd6)
-
 Sample sections can be defined using the standard napari layer controls.
 
 ![napari plugin 4 sections](https://github.com/user-attachments/assets/5a45ee35-8c87-42b9-aa9f-1368457ac567)
+
+### Copying sample sections
+
+![MASS sample controls](https://github.com/user-attachments/assets/6353cff1-6b1a-4bd6-877c-478987eb0bd6)
 
 For the sample layer, sections can be copied as follows:
 * Select one of the shape modification modes:

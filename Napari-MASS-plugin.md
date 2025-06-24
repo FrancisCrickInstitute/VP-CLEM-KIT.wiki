@@ -24,15 +24,14 @@ For reference:
 
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 
-![napari MASS layout](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/8335155a-a2eb-4af7-b615-cb15dfd6b904)
-
+![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
 
 ## Project tab
 
 When opening, first the project file needs to be selected. This can either be a new project, or an existing one, which will store information like which images to use and other parameters. To select the project file select the […] button to the right of ‘Filename’.
 After selecting a project file, other parameters can be set, and then the ‘Initialise project’ button to enable the next tab.
 
-![MASS plugin](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
+![MASS plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/d184d95d-25f1-4ed0-ab9d-47d9567222ce)
 
 ## Input tab
 

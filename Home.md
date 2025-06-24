@@ -44,7 +44,10 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
 
    [Lateral stitching](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Lateral-stitching-of-RL-and-WF-images-and-overlay).
 
-7. Power titration for imaging in SMLM mode on the tomoSTORM -microscope - needs to be prepared - Jonny
+7. **Power titration for imaging in SMLM mode on the tomoSTORM - microscope**
+   Determining the optimal power density for SMLM acquisitions:
+   [Power Titration](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Power-Titration).
+
 8. 100x WF acquisition on a section - Jonny
 9. SMLM acquisition on the same section – Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
    [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).   

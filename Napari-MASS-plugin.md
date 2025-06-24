@@ -20,20 +20,21 @@ For reference:
 * Developer installation notes: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
 * Running napari-mass as container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md
 
+
 ## napari MASS interface
 
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 
 ![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
 
+
 ## Project tab
 
 When opening, first the project file needs to be selected. This can either be a new project, or an existing one, which will store information like which images to use and other parameters. To select the project file select the […] button to the right of ‘Filename’.
 After selecting a project file, other parameters can be set, and then the ‘Initialise project’ button to enable the next tab.
 
-![MASS plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/d184d95d-25f1-4ed0-ab9d-47d9567222ce)
-
 ![MASS plugin project](https://github.com/user-attachments/assets/facdc980-323d-4d4e-adcc-000e437a8cd6)
+
 
 ## Input tab
 
@@ -43,12 +44,24 @@ This will load the image(s) and any existing annotation data, display the layers
 ![MASS plugin input](https://github.com/user-attachments/assets/a537e8c7-a10c-4127-973b-f7adb53f3d01)
 
 
-## Layer tabs
+## Layers
 
-Each layer tab has control relevant to the corresponding layer. For layer operations such as adding, removing and modifying shapes please see general napari user manual.
+Each MASS layer tab has controls relevant to the corresponding layer.
+
+![MASS plugin sample](https://github.com/user-attachments/assets/bfee4fad-7ef2-4eec-b157-2b1195e36f6c)
+
+Matching layers in napari layer controls
+
+![napari layer controls](https://github.com/user-attachments/assets/ca44b7c9-2367-46d4-8a74-26abd8129e37)
+
+For napari layer operations such as adding, removing and modifying shapes please see general napari user manual.
 https://napari.org/stable/tutorials/fundamentals/viewer.html
 
-![MASS plugin sample](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/b7653897-17d4-41f3-b382-7b51f1b6913a)
+## Defining sample sections
+
+![MASS sample controls](https://github.com/user-attachments/assets/6353cff1-6b1a-4bd6-877c-478987eb0bd6)
+
+Sample sections can be defined using the standard napari layer controls.
 
 For the sample layer, sections can be copied as follows:
 * Select one of the shape modification modes:

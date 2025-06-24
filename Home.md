@@ -120,7 +120,7 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
 # 4. Correlative image processing: Overlay of LM and EM images
 
   1. **Prepare Super-Resolution (SR) Images for Transformation**  
-       - Follow the instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls) and [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#1-prepare-sr-images).  
+       - Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).  
        - *Note: This step is optional but recommended to ensure better alignment.*
 
   2. **Transform Images Using BigWarp**  

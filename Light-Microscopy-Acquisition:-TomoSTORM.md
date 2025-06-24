@@ -158,7 +158,11 @@ Using the "Explore" button in MicroMagellan, navigate across the coverslip to id
 
 Once the area you want to image has all been explored, you can use the grid and surfaces tab to create a new grid. You can increase the number of rows and columns to cover the whole area to be imaged. You can then name the grid and on the main microMagella tab export the positions to the MicroManager Position List.
 
-Then using the multi-dimensional acquisition software, you can select to image the multiple positions and save the images. 
+Then using the multi-dimensional acquisition software, you can select to image the multiple positions and to save the images. You can then aquire the tiles.
+
+This whole process can be repeated for the fluorescent and reflection images respectively.
+
+# Lateral stitching of RL and WF images and overlay
 
 To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations.
 

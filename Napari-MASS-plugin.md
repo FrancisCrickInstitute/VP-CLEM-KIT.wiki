@@ -6,6 +6,13 @@ To install napari along with its GUI libraries use pip:
 
 `python -m pip install napari[all]`
 
+To install the napari MASS plugin
+* Open napari
+* In napari from the top menu select `Plugins`
+* In the Plugin Manager search bar, search for `napari-mass`
+* Select the napari-mass plugin and select the `Install` button
+* After installation completes, the plugin should be available from the `Plugins` menu
+
 For reference:
 * General: https://github.com/FrancisCrickInstitute/napari-mass
 * Installation: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md

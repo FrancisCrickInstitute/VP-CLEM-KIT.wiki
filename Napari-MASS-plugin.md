@@ -1,6 +1,6 @@
 # Napari MASS plugin
 
-The Microscopy Array Section Setup (MASS) napari plugin, source code and installation notes can be found on github - see references below.
+The Microscopy Array Section Setup (MASS) napari plugin, source code and notes can be found on github, see links below.
 
 To install napari along with its GUI libraries use pip:
 

@@ -20,7 +20,7 @@ For reference:
 * Developer installation notes: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
 * Running napari-mass as container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md
 
-## MASS interface
+## napari MASS interface
 
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 

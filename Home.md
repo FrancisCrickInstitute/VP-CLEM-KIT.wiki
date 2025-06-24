@@ -35,7 +35,7 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
    The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it:  
    [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin).
 
-4. **10x tiled imaging in Reflection Light (RL) and Widefield Fluorescence (WF) modes** 
+4. **10x tiled imaging in Reflected Light (RL) and Widefield Fluorescence (WF) modes** 
    Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
    [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
 

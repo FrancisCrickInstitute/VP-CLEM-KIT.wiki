@@ -97,11 +97,11 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
 
 2. Tracking sections and fluorescent ROIs from LM to EM - needs more screengrabs to illustrate the process
     1. **Create MASS project**  
-  First create a MASS project to store image settings etc, so you can continue at a later time with the same setup. Follow [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#mass-interface).  
+  First create a MASS project to store image settings etc, so you can continue at a later time with the same setup. Follow [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-interface).  
   The LM image(s) can then be defined and imported [as explained here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#input-tab).  
 
     1. **Define Regions Of Interest (ROIs) in MASS**  
-  Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#layer-tabs).  
+  Next, sample sections and ROIs can be defined in the napari plugin following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#defining-sample-sections).  
   The ROI data is stored as defined in the MASS project settings.  
 
 3. **Post-staining the sections** to add electron contrast follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast).

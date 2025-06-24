@@ -11,12 +11,11 @@ To install the napari MASS plugin
 * In napari from the top menu select `Plugins`
 * In the Plugin Manager search bar, search for `napari-mass`
 * Select the napari-mass plugin and select the `Install` button
-* After installation completes, the plugin should be available from the `Plugins` menu
 
 For reference:
-* General: https://github.com/FrancisCrickInstitute/napari-mass
-* Installation: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
-* Run as container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md
+* napari-mass github page: https://github.com/FrancisCrickInstitute/napari-mass
+* Developer installation notes: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
+* Running napari-mass as container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md
 
 After installation, a Plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**

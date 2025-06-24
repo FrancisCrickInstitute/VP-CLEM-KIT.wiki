@@ -48,7 +48,10 @@ This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workf
    Determining the optimal power density for SMLM acquisitions:
    [Power Titration](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Power-Titration).
 
-8. 100x WF acquisition on a section - Jonny
+8. 100x WF acquisition on a section
+   How to acquire a WF 100x acquisition on a section:
+   [100x Widefield fluorescence (WF) acquisition on a section](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#100x-Widefield-fluorescence-(WF)-acquisition-on-a-section).
+
 9. SMLM acquisition on the same section – Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
    [Imaging Procedure](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#imaging-procedure).   
 

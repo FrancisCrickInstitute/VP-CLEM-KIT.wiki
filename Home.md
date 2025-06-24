@@ -81,7 +81,7 @@ Learn how to capture images using TomoSTORM, which integrates STORM with array t
     Available Approaches
 
     1. **Automatic Alignment Using FIJI Plugins**  
-       - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2).
+       - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift).
 
     2. **Manual Alignment Using TrakEM2**  
        - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).

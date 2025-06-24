@@ -186,3 +186,15 @@ The procedure to undertake the power titration is as follows:
 average intensity and visually comparing the individual frames to determine the SNR and to determine whether the fluorophores were successfully driven to the dark state.
 7. The optimal level will vary depending on fluorophore used and substrate, but will be a compromise between maximising blinking rate, minimising photobleaching and sending sufficient fluorophores into the dark state
 8. For GFP, the optimal power density was found to be at 330W/cm^2.
+
+# 100x Widefield fluorescence (WF) acquisition on a section
+
+A WF acquisition should be acquired for every FOV in addition to the SMLM acquisition. This allows the comparison of structure between the modalities and can aide with axial alignment and co-registration to the EM acquistions.
+
+The WF acquisition should be acquired at low enough power density, as to limit photobleaching and not sufficient to induce the fluorophore to go into the dark state. The WF acquisition should always be acquired before the SMLM acquisition.
+
+The WF acquisition can be carried out using the multi-dimensional acquisition tool (MDA) inside uManager. Here a single time point image is acquired and saved to the folder of interest with a filename stating it is a WF acquisition. Iyt should be the exact same FOV that will be acquired for the SMLM acquisition. Ensure the pixel calibration has been undertaken and saved to ensure the metadat is correct.
+
+The widefield paramteres (e.g. exposure, power density) can be adjusted depending on the sample but for GFP a power density of around 0.375W/cm^2 and an exposure of 200ms was adequate. Try to maximise the dynamic range without saturation of the camera.
+
+

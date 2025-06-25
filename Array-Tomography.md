@@ -6,7 +6,7 @@ Stub twizzers
 Gloves
 Samples
 
-# Imaging samples on the Phenom Pharos 
+# Imaging section ribbons on the Phenom Pharos 
 
 ## Loading of a sample
 * Using gloves and stub twizzers, insert the stub on the sample holder
@@ -17,23 +17,30 @@ Samples
 * Double click on SBEMimage icon on the desktop to open
 * Select configuration "tfs.ini" and press OK
 
+![1](https://github.com/user-attachments/assets/0bc6b9b3-68ff-4dda-bbe1-4d07bec842cb)
+
 ## Overview imaging with NavCAM
 
 * Create a new folder to save images
-* Under SBEMimage, main controls, stack acquisition, select the acquisition settings button and choose the folder where images will be  saved
-* Click image stub button, a pop up box for stub acquisition will appear
-    * Check the LM mode box
+* Under SBEMimage, main controls, stack acquisition, select the acquisition settings button **[1]** and choose the folder where images will be  saved
+* Click image stub button **[2]** , a pop up box for stub acquisition will appear **[3]** 
+    * Check the LM mode box 
     * Under Centre, enter 0 for X and 0 for Y
     * Under Grid size, enter 1 for rows and 1 for column
     * Under Magnification, it should read 42 x
     * Click image stub to start imaging, the NavCAM image will show under the viewport.
-    * Click OK once completed
+    * Click OK once completed **[4]** 
+
+![Picture 2](https://github.com/user-attachments/assets/7865fd1e-69fe-4183-ba04-8088dc537c4d)
+
+
+![Picture 3](https://github.com/user-attachments/assets/8f628ca5-0cb9-45b9-8efa-1c600214359c)
 
 ## Overview imaging with SEM (back scattered electron (BSE) detector)
 
 * Navigate to the Phenom Pharos Interface
 * Move from NavCAM to SEM mode
-* On the pool down menu at the top, click on advanced settings and change the KV to 3 and int to 3,9
+* On the pool down menu at the top, click on advanced settings and set the BSE detector t0 3 kV and beam intensity to 3,9
 * Focus the sample
 * Adjust Brightness and contrast
 * Move to SBEMimage, click image stub button, a pop up box will appear
@@ -44,23 +51,28 @@ Samples
     * Click OK once completed
 
 ## Importing MASS data from NAPARI to SBEMimage
-* From NAPARI, copy the MASS data file generated and the image file corresponding to the data file
+* From NAPARI; copy the MASS data file generated and the image file corresponding to the data file
 * Paste the above files on the folder created above to save images
 * Under the Array tab (see annotated image below); 
 
 ![SBEMimage Array tab annotated](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/9c9eb34a-e5b1-48a7-958e-c88e7b30cebf)
 
-* Click Array data file [1], and select and import a Mass data file
+* Click Array data file [1], and select and import a MASS data file
 
-![4](https://github.com/user-attachments/assets/0cecca4f-1f49-46ad-880d-74cc218203be)
+![Picture 1](https://github.com/user-attachments/assets/aa75a9ca-23a8-4572-a3b9-f827225f56dc)
 
-This will generate template grids for each ROI, allowing grid settings to be changes for each ROI.
+**Note:** This will generate template grids for each ROI, allowing grid settings to be changes for each ROI.
 
 * Click Array image file [2], and select and import a image file corresponding to the data file
 
-![SBEMimage Array step4](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/3d296243-f8bd-4c49-b5b0-1112e01fbc79)
+![Picture 4](https://github.com/user-attachments/assets/f79120fd-6224-4c0e-b9dc-2b127b09b746)
 
-The pixel size, image center and rotation are used if these are present in the image metadata. Suggest setting the transparency to a value of 50%.
+****Note:** The pixel size, image centre and rotation are used if these are present in the image metadata.** 
+
+* Change the transparency to a value of 50%, and rotate the image until the EM and the imported image align
+
+![Picture 5](https://github.com/user-attachments/assets/88ecaf78-27f2-4f4d-9b43-5fa0dd6b0192)
+
 
 ## 3. ROI grid settings
 

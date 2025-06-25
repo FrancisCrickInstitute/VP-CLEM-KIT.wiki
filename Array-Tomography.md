@@ -55,22 +55,29 @@ This guide explains step-by-step how to image sections in a array tomography for
 ## Importing data from NAPARI to SBEMimage
 
 * Copy the MASS data file generated from NAPARI and the image file corresponding to the data file to the folder created above
-* Under the Array tab, click Array data file [20]
-* Select and import a MASS data file
+* Under the Array tab **[20]**, click Array data file **[21]**
+* Select and import a MASS data file **[22]**
 
 ![Picture 1](https://github.com/user-attachments/assets/aa75a9ca-23a8-4572-a3b9-f827225f56dc)
 
 **Note:** This will generate template grids for each ROI, allowing grid settings to be changes for each ROI.
 
-* Click Array image file [2], and select and import a image file corresponding to the data file
+* Click Array image file **[23]**, a pop up box for image import will appear, select and import a image file corresponding to the data file **[24]**
+
+  * The pixel size, image centre and rotation are used if these are present on the metadata. Make sure to save images in a proper format (recommended format is **ome.tif**)
 
 ![Picture 4](https://github.com/user-attachments/assets/f79120fd-6224-4c0e-b9dc-2b127b09b746)
 
-****Note:** The pixel size, image centre and rotation are used if these are present in the image metadata.** 
+* Enter the name/description **[25]**
+* Change the transparency to 50%, **[26]** 
+* Click OK **[27]**, the LM image will be imported and show under the viewport **[28]**
+* Rotate the LM image **[28]** until it is aligned to the EM image. 
+    * This is done by right clicking on the imported image **[28]** **(check if this is correct)**, select the image **[29]**, click modify  under **[30]**, then change rotation **[31]** and flip the image if needed **[32]** 
+* If the imported image does not directly align to the EM, press CTRL + ALT + left click to drag the imported image. Shortcuts are found by clicking on the **?** **[33]** 
 
-* Change the transparency to a value of 50%, and rotate the image until the EM and the imported image align
 
 ![Picture 5](https://github.com/user-attachments/assets/88ecaf78-27f2-4f4d-9b43-5fa0dd6b0192)
+
 
 
 ## 3. ROI grid settings
@@ -96,8 +103,6 @@ ROI grid tiles can be activated by selecting the desired Section/ROIs in the tab
 All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting Acquire Grid or Acquire Tile.
 
 
-The overlaid RF/WF images and the json file containing xy coordinates of ROIs generated in napari-MASS were imported into SBEMimage. 
-The overlaid RF/WF images were aligned to the NavCAM and EM stub overview images (Fig.7d). 
 The list of ROI coordinates was then imported into SBEMimage and translated into the SEM space to generate grids to direct electron imaging across sequential sections (Fig.7e). 
 A tiled image of each ROI was acquired from sequential sections at medium (20 nm pixels) and high (10 nm pixels) resolution (Fig.7f).
 
@@ -114,5 +119,3 @@ Optionally, the overview imaging with SEM could be done using the grid
     * The click start to acquire image stub button, a pop up box will appear
     * Click image stub to start imaging, the SEM image will show under the viewport **[15]**.
     * Click OK once completed 
-
-![SBEMimage Array tab annotated](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/9c9eb34a-e5b1-48a7-958e-c88e7b30cebf)

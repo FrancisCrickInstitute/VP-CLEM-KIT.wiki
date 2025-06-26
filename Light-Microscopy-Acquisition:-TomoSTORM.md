@@ -188,10 +188,10 @@ Procedure:
 4. Keep the number of frames and exposure time constant across all sections. (Typical exposure time: ~30 ms; may vary with fluorophore.)
 5. Vary the Excitation Power by adjusting the laser power incrementally across sections, covering the full dynamic range. Slower increments may be used at higher power levels. Approximately 10 levels could be chosen. Calculate power density as laser power divided by the illuminated area (e.g., W/cm²).
 6. Process each acquisition using the standard localisation pipeline (see relevant wiki section or VP-CLEM-Kit publication). The quantities to assess are: 
-- Average signal intensity.
-- Frame-by-frame blinking behaviour.
-- Background fluorescence.
-- Presence of photobleaching.
+    - Average signal intensity.
+    - Frame-by-frame blinking behaviour.
+    - Background fluorescence.
+    - Presence of photobleaching.
 
 7. To determine the optimal power density: find the compromise between strong blinking, low background, and controlled photobleaching. This will vary depending on fluorophore and sample type.
 

@@ -16,15 +16,14 @@ This guide explains step-by-step how to image sections in a array tomography for
 * Focus the sample using the mouse scroll wheel
 * Double click on SBEMimage icon on the desktop to open
 * Select configuration "tfs.ini" and press OK
-
-![1](https://github.com/user-attachments/assets/0bc6b9b3-68ff-4dda-bbe1-4d07bec842cb)
+ 
+![Picture 1](https://github.com/user-attachments/assets/d0b15028-b960-4e0c-9915-5d4bc6cd000b)                                                                                                                  
 
 ## Overview imaging with NavCAM
 
-* Create a new folder to save images
-* Under SBEMimage, main controls, stack acquisition, click the acquisition settings button **[1]** and choose the folder where images will be  saved
-* Click image stub button **[2]** , a pop up box for stub acquisition will appear **[3]** 
-* Perform the following steps;  
+* Create a new folder to save images (under users)
+* In SBEMimage, main controls, stack acquisition, click the acquisition settings button **[1]** and choose the folder where images will be  saved
+* Click image stub button **[2]**, a pop up box for stub acquisition will appear **[3]**, perform the following steps;  
     * Check the LM mode box 
     * Under Centre, enter 0 for X and 0 for Y
     * Under Grid size, enter 1 for rows and 1 for column
@@ -32,19 +31,21 @@ This guide explains step-by-step how to image sections in a array tomography for
     * Click image stub to start imaging, the NavCAM image will show under the viewport **[4]**
     * Click OK once completed **[5]** 
 
-![Picture 2](https://github.com/user-attachments/assets/7865fd1e-69fe-4183-ba04-8088dc537c4d)
+![Picture 2](https://github.com/user-attachments/assets/5937ffd3-4295-4bc9-ae58-0ca2ccc97d1e)
 
-
-![Picture 3](https://github.com/user-attachments/assets/8f628ca5-0cb9-45b9-8efa-1c600214359c)
+![Picture 3](https://github.com/user-attachments/assets/21267671-84ca-4997-9681-6d444d3f4d31)
 
 ## Overview imaging with SEM [back scattered electron (BSE) detector)]
 
 * Navigate to the Phenom Pharos Interface **[6]** 
-* Move from NavCAM to SEM mode **[7]** 
+* Click on the **+** **[7]** to move from NavCAM to SEM mode **[8]** 
 * On the pool down menu at the top **[8]**, click on advanced settings **[9]** set the BSE detector t0 3 kV **[10]** beam intensity to 3,9 **[11]**
 * Zoom in (about 30000x) **[12]**, and adjust the focus of the sample **[13]** and astigmatism  **[14]**
 * Adjust Brightness and contrast **[15]**
-* Toggle back to SBEMimage, click image stub button  **[16]**  a pop up box will appear  **[17]** 
+
+![Picture 4](https://github.com/user-attachments/assets/4580be1d-2004-42ba-9bed-6cf407b3893e)
+
+* Toggle back to SBEMimage, click image stub button **[16]** a pop up box will appear **[17]** 
 * Perform the following steps;   
     * Under Centre, enter 0 for X and 0 for Y **Double check if this is correct on the Phenom**
     * Under Grid size, increase the number of rows and columns to cover section ribbons (use the NavCAM image of as guide)
@@ -52,70 +53,80 @@ This guide explains step-by-step how to image sections in a array tomography for
     * Click image stub to start imaging, the stage will move from NavCAM to SEM mode, SEM images will show under the viewport **[18]**
     * Click OK once completed **[19]**
 
+![Picture 5](https://github.com/user-attachments/assets/2589b8d6-0769-4584-9e7d-91f0ee82fc91)
+
 ## Importing data from NAPARI to SBEMimage
 
 * Copy the MASS data file generated from NAPARI and the image file corresponding to the data file to the folder created above
 * Under the Array tab **[20]**, click Array data file **[21]**
+
+![Picture 6](https://github.com/user-attachments/assets/008548b2-eeaf-4fac-90e8-9f866c401c87)
+
 * Select and import a MASS data file **[22]**
 
-![Picture 1](https://github.com/user-attachments/assets/aa75a9ca-23a8-4572-a3b9-f827225f56dc)
+![Picture 7](https://github.com/user-attachments/assets/5f537383-a15d-43e9-b741-e9ec846aab62)
 
-**Note:** This will generate template grids for each ROI, allowing grid settings to be changes for each ROI.
+**Note:** This will generate a template grids for each ROI, allowing grid settings to be changed for each ROI
 
-* Click Array image file **[23]**, a pop up box for image import will appear, select and import a image file corresponding to the data file **[24]**
+![Picture 8](https://github.com/user-attachments/assets/39ad5126-5ff0-44ce-88bf-97c07c32bd67)
 
-  * The pixel size, image centre and rotation are used if these are present on the metadata. Make sure to save images in a proper format (recommended format is **ome.tif**)
+* Click Array image file **[23]**, a pop up box for image import will appear; 
+    * Select and import a image file corresponding to the data file **[24]** 
+    * Enter the name/description **[25]**
+    * Change the transparency to 50%, **[26]** 
+    * Click OK **[27]**, LM image will be imported and show under the viewport **[28]**
 
-![Picture 4](https://github.com/user-attachments/assets/f79120fd-6224-4c0e-b9dc-2b127b09b746)
+![Picture 9](https://github.com/user-attachments/assets/6146b7a1-9b64-4298-a2cc-c03bb31548cc)
 
-* Enter the name/description **[25]**
-* Change the transparency to 50%, **[26]** 
-* Click OK **[27]**, the LM image will be imported and show under the viewport **[28]**
-* Rotate the LM image **[28]** until it is aligned to the EM image. 
-    * This is done by right clicking on the imported image **[28]** **(check if this is correct)**, select the image **[29]**, click modify  under **[30]**, then change rotation **[31]** and flip the image if needed **[32]** 
-* If the imported image does not directly align to the EM, press CTRL + ALT + left click to drag the imported image. Shortcuts are found by clicking on the **?** **[33]** 
+* Rotate the LM image **[28]** until it is aligned to the EM image
+    * This is done by right clicking on the imported image **[28]** **(check if this is correct)**, select the image **[29]**, click modify  under **[30]**, then change rotation **[31]** and flip the image if needed **[32]**
+   * Click OK **[33]** 
+   * If the imported image does not directly align to the EM, press CTRL + ALT + left click to drag the imported image. Shortcuts are found  by clicking on the **?** **[34]**
+
+![Picture 10](https://github.com/user-attachments/assets/9cf8fdfe-b699-4385-9b3f-805b0c17d4ff)
+
+**Note:** The pixel size, image centre and rotation are used if these are present on the metadata. Make sure to save images in a proper format (recommended format is **ome.tif**)
+
+* Once aligned **[35]** click create ROI grids **[36]** to create ROI grids from the imported data file based on the grid settings defined for each ROI 
+
+![Picture 11](https://github.com/user-attachments/assets/96789399-1560-4884-8507-ffa2d248a19e)
+
+## Imaging medium resolution - 100 nm pixel size
+
+* Under Arrays tab, click on select all [35]** then check [36]** 
+* Right click on set [37]**, a pop up box will appear. Change pixel size to 100 
+ * Click on the the tiles setting button to open grid 0 settings **[21]**   
+ * Under tile size, increase the number of rows and columns to cover section ribbons (use the NavCAM image as guideline)
+ * Change the overlap to about 12% 
+ * Dwell time to .....
+ * ALT left click and drag to move existing grid
+ * 
+ * The click start to acquire image stub button, a pop up box will appear
+ * Click image stub to start imaging, the SEM image will show under the viewport **[15]**.
+ * Click OK once completed 
+
+## Imaging high resolution - 20/10 nm pixel size
 
 
-![Picture 5](https://github.com/user-attachments/assets/88ecaf78-27f2-4f4d-9b43-5fa0dd6b0192)
 
-
-
-## 3. ROI grid settings
-
-Grid settings can be adjusted for each ROI by selecting the 'Set' button in each corresponding column.
-
-## 4. Image calibration
-
-The imported array image can be manipulated like regular imported images and moved, rotated and scaled as desired.
-
-_Alternatively_, a landmark calibration can be performed by selecting the 'Image calibration' button. This requires landmarks defined in the array data file, and in the dialog that opens setting corresponding positions using the device stage movement for each corresponding landmark.
-
-## 5. Create ROI grids
-
-Select the button 'Create ROI grids' to create ROI grids from the imported data file based on the grid settings defined for each ROI. This removes any previously defined array (ROI) grids but respects any other grids.
-
-## 6. Activating ROI tiles
-
-ROI grid tiles can be activated by selecting the desired Section/ROIs in the table or using the 'Select all' button. The selected ROIs grid tiles can then be activated with the 'Check' button.
-
-## 7. Imaging
+###  Imaging
 
 All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting Acquire Grid or Acquire Tile.
 
 
-The list of ROI coordinates was then imported into SBEMimage and translated into the SEM space to generate grids to direct electron imaging across sequential sections (Fig.7e). 
-A tiled image of each ROI was acquired from sequential sections at medium (20 nm pixels) and high (10 nm pixels) resolution (Fig.7f).
+##  NOTES
 
-Optionally, the overview imaging with SEM could be done using the grid
+### Image calibration
 
-    * Perform step **6** to **15**, 
-    * Toggle back to SBEMimage, under main controls, on the tile grid dropdown menu, select grids 0 **[20]**   
-    * Click on the the tiles setting button to open grid 0 settings **[21]**   
-    * Under tile size, increase the number of rows and columns to cover section ribbons (use the NavCAM image as guideline)
-    * Change the overlap to about 12% 
-     * Dwell time to .....
-    * ALT left click and drag to move existing grid
-    * 
-    * The click start to acquire image stub button, a pop up box will appear
-    * Click image stub to start imaging, the SEM image will show under the viewport **[15]**.
-    * Click OK once completed 
+The imported array image can be manipulated like regular imported images and moved, rotated and scaled as desired.
+
+_Alternatively_, a landmark calibration can be performed by selecting the 'Image calibration' button. This requires landmarks defined in the array data file, and in the dialog that opens setting corresponding positions using the device stage movement for each corresponding landmark.
+ROI settings can be adjusted for each ROI by selecting the 'Set' button **[35]** each corresponding column
+
+### Activating ROI tiles
+
+ROI grid tiles can be activated by selecting the desired Section/ROIs in the table or using the 'Select all' button. The selected ROIs grid tiles can then be activated with the 'Check' button.
+
+###  Imaging
+
+All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting Acquire Grid or Acquire Tile.

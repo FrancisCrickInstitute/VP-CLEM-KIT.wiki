@@ -80,6 +80,7 @@ Watch this video to learn how to correct the drift.
 
 # 2. Filter localizations and render images
 
+0. Download the notebook and the required side functions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/Notebook_files.zip), and the example dataset [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/LM/example_data_hubscope)
 1. Open the notebook manager:
 ```
 jupyter lab

@@ -85,7 +85,7 @@ Watch this video to learn how to correct the drift.
 ```
 jupyter lab
 ```
-2. Navigate to the `filter_render.ipynb` notebook and open it.
+2. Navigate to the `filter_render.ipynb` notebook and open it. notebook and open it. Ensure that the `function_scripts` folder is located in the same directory as the notebook.
 3. Run each cell by clicking "Play" or pressing `Shift + Enter`.
 4. Interact with the GUI as described in the notebook.
 

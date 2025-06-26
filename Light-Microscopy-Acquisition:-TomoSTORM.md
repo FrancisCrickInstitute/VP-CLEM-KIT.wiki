@@ -171,21 +171,33 @@ To reconstruct the stitched image, you can use the following ImageJ macro inside
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 
-# Power Titration
+# Power Titration for SMLM
 
-In order to determin the optimal power density needed for SMLM acquisitions, a power titration experiment should be undertaken on some serial sections. The idea is to ensure sufficient blinking rate is achieved whilst limiting the amount of photobleaching in the easyIRF sections. 
+To determine the optimal power density for single-molecule localisation microscopy (SMLM) acquisitions in easyIRF sections, a power titration experiment should be performed. This process aims to balance fluorophore blinking efficiency with the need to minimise photobleaching, ensuring high signal-to-noise ratio (SNR) and effective localisation.
 
-The procedure to undertake the power titration is as follows:
+Identifying the optimal excitation power density enables:
+- Maximising fluorophore blinking suitable for localisation,
+- Minimising photobleaching and background signal,
+- Driving sufficient fluorophores into the dark state for accurate SMLM.
 
-1. Choose a cell or ROI that is present in multiple sections and demonstrates fluorescence with an acceptable expression level
-2. To avoid photobleaching artefacts due to repeated measurements of the same ROI, the same ROI is to be imaged in sequential sections, with similar characteristics 
-3. You will need to measure the area illuminated at the sample. This can be done using the camera, which has been pixel calibrated. 
-4. The excitation laser power should be varied between the sections but the number of frames acquired and exposure time should remain constant. The optimal exposure time might change depending on fluorophore. Typically around 30ms is adequate.
-5. The power should be varied from low levels all the way sequentiallu through the available power, increasing the power slower at each sequential section. Approximately 10 levels could be chosen. The power density is calculated as the power per unit illuminated area at the sample.
-6. each acquasition, can be analysed using the standard loaclisation pipeline explained later in this wiki and in the publication. This will extract the 
-average intensity and visually comparing the individual frames to determine the SNR and to determine whether the fluorophores were successfully driven to the dark state.
-7. The optimal level will vary depending on fluorophore used and substrate, but will be a compromise between maximising blinking rate, minimising photobleaching and sending sufficient fluorophores into the dark state
-8. For GFP, the optimal power density was found to be at 330W/cm^2.
+Procedure: 
+
+1. Choose a cell or ROI visible across multiple serial sections with adequate and consistent fluorescence expression. Avoid imaging the same ROI repeatedly on the same section to prevent photobleaching artefacts.
+2. Image equivalent ROIs in adjacent serial sections prepared with similar characteristics.
+3. Measure the area illuminated at the sample. This can be done using the camera, which has been pixel calibrated.
+4. Keep the number of frames and exposure time constant across all sections. (Typical exposure time: ~30 ms; may vary with fluorophore.)
+5. Vary the Excitation Power by adjusting the laser power incrementally across sections, covering the full dynamic range. Slower increments may be used at higher power levels. Approximately 10 levels could be chosen. Calculate power density as laser power divided by the illuminated area (e.g., W/cm²).
+6. Process each acquisition using the standard localisation pipeline (see relevant wiki section or VP-CLEM-Kit publication). The quantities to assess are: 
+- Average signal intensity.
+- Frame-by-frame blinking behaviour.
+- Background fluorescence.
+- Presence of photobleaching.
+
+7. To determine the optimal power density: find the compromise between strong blinking, low background, and controlled photobleaching. This will vary depending on fluorophore and sample type.
+
+Reference Values:
+- For GFP, the optimal power density was found to be approximately 330 W/cm².
+- For AF488, the optimal was 1231 W/cm².
 
 # 100x Widefield fluorescence (WF) acquisition on a section
 

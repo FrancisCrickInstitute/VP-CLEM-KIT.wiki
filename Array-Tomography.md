@@ -91,27 +91,41 @@ This guide explains step-by-step how to image sections in a array tomography for
 
 ![Picture 11](https://github.com/user-attachments/assets/96789399-1560-4884-8507-ffa2d248a19e)
 
-## Imaging medium resolution - 100 nm pixel size
+## Imaging at medium resolution - 200 pixel size
+After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution , e.g. 200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
 
-* Under Arrays tab, click on select all [35]** then check [36]** 
-* Right click on set [37]**, a pop up box will appear. Change pixel size to 100 
- * Click on the the tiles setting button to open grid 0 settings **[21]**   
- * Under tile size, increase the number of rows and columns to cover section ribbons (use the NavCAM image as guideline)
- * Change the overlap to about 12% 
- * Dwell time to .....
- * ALT left click and drag to move existing grid
- * 
- * The click start to acquire image stub button, a pop up box will appear
- * Click image stub to start imaging, the SEM image will show under the viewport **[15]**.
- * Click OK once completed 
+* Under Main controls button, tile grids, click on the dropdown arrow and select all grid 0 **[35]**
+* Click the tiles settings button **[36]** a pop up box for grid 0 acquisition settings will appear **[37]**. Perform the following steps;  
+    * Under Size, change the number of rows and columns to cover section ribbons
+    * Under Tile size, choose appropriate pixel size **(check on the phenom Pharos what value to recommend)**
+    * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
+    * Under pixel size enter 200 nm 
+    * Under dwell time, should 5 us. 
+    * Under bit depth, should 16 bit
+    * Click Select grid active and click on save settings for grid 0
+Under main controls, click start acquisition **[38]*** 
+
 
 ## Imaging high resolution - 20/10 nm pixel size
 
+* Right click on ROI tile box **[37]**, a pop up box will appear. 
+* Perform the following 
+    * Change pixel size to 10 nm
+    * Under Tile size, choose 3840 x 2400
+    * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
+    * Under dwell time, should 10 us. 
+    * Under bit depth, should 16 bit
+    * Click Select grid active and click on save settings for ROI #
+    * Right click and select update all ROIs **[ check how to do this] 
 
+* Find a cell to focus on near the ROI, zoom in high to focus sample. Correct astigmatism if needed
 
-###  Imaging
+*Under Focus tools button, select appropriate ROI. 
+    * Make sure all the tiles are selected
+    * Under ROI, choose tile 1 and click set
+    * Repeat for all the tiles
 
-All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting Acquire Grid or Acquire Tile.
+*Under Main focus button, click start acquisition 
 
 
 ##  NOTES

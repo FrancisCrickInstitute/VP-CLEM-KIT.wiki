@@ -214,11 +214,10 @@ The widefield paramteres (e.g. exposure, power density) can be adjusted dependin
 After having acquired a WF acuisition of a ROI within a section and an optimal power denisty and exposure has been chosen, a SMLM acquisition of that FOV can be undertaken:
 
 1. The optimal exposure should be such that a single fluorophore is only present in 1 or 2 frames as to maximise SNR while reducing the risk of multiple fluorophores overlapping which can degrade reconstruction
-2. The acquisition is undertaken using the MDA. The number of frames to be acuired should be set with no interval between frames. The file should be saved as a TIFF file and saved to an appropriate folder, indicating the section number and ROI being imaged.
-3. The power density should be set and exposure on the camera
-Ensure the autofocus is on and continuously correcting for drift during the acquisition.
+2. The acquisition is undertaken using the MDA. The number of frames to be acquired should be set with no interval between frames. The file should be saved as a TIFF file and saved to an appropriate folder, indicating the section number and ROI being imaged.
+3. The power density should be set and exposure on the camera. Ensure the autofocus is on and continuously correcting for drift during the acquisition.
 4. With the power density set and laser on, wait until enough of the fluorophores have entered into the dark state, such that the structure being imaged is disappearing and that there aren't overlapping fluorophores. This can take 10s of seconds to a few minutes depending on the sample and power settings being used.
-5. Once the required blinking has been reached, the acuisition can be started.
+5. Once the required blinking has been reached, the acquisition can be started.
 6. In general, at least 10000 frames is needed to achieve a reasonable reconstruction. The more frames acquired can increase the amount of photons reachuing the sensor and potentially the resolution, but this comes at the cost of data size. So a compromise needs to be chosen. Also the fluorescence can photobleach so there may be less information in later frames.
 7. Once the acquisition is complete, the laser can be turned off.
-8. The process can be repeated for the following section, to image the same FOV across the serial sections
+8. The process can be repeated for the following section, to image the same FOV across the serial sections.

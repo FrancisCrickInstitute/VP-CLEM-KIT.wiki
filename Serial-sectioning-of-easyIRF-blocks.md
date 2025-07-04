@@ -1,12 +1,10 @@
-Sectioning for array tomography requires skill, time and resources, therefore as part of the VP-CLEM KIT pipeline, we suggest sending polymerised blocks to your local Electron Microscopy facility for sectioning by the specialist. Below are the guidelines and resources we have used to produce ribbons for the VP -CLEM KIT pipeline. 
+Sectioning for array tomography requires skill, time and resources, therefore as part of the VP-CLEM KIT pipeline, we suggest sending polymerised blocks to your local electron microscopy facility to be sectioned by a specialist. Below are guidelines and resources we have used to produce serial sections for the VP -CLEM KIT pipeline. 
 
 # Sectioning easy-IRF blocks for Array tomography
 
 ## Health and safety
 
-Ensure you are familiar with all the relevant local Health and Safety documents and procedures (Material Safety Data Sheets, Procedural Risk Assessments, Standard Operating Procedures etc.) before starting. 
-
-Safety critical: All procedure designated safety critical must be performed in the fume hood (where appropriate) and the following PPE - lab coats, gloves, eye protection.
+Safety critical: Razorblades and Jewellers saw are sharp, care should be taken so as not to cut yourself.
 
 ## Materials and Chemicals
 * Liquid Nitrogen (LN2)
@@ -28,6 +26,8 @@ Safety critical: All procedure designated safety critical must be performed in t
 * Needles
 * Petri dishes
 * Sanding paper
+* Clean eyelash sticks
+* Draft shield
 
 ## Equipment needed
 * Ultramicrotome
@@ -45,7 +45,7 @@ Safety critical: All procedure designated safety critical must be performed in t
 ### Sample Mounting
 * Orientate cells using the ultramicrotome
 * Rough the blank resin block on a sand paper
-* Cut a piece of a polymerised block with cells (~1.5 mm x 1 mm) using a razor blade and place aside
+* Cut a piece of a polymerised block with cells (~2 mm2) using a razor blade and place aside
 * Secure the blank resin block into chuck holder
 * Mount the piece of polymerised block into a blank resin block using superglue
 
@@ -80,10 +80,10 @@ A 90 degree diamond trimmer was used to trim the sides of the mesa so that the s
 * Rinse the ITO in water to remove any dust using a syringe
 * Place the ITO into the boat with the coated and glow discharge side facing up
 * Fill the boat with water
-* Place the cover over the knife
+* Place the draft cover over the knife
 * Cut sections at 200 nm at speed 0.8 mm/sec
-* Remove cover, and using an eye lash, push sections towards the ITO and secure the first section onto the ITO
-* Remove water on the boat slowly using a syringe, sections should stay on the ITO
+* Remove the draft cover. Using an eye lash, push sections towards the ITO, making sure the sections are in the middle of the ITO for easier imaging on the light microscope. Secure the first section onto the back of the ITO
+* Slowly remove the water on the boat using a syringe, sections should stay on the ITO. If not, use the eyelash to keep the sections in place.
 * Carefully remove the ITO using twizzers
 * Let the coverslip air dry for a few minutes
 * Place the coverslip in the petri dish and store in the dark at 4 degrees

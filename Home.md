@@ -1,3 +1,5 @@
+# Introduction
+
 Welcome to the VP-CLEM-KIT wiki!
 
 The VP-CLEM-Kit (Visual Proteomics Correlative Light and Electron Microscopy Kit) is a cost effective, accessible workflow for super resolution volume CLEM. The VP-CLEM-Kit combines sample preparation protocols, hardware for light and electron microscopy, and software for hardware control and image analysis, enabling users to image molecules tagged with fluorescent proteins in the context of cell and tissue architecture. 
@@ -16,87 +18,94 @@ Whether you’re new to CLEM or an expert in the field, this resource covers eve
 
 This section contains instructions for preserving fluorescent labels during resin embedding using the easy In Resin Fluorescence (easyIRF) protocol, and for cutting the resulting easyIRF blocks into ultrathin serial sections for downstream imaging with light and electron microscopes.
 
-1. [List of parts, consumables and reagents required for the easyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)
-2. [The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
-3. [The easyIRF protocol for tissue]()
-4. To serial section the easyIRF blocks, follow [this link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)
+1. **[List of parts, consumables and reagents required for the easyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)**  
+
+2. **[The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)**  
+
+3. **[The easyIRF protocol for tissue]()**  
+
+4. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
+
 
 # 2. TomoSTORM
 
-1. [Parts list for tomoSTORM](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)
+TomoSTORM is an open-source microscope based on the OpenFrame modular microscope system, customised for imaging serial easyIRF sections in reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities in array tomography format.
 
-2. Design and build of tomoSTORM light microscope 
+1. **[Parts list for tomoSTORM](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)**
 
-    1. **Assemble the _openFrame_**  
+2. **Design and build of tomoSTORM light microscope** 
+
+    1. **Assemble the _openFrame_ components**  
    Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging:  
-   [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe).
+   [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe)
 
-    2. **Build the _openFrame_ System**  
+    2. **Build the _openFrame_ system**  
    Once the individual components are assembled, configure the system for imaging by following this guide:  
-   [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe).
+   [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe)
 
-3. Software to control imaging instruction 
+3. **Software to control image acquisition** 
 
    1. **Install &mu;Manager**  
    &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here:  
-   [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager).
+   [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager)
 
     2. **Install the OpenAF Autofocus Plugin**  
    The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it:  
-   [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin).
+   [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin)
 
-4. **10x tiled imaging in Reflected Light (RL) and Widefield Fluorescence (WF) modes** 
-   Low-magnification images provide a broad view of sample sections and help locate regions of interest. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
-   [Low Magnification Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition).
+4. **Imaging serial easyIRF sections at low magnification in Reflected Light (RL) and Widefield Fluorescence (WF) modes**  
 
-1. **Lateral stitching of RL and WF images and overlay** 
-   Stitching of low-magnification images produces a single image of all the sections and helps to locate region of interests and to navigate the sample.
+   Tiled low-magnification (10x) images provide an overview of the serial section positions and enable the user to select regions of interest (ROIs) containing fluorescent labels. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition:  
+   [Low Magnification Image Acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#low-magnification-acquisition)
 
-   [Lateral stitching](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Lateral-stitching-of-RL-and-WF-images-and-overlay).
+5. **Lateral stitching and overlay of RL and WF images**  
 
-7. **Power titration for imaging in SMLM mode on the tomoSTORM - microscope**
-   Determining the optimal power density for SMLM acquisitions:
-   [Power Titration](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Power-Titration).
+   Stitching of individual low-magnification (10x) tiles generates RL and WF overview images, which are then overlaid to assist with location of ROIs and navigation of the sample in light and electron microscopes.  
+   [Lateral stitching and image overlay](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Lateral-stitching-of-RL-and-WF-images-and-overlay)
 
-8. **100x WF acquisition on a section**
+6. **Power titration for imaging in single molecule localisation microscopy (SMLM) mode**  
+
+   Fluorescent proteins and Alexa dyes blink when embedded in resin, so super resolution can be achieved using SMLM. In order to determine the optimal power density for SMLM acquisitions, a power titration should be conducted for each sample type:  
+   [Power Titration](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#Power-Titration)
+
+7. **Imaging an ROI at high magnification in WF mode**
    
-   How to acquire a WF 100x acquisition on a section:
-   [100x Widefield fluorescence (WF) acquisition on a section](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#100x-Widefield-fluorescence-(WF)-acquisition-on-a-section).
+   Each ROI is imaged using WF at high magnification (100x) before acquiring SMLM data. The 100x WF images can be aligned to EM images for 'standard resolution' volume CLEM and also used as a guide for the overlay of SMLM images onto EM images for super resolution volume CLEM:  
+   [Acquisition of a 100x WF image from an ROI](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#100x-Widefield-fluorescence-(WF)-acquisition-on-a-section)
 
-9. **SMLM acquisition on the same section**
+8. **Imaging the same ROI using SMLM acquisition**
 
-Learn how to capture images using TomoSTORM, which integrates STORM with array tomography for optimal results:  
-   [SMLM acquisition on the same section](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#SMLM-acquisition-on-the-same-section).   
+   After imaging an ROI on a section, the ROI can be imaged using SMLM to achieve super resolution:   
+   [SMLM acquisition on the same ROI](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#SMLM-acquisition-on-the-same-section). 
+  
+9. **Repeat steps 7 and 8 for each section containing the ROI**  
 
-10. SMLM reconstruction 
+   The process of imaging the ROI at 100x in WF mode and then in SMLM mode is repeated for each section that contains the ROI to build up a series of images through the ROI volume.
 
+10. **SMLM reconstruction**  
+After SMLM acquisition, the data must be reconstructed to generate localisations.
     1. **Install Python**  
-   Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.
+   Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.  
 
-    2. **Localize and Fit Single Molecules**  
-   Follow this guide: [Localize and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).
-
-    3. **Filter Localizations and Render the Image**  
-       - Use the [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localizations, perform analysis, and save rendered images at different magnifications.
-       - For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
-
+    2. **Localise and fit single molecules**  
+   Follow this guide to [Localise and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#1-spot-localization).  
+    3. **Filter localisations and render the image**  
+    Use this [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localisations, perform analysis, and save rendered images at different magnifications.
+    For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images).
     4. **Optional: Batch Analysis**  
-   If analyzing multiple datasets, follow the [batch analysis instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis).
+   If analysing multiple datasets, follow the [batch analysis instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis).  
+   Note: For more information on parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
+   Note: For more information on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
 
-    FAQ
-      - For parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters).  
-      - For details on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm).
-
-10. Axial alignment of WF and SMLM images 
-    Available Approaches
+11. **Axial alignment of WF and SMLM images**  
+This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used.  
 
     1. **Automatic Alignment Using FIJI Plugins**  
-       - Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift).
+       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift).
 
     2. **Manual Alignment Using TrakEM2**  
-       - For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2).
+       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2). 
 
-11. Propagate steps 8 and 10 for all the sections within the same ROI
 
 # 3. Array tomography 
 

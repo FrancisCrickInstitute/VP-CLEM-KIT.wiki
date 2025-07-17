@@ -14,7 +14,9 @@ Whether you’re new to CLEM or an expert in the field, this resource covers eve
 
 # 1. Sample preparation
 
-1. [List of parts, consumables and reagents and their costs for the kit](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)
+This section contains instructions for preserving fluorescent labels during resin embedding using the easy In Resin Fluorescence (easyIRF) protocol, and for cutting the resulting easyIRF blocks into ultrathin serial sections for downstream imaging with light and electron microscopes.
+
+1. [List of parts, consumables and reagents required for the easyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)
 2. [The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)
 3. [The easyIRF protocol for tissue]()
 4. To serial section the easyIRF blocks, follow [this link](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)

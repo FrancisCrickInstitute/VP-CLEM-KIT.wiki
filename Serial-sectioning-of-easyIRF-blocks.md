@@ -1,44 +1,47 @@
-Sectioning for array tomography requires skill, time and resources, therefore as part of the VP-CLEM KIT pipeline, we suggest sending polymerised blocks to your local electron microscopy facility to be sectioned by a specialist. Below are guidelines and resources we have used to produce serial sections for the VP -CLEM KIT pipeline. 
+Serial ultrathin sectioning for array tomography requires skill, patience, time and resources. For the current version of the VP-CLEM-Kit pipeline deployed in light microscopy facilities or low resource settings where an ultramicrotome and ultramicrotomy expertise are not readily available, we recommend that you contact your nearest electron microscopy facility to assist in cutting sections. The polymerised easyIRF blocks and sections can be easily transported as they are inert and stable, though we recommend to image the sections on the tomoSTORM soon after cutting, especially if imaging in SMLM mode. Below is the protocol we use to produce serial sections for the VP-CLEM-Kit pipeline. 
 
-# Sectioning easy-IRF blocks for Array tomography
+# Sectioning easyIRF blocks for array tomography
 
 ## Health and safety
 
-Safety critical: Razorblades and Jewellers saw are sharp, care should be taken so as not to cut yourself.
+**SAFETY CRITICAL**: Razor blades and jewellers saws are sharp - key hazards include injuries such as laceration, puncture or amputation, and infection due to sharp contamination. Ensure you are familiar with all relevant local Health and Safety documents and procedures (Material Safety Data Sheets, Procedural Risk Assessments, Standard Operating Procedures etc.) before starting.
+
+**SAFETY CRITICAL**: Liquid nitrogen - key hazards include mild dizziness and asphyxiation, cryogenic burns and frostbite, personal injuries caused by pressure build-up, personal injuries caused by leaks/spillages from fractured materials due to cold
+stress, personal injuries due to increased flammability and explosion hazards. Ensure you are familiar with all relevant local Health and Safety documents and procedures (Material Safety Data Sheets, Procedural Risk Assessments, Standard Operating Procedures etc.) before starting.
 
 ## Materials and Chemicals
-* Liquid Nitrogen (LN2)
-* Jeweller Saw
-* Saw and Blades
-* Blank resin blocks (made with LR White or Epon resin)
+* Liquid Nitrogen (LN<sub>2</sub>)
+* Jewellers Saw
+* Razor blades
+* Blank LR White resin blocks
 * Superglue
 * Blu Tac
 * Parafilm
-* 13 mm Indium Tin Oxide (ITO) coverslips
-* Paper clips
-* Razor blades
+* 13 mm Indium Tin Oxide (ITO)-coated coverslips
+* Paperclips
 * 90 degree diamond trimming knife (Diatome)
 * 45 degree Ultra-Histo Jumbo Knife (Diatome)
-* Reverse fine tip tweezer (e.g. Dumont Type 7 Stainless Steel 0.17 x 0.10 mm) Agar Scientific
+* Reverse fine-tip tweezers (e.g. Dumont Type 7 Stainless Steel 0.17 x 0.10 mm from Agar Scientific)
 * 20 ml syringes
 * 22 micrometer filters
 * Distilled water
 * Needles
 * Petri dishes
-* Sanding paper
-* Clean eyelash sticks
+* Sandpaper
+* Cocktail stick with an eyelash stuck to the end
 * Draft shield
 
-## Equipment needed
-* Ultramicrotome
-* Glow discharger
+## Equipment
+* Ultramicrotome (e.g. Leica Microsystems UC7 or RMC PowerTome)
+* Glow discharge system (e.g. Quorum Technologies GloQube)
  
-## Procedure:
+## Procedure
 ### Coverslip Removal
-* Locate the coverslips from the polymerised blocks
-* Sew around the coverslips
-* Remove coverslips with LN2 by hovering the blocks above LN2 using long tweezer's until you hear the cracking of the coverslip
-* Store the blocks in the dark at 4 degrees 
+* Locate the coverslips in the polymerised resin blocks. Since the LR White resin and the glass are both clear, it can be difficult to see the coverslips in the block. If this is the case, move the block under a lamp to locate the coverslip edges and use a permanent marker to draw a line on the resin block to indicate the coverslip position.
+* **SAFETY CRITICAL** Use a jewellers saw to cut around the coverslips 
+* **SAFETY CRITICAL**  Remove the coverslip from the resin block using LN<sub>2</sub>
+Using cryo-compatible long tweezers, hold the block so that the glass touches the surface of the LN<sub>2</sub>. The glass should contract faster than the resin and detach from the resin. The LR White resin is prone to cracking when cooled, so proceed carefully and do not fully immerse the block in the LN<sub>2</sub>.
+* Storing the blocks in the dark at 4°C may help to extend the duration of fluorescence preservation.
 
 ![1](https://github.com/user-attachments/assets/c9d768be-061b-4ea2-8f78-042c0bd585f1)
 

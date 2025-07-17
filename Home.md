@@ -1,8 +1,16 @@
 Welcome to the VP-CLEM-KIT wiki!
 
-Information about the various steps of the workflow is linked in the menu to the right of this page.
+The VP-CLEM-Kit (Visual Proteomics Correlative Light and Electron Microscopy Kit) is a cost effective, accessible workflow for super resolution volume CLEM. The VP-CLEM-Kit combines sample preparation protocols, hardware for light and electron microscopy, and software for hardware control and image analysis, enabling users to image molecules tagged with fluorescent proteins in the context of cell and tissue architecture. 
 
-This guide provides a step-by-step workflow for performing the VP-CLEM-KIT workflow (Visual Proteomics Correlative Light and Electron Microscopy)from everything you need to get started in the laboratory, from list of parts, consumables and reagents to preparing samples for imaging with light and electron microscopy and  data processing the resulting images. Whether you’re new to CLEM or looking for a clear and organised reference, this resource covers everything to get you started.
+The VP-CLEM-Kit can thus reveal the location of proteins in cells and tissues, which can give information about their function in health and disease, and also aid in location of rare biological events for ultrastructural analysis. In the accompanying paper, we demonstrate the utility of the VP-CLEM-Kit by imaging subcellular organelles in HeLa cells, the alpha-synuclein protein aggregates that cause Parkinson's Disease in cortical neurons, and the endothelial cells of blood vessels in biopsies from patients affected by kidney transplant rejection.
+
+CLEM workflows are normally conducted by expert electron microscopists due to the complexities of sample preparation and the requirement for special rooms to house sensitive electron microscopes. The VP-CLEM-Kit is designed to increase access to CLEM since it can used in light microscopy facilities and lower resource settings. The VP-CLEM-Kit also adds technical advances in resolution and volume for CLEM, making it a useful addition to electron microscopy facilities, whether new to CLEM or existing experts.
+
+This wiki contains information about the various steps of the workflow, with links provided in the menu to the right of this page.
+
+The wiki provides a step-by-step guide to setting up and performing experiments with the VP-CLEM-KIT. It contains everything you need to get started in the laboratory, from lists of parts, consumables and reagents, to sample preparation protocols, instructions for building and using microscopes, links to software repositories, and instructions for using software for hardware control and for data processing and analysis. 
+
+Whether you’re new to CLEM or an expert in the field, this resource covers everything you need to get you started.
 
 # 1. Sample preparation
 

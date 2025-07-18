@@ -76,9 +76,8 @@ A dedicated tutorial guide can also be downloaded here:
 
 ## Install the OpenAF autofocus plugin
 
-The OpenAF autofocus system is used to maintain focus during TomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219) and shown in this example video: [openAF example video](https://www.youtube.com/watch?v=7eGxwots9gM&t=5s).
+The OpenAF autofocus system is used to maintain focus during tomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219) and shown in this example video: [openAF example video](https://www.youtube.com/watch?v=7eGxwots9gM&t=5s).
 
-### Installation and Setup  
 To install and operate OpenAF, follow the instructions in the [OpenAF GitHub repository](https://github.com/ImperialCollegeLondon/openAF).  
 
 **Requirements:**
@@ -89,7 +88,9 @@ To install and operate OpenAF, follow the instructions in the [OpenAF GitHub rep
 
 # Imaging with the tomoSTORM microscope 
 
-TomoSTORM is an approach combining a single molecule localisation microscopy (SMLM) super-resolution technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. Here resin embedded samples have been thinly sectioned (approx 100-200 nm) and placed onto a coverslip in an array of section ribbons. Moving from section to section along the ribbons in the order they were collected allows the user to image through the volume of the sliced sample. A fluorescent region of interest (ROI) within a section, indicating the presence of a fluorescently-tagged molecule of interest in the cell or tissue, can thus be chosen and imaged in sequential sections to provide a 3D image volume.
+TomoSTORM is a microscopy approach that combines a single molecule localisation microscopy (SMLM) technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. TomoSTORM is possible because fluorescent proteins and dyes blink in resin when samples are embedded using in-resin fluorescence (IRF) and easyIRF protocols.  
+
+The tomoSTORM light microscope is designed to image fluorophores in a series of ultrathin sections of cells and tissues embedded in resin using the easyIRF protocol. Each section is cut at 200 nm thickness, though it should be possible to reduce that thickness to 50 nm in the future. As described in the Sample Preparation section of this VP-CLEM-Kit wiki, the easyIRF blocks are cut into ribbons of 200 nm thick serial section that, when imaged in order, generate a stack of images that represent the volume of the original sample. A fluorescent region of interest (ROI) within a section, indicating the presence of a fluorescently-tagged molecule of interest in the cell or tissue, can thus be chosen and imaged in sequential sections to provide a 3D image volume.
 
 The ITO-coated coverslip with serial section ribbons generated during the sample preparation phase of the VP-CLEM-Kit workflow is attached to a metal microscope slide holder using no-residue tape for imaging on the tomoSTORM microscope. The slide holder is then place onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. The coverslip is then imaged at low magnification to create a tiled map of all sections.
 

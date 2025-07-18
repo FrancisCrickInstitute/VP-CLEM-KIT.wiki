@@ -1,4 +1,6 @@
-# General introduction to the _openFrame_ system
+# Build the tomoSTORM light microscope
+
+## Introduction to _openFrame_
 
 The tomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope system called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/).  
 
@@ -14,9 +16,8 @@ Alternatively, pre-manufactured layers can be purchased from [Cairn Research](ht
 
 The _openFrame_ can also be customised for different imaging modalities and requirements. 
 
----
 
-# Customising the _openFrame_ to make a tomoSTORM microscope
+## tomoSTORM build
 
 The tomoSTORM light microscope, based on the modular cost-effective open-source _openFrame_ microscope stand, is designed to image serial ultrathin easyIRF sections in array tomography format using reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities.  
 
@@ -52,9 +53,8 @@ The focus layer also contains a 775 nm short pass dichroic beamsplitter (Chroma 
 
 The stage adapter layer sits above the focus layer, and supports an encoded motorised microscope xy stage (Märzhäuser Wetzlar GmbH, SCAN IM 130 x 85) used for image tiling and moving between selected ROIs in sequential serial sections. A Märzhäuser TANGO 2 DT controller was used to control the xy stage and interface to the 2-axis joystick. A transillumination pillar is mounted using screws above the sample supporting a white LED source (Cairn MonoLED).
 
----
 
-# Install &mu;Manager
+## Install &mu;Manager
 
 &mu;Manager 2.0 is used for microscope hardware control during image acquisition. It can be downloaded from: [&mu;Manager Latest Release](https://micro-manager.org/Download_Micro-Manager_Latest_Release)
 
@@ -73,9 +73,8 @@ For detailed setup instructions, refer to:
 A dedicated tutorial guide can also be downloaded here:  
 [uManager tutorial.pdf](https://github.com/user-attachments/files/17994377/uManager.tutorial.pdf)
 
----
 
-# Install the OpenAF autofocus plugin
+## Install the OpenAF autofocus plugin
 
 The OpenAF autofocus system is used to maintain focus during TomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219) and shown in this example video: [openAF example video](https://www.youtube.com/watch?v=7eGxwots9gM&t=5s).
 
@@ -88,7 +87,7 @@ To install and operate OpenAF, follow the instructions in the [OpenAF GitHub rep
 
 ---
 
-# Imaging Procedure
+# Imaging with the tomoSTORM microscope 
 
 TomoSTORM is an approach combining a single molecule localisation microscopy (SMLM) super-resolution technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. Here resin embedded samples have been thinly sectioned (approx 100-200 nm) and placed onto a coverslip in an array of section ribbons. Moving from section to section along the ribbons in the order they were collected allows the user to image through the volume of the sliced sample. A fluorescent region of interest (ROI) within a section, indicating the presence of a fluorescently-tagged molecule of interest in the cell or tissue, can thus be chosen and imaged in sequential sections to provide a 3D image volume.
 
@@ -113,14 +112,14 @@ The diagram below shows the steps involved in sectioning a resin embedded sample
 
 ---
 
-# Low Magnification Acquisition
+## Low Magnification Acquisition
 
 To begin, image the sections at **low magnification** (e.g., 10× or 20×) using both reflection and fluorescence imaging modalities.
 
 ### Acquiring a Tiled Image
 A tiled image should be captured using [MicroMagellan](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager.
 
-#### Helpful Resources:
+### Helpful Resources:
 - [MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)
 - [MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
 
@@ -148,7 +147,7 @@ Then using the multi-dimensional acquisition software, you can select to image t
 
 This whole process can be repeated for the fluorescent and reflection images respectively.
 
-# Lateral stitching of RL and WF images and overlay
+## Lateral stitching of RL and WF images and overlay
 
 To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations.
 
@@ -157,7 +156,7 @@ To reconstruct the stitched image, you can use the following ImageJ macro inside
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 
-# Power Titration for SMLM
+## Power Titration for SMLM
 
 To determine the optimal power density for single-molecule localisation microscopy (SMLM) acquisitions in easyIRF sections, a power titration experiment should be performed. This process aims to balance fluorophore blinking efficiency with the need to minimise photobleaching, ensuring high signal-to-noise ratio (SNR) and effective localisation.
 
@@ -185,7 +184,7 @@ Reference Values:
 - For GFP, the optimal power density was found to be approximately 330 W/cm².
 - For AF488, the optimal was 1231 W/cm².
 
-# 100x Widefield fluorescence (WF) acquisition on a section
+## 100x Widefield fluorescence (WF) acquisition on a section
 
 A WF acquisition should be acquired for every FOV in addition to the SMLM acquisition. This allows the comparison of structure between the modalities and can aide with axial alignment and co-registration to the EM acquistions.
 
@@ -195,7 +194,7 @@ The WF acquisition can be carried out using the multi-dimensional acquisition to
 
 The widefield paramteres (e.g. exposure, power density) can be adjusted depending on the sample but for GFP a power density of around 0.375W/cm^2 and an exposure of 200ms was adequate. Try to maximise the dynamic range without saturation of the camera.
 
-# SMLM acquisition on the same section
+## SMLM acquisition on the same section
 
 After having acquired a WF acuisition of a ROI within a section and an optimal power denisty and exposure has been chosen, a SMLM acquisition of that FOV can be undertaken:
 

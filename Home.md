@@ -35,16 +35,16 @@ TomoSTORM is an open-source microscope based on the _openFrame_ modular microsco
 
 06. **Build the tomoSTORM light microscope** 
 
-    1. **Assemble the _openFrame_ components**  
-   Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging: [Assembly of an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe)
+    1. **General introduction to the _openFrame_ system**  
+   Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging: [Build _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe)
 
-    2. **Build the _openFrame_ system** Once the individual components are assembled, configure the system for imaging by following this guide: [Building an _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe)
+    2. **Customising the _openFrame_ to make a tomoSTORM microscope** Once the individual components are assembled, configure the system for imaging by following this guide: [Build tomoSTORM](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe)
 
     3. **Install &mu;Manager**  
-   &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here: [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager)
+   &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here: [Install &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager)
 
     4. **Install the OpenAF autofocus plugin**  
-   The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it: [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin)
+   The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it: [Install the OpenAF autofocus plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin)
 
 07. **Imaging with the tomoSTORM microscope**
 

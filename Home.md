@@ -29,7 +29,7 @@ This section contains instructions for preserving fluorescent labels during resi
 
 # TomoSTORM
 
-TomoSTORM is an open-source microscope based on the OpenFrame modular microscope system, customised for imaging serial easyIRF sections in reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities in array tomography format.
+TomoSTORM is an open-source microscope based on the _openFrame_ modular microscope system, customised for imaging serial easyIRF sections in reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities in array tomography format.
 
 05. **[Parts list for tomoSTORM](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)**
 
@@ -49,7 +49,7 @@ TomoSTORM is an open-source microscope based on the OpenFrame modular microscope
    &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here:  
    [Installing &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager)
 
-    2. **Install the OpenAF Autofocus Plugin**  
+    2. **Install the OpenAF autofocus plugin**  
    The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it:  
    [Installing OpenAF Autofocus Plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-openaf-autofocus-plugin)
 
@@ -73,7 +73,7 @@ Each ROI is imaged using WF at high magnification (100x) before acquiring SMLM d
 After imaging an ROI on a section, the ROI can be imaged using SMLM to achieve super resolution:   
    [SMLM acquisition on the same ROI](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#SMLM-acquisition-on-the-same-section) 
   
-13. **Repeat steps 7 and 8 for each section containing the ROI**  
+13. **Repeat steps 11 and 12 for each section containing the ROI**  
 The process of imaging the ROI at 100x in WF mode and then in SMLM mode is repeated for each section that contains the ROI to build up a series of images through the ROI volume.
 
 14. **SMLM reconstruction**  
@@ -86,7 +86,7 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
     3. **Filter localisations and render the image**  
     Use this [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localisations, perform analysis, and save rendered images at different magnifications.
     For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#2-filter-localizations-and-render-images)
-    4. **Optional: Batch Analysis**  
+    4. **Optional: Batch analysis**  
    If analysing multiple datasets, follow the [batch analysis instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optional-batch-analysis)  
    Note: For more information on parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters)  
    Note: For more information on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#about-magnification-in-smlm)
@@ -94,15 +94,15 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
 15. **Axial alignment of WF and SMLM images**  
 This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used.  
 
-    1. **Automatic Alignment Using FIJI Plugins**  
+    1. **Automatic alignment using FIJI plugins**  
        Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)
 
-    2. **Manual Alignment Using TrakEM2**  
+    2. **Manual alignment using TrakEM2**  
        For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2) 
 
 
 # Array tomography 
-Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari (napari-mass) to enable the user to select sections and fluorescent ROIs in the RL and WF images from the tomoSTORM microscope, to guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
+Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari (napari-mass) to enable the user to select sections and fluorescent ROIs in the RL and WF images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
 
 16. **Installing napari and the napari-mass plugin**  
 The user should first download and install napari, and then install the napari-mass plugin.
@@ -122,7 +122,7 @@ The RL and WF images from the tomoSTORM microscope are loaded into napari-mass, 
 18. **Post-stain the sections**  
 To add electron contrast to the cells and/ or tissues in the easyIRF sections for array tomography, follow [this protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast)
 
-19. **Install SBEMimage on the Phenom Pharos desktop SEM** 
+19. **Install SBEMimage on the Phenom Pharos desktop SEM**  
 The open source software SBEMimage is connected to the Phenom Pharos through the application programming interface (API). To install SBEMImage, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-SBEMimage)
 
 20. **Array tomography on the Phenom Pharos**  
@@ -138,7 +138,7 @@ To create an aligned stack from the serial EM images, use the TrakEM2 plugin in 
 
 The previous steps will have generated aligned image stacks from WF, SMLM and EM imaging modes. The final step in the workflow is to align the WF images to the EM images to create a volume CLEM dataset, and the SMLM images to the EM images to create a super resolution volume CLEM dataset.
 
-23. **Prepare super resolution (SR) images for transformation**  
+23. **Prepare SMLM images for transformation**  
    Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls). *Note: This step is optional but recommended to ensure better alignment.*
 
 24. **Transform images using the BigWarp plugin in FIJI**  

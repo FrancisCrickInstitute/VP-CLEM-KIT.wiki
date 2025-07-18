@@ -1,38 +1,32 @@
-# Assembly of an _openFrame_ microscope
+# General introduction to the _openFrame_ system
 
-The tomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/). This technique can also be implemented on any automated epi-illuminated microscope. More details can be found in the [_openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219).
+The tomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope system called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/).  
 
-This page contains some general assembly guidance for completed _openFrame_ layers and transillumination parts and shows how to connect the individual layers. The _openFrame_ is composed of stackable layers. These layers have dove-tail connections and screwable locking clamps to attach the stacked layers together in position. 
+More details can be found in the [_openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219).
 
-Please see the following link for more info on how the layers connect and general _openFrame_ assembly guidance. There is also a video to demonstrate the general assembly and connection of layers:
+The _openFrame_ is constructed using modular stackable connecting layers. These layers have dove-tail connections and screwable locking clamps to attach the stacked layers together in position. Research groups can build their own _openFrame_ using the latest CAD files and resources available [here](https://github.com/ImperialCollegeLondon/openFrame).  
 
-- [General _openFrame_ assembly instructions](https://github.com/ImperialCollegeLondon/openFrame/wiki/General-openFrame-assembly-instructions)
-- [_openFrame_ clamp assembly guide (video)](https://www.youtube.com/watch?v=pl9_cjaLRoE) – Demonstrates how to clamp the layers together.
+Guidance on the assembly of a generic _openFrame_ is provided in the following video: [Assembly of an example motorized _openFrame_ (video)](https://www.youtube.com/watch?v=SLn4tWKQTuk).  
+
+Guidance on the connection of layers can be found in the following video: [_openFrame_ clamp assembly guide (video)](https://www.youtube.com/watch?v=pl9_cjaLRoE).
+
+Alternatively, pre-manufactured layers can be purchased from [Cairn Research](https://cairn-research.co.uk/).  
+
+The _openFrame_ can also be customised for different imaging modalities and requirements. 
 
 ---
 
-## Building an _openFrame_ microscope
+# Customising the _openFrame_ to make a tomoSTORM microscope
 
-The _openFrame_ is constructed using modular connecting layers. Research groups can build their own _openFrame_ using the latest CAD files and resources available [here](https://github.com/ImperialCollegeLondon/openFrame). Alternatively, pre-manufactured layers can be purchased from [Cairn Research](https://cairn-research.co.uk/).
+The tomoSTORM light microscope, based on the modular cost-effective open-source _openFrame_ microscope stand, is designed to image serial ultrathin easyIRF sections in array tomography format using reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities.  
 
-The _openFrame_ can be built for different imaging modalities and requirements. Guidance on assembly of a generic _openFrame_ is provided in the following video: [Assembly of an example motorized _openFrame_ (video)](https://www.youtube.com/watch?v=SLn4tWKQTuk)  
+The part numbers for the components used to construct the tomoSTORM light microscope can be found here: [Hubscope_part_numbers.xlsx](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)
 
-The specific part numbers for the components used in this pipeline to construct a _Hubscope_ can be found in the attached file: [Hubscope_part_numbers.xlsx](https://github.com/user-attachments/files/20867116/TomoSTORM_part_list.xlsx)
-
-The diagram below shows the assembled layers used in the openFrame used for TomoSTORM imaging in this pipeline.  
-
+The diagram below shows the assembled layers used in the tomoSTORM _openFrame_.  
 
 ![image](https://github.com/user-attachments/assets/4c1ad01e-88e9-4405-9832-b02c5260f56b)  
 
----
-
-## Customising the _openFrame_ to make a tomoSTORM microscope
-
-The video below describes the role of all the layers and components in the TomoSTORM _openFrame_.
-
-- [tomoSTORM openFrame layer and components explanation (video) need to add youtube!!!!]()
-
-The tomoSTORM light microscope, based on the modular cost-effective open-source _openFrame_ microscope stand, is designed to image serial ultrathin easyIRF sections in reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities.  
+This video describes the role of the layers and components that make up the TomoSTORM _openFrame_: [tomoSTORM openFrame layer and components explanation (video) need to add youtube!!!!]()
 
 The tomoSTORM microscope is built on an _openFrame_ base layer (OF-LL-BP) with M6 screw mounting holes to attach the frame to an optical bench or breadboard. 
 
@@ -60,11 +54,10 @@ The stage adapter layer sits above the focus layer, and supports an encoded moto
 
 ---
 
-# Installing &mu;Manager
+# Install &mu;Manager
 
 &mu;Manager 2.0 is used for microscope hardware control during image acquisition. It can be downloaded from: [&mu;Manager Latest Release](https://micro-manager.org/Download_Micro-Manager_Latest_Release)
 
-### Setting Up &mu;Manager  
 Before using &mu;Manager, a hardware configuration file must be created via the Hardware Configuration Wizard under the "Devices" tab. If a device is 'unavailable', then check the following:
 
 - Ensure you have the correct &mu;Manager version for your hardware.
@@ -82,7 +75,7 @@ A dedicated tutorial guide can also be downloaded here:
 
 ---
 
-# Installing OpenAF Autofocus Plugin
+# Install the OpenAF autofocus plugin
 
 The OpenAF autofocus system is used to maintain focus during TomoSTORM acquisitions. The operating principle is explained in the [OpenAF and _openFrame_ publication](https://onlinelibrary.wiley.com/doi/full/10.1111/jmi.13219) and shown in this example video: [openAF example video](https://www.youtube.com/watch?v=7eGxwots9gM&t=5s).
 

@@ -88,34 +88,29 @@ To install and operate OpenAF, follow the instructions in the [OpenAF GitHub rep
 
 # Imaging with the tomoSTORM microscope 
 
-TomoSTORM is a microscopy approach that combines a single molecule localisation microscopy (SMLM) technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. TomoSTORM is possible because fluorescent proteins and dyes blink in resin when samples are embedded using in-resin fluorescence (IRF) and easyIRF protocols.  
+TomoSTORM is a microscopy approach that combines a single molecule localisation microscopy (SMLM) technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. TomoSTORM is possible because fluorescent proteins and dyes blink in resin when samples are embedded using the easyIRF sample preparation protocol. 
 
-The tomoSTORM light microscope is designed to image fluorophores in a series of ultrathin sections of cells and tissues embedded in resin using the easyIRF protocol. Each section is cut at 200 nm thickness, though it should be possible to reduce that thickness to 50 nm in the future. As described in the Sample Preparation section of this VP-CLEM-Kit wiki, the easyIRF blocks are cut into ribbons of 200 nm thick serial section that, when imaged in order, generate a stack of images that represent the volume of the original sample. A fluorescent region of interest (ROI) within a section, indicating the presence of a fluorescently-tagged molecule of interest in the cell or tissue, can thus be chosen and imaged in sequential sections to provide a 3D image volume.
+in the 'Sample Preparation' section of this wiki, we described how easyIRF blocks are cut into serial section ribbons, with each section having a thickness of ~50-200 nm. These sections are collected onto a conductive indium tin oxide (ITO)-coated coverslip. 
 
-The ITO-coated coverslip with serial section ribbons generated during the sample preparation phase of the VP-CLEM-Kit workflow is attached to a metal microscope slide holder using no-residue tape for imaging on the tomoSTORM microscope. The slide holder is then place onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. The coverslip is then imaged at low magnification to create a tiled map of all sections.
+For imaging on the tomoSTORM microscope, the ITO-coated coverslip is attached to a custom metal microscope slide holder using no-residue tape. The slide holder is then placed onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. 
 
-In summary, the process involves:
-
-1. **Resin-embedded sample sectioning** – Thin sections (~100-200 nm) are prepared and arrayed into ribbons on an ITO-coated coverslip.
-2. **Lateral imaging of ribbon sections** – Sequential imaging of each section to capture axial slices of the sample. 
-3. **3D volume reconstruction** – Aligning axially sectioned images to create a 3D dataset.
-
-### Preparing the Sample for Imaging
-
-- **Mounting the coverslip**:  
-  - Sections must be arrayed on an ITO-coated coverslip.
-  - Attach the coverslip to a metal microscope slide using no-residue tape.
-  - Ensure the coverslip faces down towards the objective in the microscope stage.
-
-The diagram below shows the steps involved in sectioning a resin embedded sample, arraying those sections in ribbons on an ITO-coated coverlsip and attaching the coverslip to a microscope slide-like mount using no-residue scotch tape. The coverslip is positioned in the microscope so the coverslip is facing downwards towards the objective and the sections in free space above the coverslip. The metal microscope slide-like holder is a piece of metal with the same heaight, width and length dimensions as a standard microscope slide but has a central rectangle removed. The width of this hole needs to be a few mm smaller than the width of the ITO coverslip. Then the ITO can rest on the metal and tape can be used to attach the slide to the metal surface. The ITO coverslip should be orientated so that the sections, located on one side of the ITO, are positioned inside the central cavity:
+The custom metal microscope slide holder is a piece of metal with the same height, width and length dimensions as a standard microscope slide, but with a central rectangle removed. The width of this hole needs to be a few mm smaller than the width of the coverslip. The ITO coverslip should be orientated so that the sections, located on one side of the ITO, are positioned inside the central cavity (shown below).
 
 ![image](https://github.com/user-attachments/assets/952b87a8-c8c6-4809-8491-190d3bf9c55c)
+
+The coverslip is then imaged...  
+1. At 10x magnification in RL mode to create a tiled map of all sections on the coverslip.
+2. At 10x magnification to create a tiled map of the fluorescent ROIs in every section.
+3. At 100x in WF mode in selected ROIs that contain an interesting fluorescent cell structure.
+4. Using SMLM to achieve super resolution light microscopy, to more closely match the resolution of EM images acquired from the same sections in later steps. 
+
+The series of 2D images from each imaging mode must then be stitched laterally and aligned axially to create a digital representation of the original image volume.
 
 ---
 
 ## Low Magnification Acquisition
 
-To begin, image the sections at **low magnification** (e.g., 10× or 20×) using both reflection and fluorescence imaging modalities.
+To begin, acquire RL and WF image tiles across the area of the coverslip containing sections at **low magnification** (10x).
 
 ### Acquiring a Tiled Image
 A tiled image should be captured using [MicroMagellan](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager.

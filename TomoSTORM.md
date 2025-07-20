@@ -92,40 +92,23 @@ TomoSTORM is a microscopy approach that combines a single molecule localisation 
 
 in the 'Sample Preparation' section of this wiki, we described how easyIRF blocks are cut into serial section ribbons, with each section having a thickness of ~50-200 nm. These sections are collected onto a conductive indium tin oxide (ITO)-coated coverslip. 
 
-For imaging on the tomoSTORM microscope, the ITO-coated coverslip is attached to a custom metal microscope slide holder using no-residue tape. The slide holder is then placed onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. 
-
-The custom metal microscope slide holder is a piece of metal with the same height, width and length dimensions as a standard microscope slide, but with a central rectangle removed. The width of this hole needs to be a few mm smaller than the width of the coverslip. The ITO coverslip should be orientated so that the sections, located on one side of the ITO, are positioned inside the central cavity (shown below).
+For imaging on the tomoSTORM microscope, the ITO-coated coverslip is attached to a custom metal microscope slide holder using no-residue tape. The custom metal microscope slide holder is a piece of metal with the same height, width and length dimensions as a standard microscope slide, but with a central rectangle removed. The width of this hole needs to be a few mm smaller than the width of the coverslip. The ITO coverslip should be orientated so that the sections, located on one side of the ITO, are positioned inside the central cavity (shown below). The slide holder is then placed onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. 
 
 ![image](https://github.com/user-attachments/assets/952b87a8-c8c6-4809-8491-190d3bf9c55c)
 
 The coverslip is then imaged...  
-1. At 10x magnification in RL mode to create a tiled map of all sections on the coverslip.
-2. At 10x magnification to create a tiled map of the fluorescent ROIs in every section.
-3. At 100x in WF mode in selected ROIs that contain an interesting fluorescent cell structure.
-4. Using SMLM to achieve super resolution light microscopy, to more closely match the resolution of EM images acquired from the same sections in later steps. 
+1. At 10x magnification in reflected light (RL) mode to create a tiled map of all sections on the coverslip.
+2. At 10x magnification in widefield fluorescence (WF) mode to create a tiled map of the fluorescent ROIs in every section.
+3. At 100x in WF mode in selected regions of interest (ROIs) that contain an interesting fluorescent cell structure.
+4. Using single molecule localisation microscopy (SMLM) to achieve super resolution light microscopy, to more closely match the resolution of EM images acquired from the same sections in later steps. 
 
 The series of 2D images from each imaging mode must then be stitched laterally and aligned axially to create a digital representation of the original image volume.
 
----
-
-## Low Magnification Acquisition
-
-To begin, acquire RL and WF image tiles across the area of the coverslip containing sections at **low magnification** (10x).
-
-### Acquiring a Tiled Image
-A tiled image should be captured using [MicroMagellan](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager.
-
-### Helpful Resources:
-- [MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)
-- [MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
-
-You need to have done a pixel size calibration prior to using MicroMagellan for both the 10x and 100x objectives respectively.
+## Acquisition of low magnification (10x) image tiles
 
 ### Pixel Size Calibration
-Before using MicroMagellan, **calibrate the pixel size** for each objective and camera combination.  
-This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://micro-manager.org/Pixel_Calibrator_Plugin).
+Before using MicroMagellan, calibrate the pixel size for each objective and camera combination. This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://micro-manager.org/Pixel_Calibrator_Plugin).  
 
-**Calibration Steps:**
 1. Use a high-contrast sample (e.g., USAF 1951 resolution test chart).
 2. Run the pixel calibrator plugin in &mu;Manager.
 3. Repeat calibration for each objective-camera combination.
@@ -134,18 +117,23 @@ This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://m
    - Rename up to six dummy objectives.
    - Create a configuration group to manually switch between objectives and update metadata.
 
-### Locating Sample Sections
-Using the "Explore" button in MicroMagellan, navigate across the coverslip to identify and map the sections. You can use a 0 percent overlap and use the accuracy of the encoded XY stage to make a naive stitch of the image. If you want to have an overlap percentage between tiles, you will need to use a stitching software like BigSTitcher in FIJI. This can be challenging as the sections ay not always be in perfect ribbons and there can be whole FOVs between section without structure or sections needed in order to fully stitch the whole FOV.
+### Acquiring a tiled image using MicroMagellan software  
 
-Once the area you want to image has all been explored, you can use the grid and surfaces tab to create a new grid. You can increase the number of rows and columns to cover the whole area to be imaged. You can then name the grid and on the main microMagella tab export the positions to the MicroManager Position List.
+Tiled images are captured using [MicroMagellan software](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager. Helpful resources can be found here:  
 
-Then using the multi-dimensional acquisition software, you can select to image the multiple positions and to save the images. You can then aquire the tiles.
+- [MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)
+- [MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
 
-This whole process can be repeated for the fluorescent and reflection images respectively.
+Use the following procedure to acquire image tiles across all sections in RL and then WF imaging modes.  
+
+1. Using the 'Explore' button in MicroMagellan, navigate across the coverslip to locate and image all of the sections. A 0% overlap between the image tiles can be used initially for speed. To generate image tiles that can be stitched accurately (using software such as the BigStitcher plugin in FIJI), increase the percentage overlap between the tiles. 
+2. Once all sections have been located, use the grid and surfaces tab to create a new grid. Set the number of rows and columns to cover the whole area to be imaged. Name the grid and export the grid positions to the MicroManager Position List. 
+3. Using the multi-dimensional acquisition software, select to image the multiple positions and to save the images. 
+4. Acquire image tiles.
 
 ## Lateral stitching of RL and WF images and overlay
 
-To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations.
+To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations. This can be challenging as the sections may not always be in perfect ribbons and there can be whole FOVs between section without structure or sections needed in order to fully stitch the whole FOV.
 
 [transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
 

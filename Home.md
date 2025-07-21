@@ -88,10 +88,10 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
 This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used.  
 
     1. **Automatic alignment using FIJI plugins**  
-       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)
+       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-images#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)
 
     2. **Manual alignment using TrakEM2**  
-       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Z-alignment-of-3D-stacks#manual-alignment-with-trakem2) 
+       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-images#manual-alignment-with-trakem2) 
 
 
 # Array tomography 

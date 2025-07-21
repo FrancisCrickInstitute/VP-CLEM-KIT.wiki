@@ -1,6 +1,6 @@
 # Build the tomoSTORM light microscope
 
-## Introduction to _openFrame_
+## General introduction to the _openFrame_ system
 
 The tomoSTORM protocol used in this pipeline has been implemented on a low-cost, modular, and robust microscope system called the [_openFrame_](https://www.imperial.ac.uk/photonics/research/biophotonics/instruments--software/fluorescence-microscopy/openframe/).  
 

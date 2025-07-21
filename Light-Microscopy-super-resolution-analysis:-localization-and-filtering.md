@@ -1,4 +1,4 @@
-This guide explains how to detect and filter single-molecule localizations from a STORM experiment to create a super-resolution image.
+This guide explains how to detect and filter single molecule localisations from a tomoSTORM experiment to create a super-resolution image.
 
 ## Requirements 
 
@@ -10,17 +10,17 @@ You need the following software and tools:
 Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to set up Python and the required libraries.
 
 
-# 1. Spot localization
+# 1. Spot localisation
 
-### 🎥 Spot Localization Video Tutorial
+### 🎥 Spot Localisation Video Tutorial
 
 Watch this video to get started on the different steps of the process explained below. 
 
-[![How to Do Spot Localization](https://img.youtube.com/vi/uoVVcyfaDkU/0.jpg)](https://www.youtube.com/watch?v=uoVVcyfaDkU)
+[![How to do spot localisation](https://img.youtube.com/vi/uoVVcyfaDkU/0.jpg)](https://www.youtube.com/watch?v=uoVVcyfaDkU)
 
-*(Click the image to watch the video.)*
+*(Click the image to watch the video)*
 
-## Process the Blinking Image
+## Process the blinking image
 
 1. **Activate the environment**: 
 ```
@@ -43,7 +43,7 @@ This will open a window.
 6. Once the correct parameters are set, click on `Analize > Localize`. After the analysis is finished, save the results in `File > Save localizations`.
 
 
-### Parameter selection and localization
+### Parameter selection and localisation
 
 Key parameters to adjust:
 
@@ -58,7 +58,7 @@ Key parameters to adjust:
 
 You can [use this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optimal-parameters) as a guide to look for your optimal parameters.
 
-### Undrift the localizations
+### Undrift the localisations
 
 During long imaging sessions, slight movements (drift) can distort results. Correct this by:
 
@@ -67,7 +67,7 @@ During long imaging sessions, slight movements (drift) can distort results. Corr
 ```
 picasso render
 ```
-Load the localization file (`.hdf5`).
+Load the localisation file (`.hdf5`).
 Go to `Postprocess > Undrift by RCC`. For more information, see the [Picasso documentation](https://picassosr.readthedocs.io/en/latest/render.html#drift-correction).
 
 ### 🎥 Undrift Video Tutorial
@@ -76,9 +76,9 @@ Watch this video to learn how to correct the drift.
 
 [![How to Undrift](https://img.youtube.com/vi/jNttDbdg7vM/0.jpg)](https://www.youtube.com/watch?v=jNttDbdg7vM)
 
-*(Click the image to watch the video.)*
+*(Click the image to watch the video)*
 
-# 2. Filter localizations and render images
+# 2. Filter localisations and render images
 
 0. Download the notebook and the required side functions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/archive/refs/tags/v0.0.1.zip)
     - For testing, download the example dataset [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/LM/example_data_hubscope)
@@ -86,11 +86,11 @@ Watch this video to learn how to correct the drift.
 ```
 jupyter lab
 ```
-2. Navigate to the `filter_render.ipynb` notebook and open it. notebook and open it. Ensure that the `function_scripts` folder is located in the same directory as the notebook.
+2. Navigate to the `filter_render.ipynb` notebook and open it. Ensure that the `function_scripts` folder is located in the same directory as the notebook.
 3. Run each cell by clicking "Play" or pressing `Shift + Enter`.
 4. Interact with the GUI as described in the notebook.
 
-Filtered images will be saved in the same folder as your localization file.
+Filtered images will be saved in the same folder as your localisation file.
 
 Alternatively, use Picasso's built-in filter and render tools: [Picasso Documentation](https://picassosr.readthedocs.io/en/latest/).
 
@@ -100,16 +100,16 @@ Watch this video to get started with the various steps of the process explained 
 
 [![How to Filter and Render](https://img.youtube.com/vi/rtNpmQzQY1Y/0.jpg)](https://www.youtube.com/watch?v=rtNpmQzQY1Y)
 
-*(Click the image to watch the video.)*
+*(Click the image to watch the video)*
 
 # Optional: Batch analysis
 
 The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
 
-To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters sould be written in the form `-parameter_name parameter_value`.  Picasso will analyze the folder and process all `*.ome.tif` files in the folder. If the files have consecutive names (e.g., `File.ome.tif`, `File_1.ome.tif`, `File_2.ome.tif`), they will be treated as one. For instance, the following command will analyze all the Files within the folder `/path-to-folder/storm_1/` with the following selected example parameters (the unmentioned parameters are set to default values): 
+To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters should be written in the form `-parameter_name parameter_value`.  Picasso will analyse the folder and process all `*.ome.tif` files in the folder. If the files have consecutive names (e.g., `File.ome.tif`, `File_1.ome.tif`, `File_2.ome.tif`), they will be treated as one. For instance, the following command will analyse all the Files within the folder `/path-to-folder/storm_1/` with the following selected example parameters (the unmentioned parameters are set to default values): 
 
-- method "integrated gaussian" (mle)
-- gradient 1000
+- Method "integrated gaussian" (mle)
+- Gradient 1000
 - Baseline 100
 - Sensitivity 0.458
 - Quantum Efficiency 0.82
@@ -122,17 +122,17 @@ Example command:
 python -m picasso localize /path-to-folder/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
-This command will analyse the files in the folder and save the localization files with and without drift correction.
+This command will analyse the files in the folder and save the localisation files with and without drift correction.
 
-### Automating with Scripts
+### Automating with scripts
 
 #### Bash scripts (macOS)
 
 To run several folders in a row, one option is to create a bash script.
 
-1- Create a bash file `bash.sh` (the name is not important, but the extension has to be `*.sh`)
+1. Create a bash file `bash.sh` (the name is not important, but the extension has to be `*.sh`)
 
-2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
+2. Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyse two different folders with the same parameters, the file should contain
 
 ```
 conda activate localize_render
@@ -142,12 +142,12 @@ python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0
 python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
-3- In the folder of the file, set the file as executable by running
+3. In the folder of the file, set the file as executable by running
 ```
 chmod u+x bash.sh
 ```
 
-4- Running the following command, the terminal will run one by one the commands on the file:
+4. Running the following command, the terminal will run one by one the commands on the file:
 ```
 ./bash.sh
 ```
@@ -156,9 +156,9 @@ chmod u+x bash.sh
 
 To run several folders in a row, one option is to create a bash script.
 
-1- Create a bash file `bash.ps1` (the name is not important, but the extension has to be `*.ps1`)
+1. Create a bash file `bash.ps1` (the name is not important, but the extension has to be `*.ps1`)
 
-2- Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyze two different folders with the same parameters, the file should contain
+2. Fill the file with the commands to access all the folders/files and with the different parameters. For instance, to analyse two different folders with the same parameters, the file should contain
 
 ```
 conda activate localize_render
@@ -168,9 +168,9 @@ python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0
 python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
 ```
 
-3- Open Windows PowerShell (https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows)
+3. Open Windows PowerShell (https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows)
 
-4- In the folder of the file, run the following command. The terminal will run one by one the commands on the file:
+4. In the folder of the file, run the following command. The terminal will run one by one the commands on the file:
 ```
 .\bash.ps1
 ```
@@ -179,7 +179,7 @@ python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0
 
 ## Optimal parameters
 
-The optimal parameters should maximize the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimizing the number of false detections in the background, where no actual molecules are present. In single molecule localization microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximizing valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimize false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
+The optimal parameters should maximise the number of valid detections, ensuring that as many single molecules as possible are accurately identified, while minimising the number of false detections in the background, where no actual molecules are present. In single molecule localisation microscopy (SMLM), the goal is to accurately identify the locations of individual molecules within a sample. **Maximising valid detections** stands for the identification of as many real single molecules as possible. This ensures that all significant data points are captured. **Minimise false detections** in the background stands for reducing the number of incorrect detections in areas where there are no actual molecules. This helps to avoid noise and artifacts in the data, ensuring the results are more accurate and reliable.
 
 ![Screenshot 2024-06-17 at 17 42 40](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/86992684-9abb-4414-9c30-457799186316)
 
@@ -201,21 +201,21 @@ $$ \text{Sensitivity} = \frac{1}{\text{Gain}} $$
 
 - **Quantum efficiency** is the measure of the effectiveness of the camera converting incident photons into electrons, its value should be provided in the camera's datasheet.
 
-The parameters for the HubScope used in the study are
+The parameters for the tomoSTORM microscope used in this study are:
 
 - EM Gain = 1
 - Baseline = 32
 - $\text{Gain} (e^{-}/DN)=\frac{7500}{2^{12}-1}=1.83$
 - $\text{Sensitivity} (e^{-}/DN) = 1/\text{Gain} = 0.546$
 - Quantum efficiency = 0.85
-- Pixel size = 145nm
+- Pixel size = 145 nm
 
 
 ## About magnification in SMLM
 
 For clarity, it should be noted that when describing "magnification" in this context, we are referring to an up-sampling in the number of pixels in the super-resolved reconstruction vs the the number of pixels in the original camera image of the same ROI, as opposed to an actual optical magnification.
 
-When adjusting the magnification of the rendered image in SMLM, it is crucial to consider that this magnification determines the new pixel size. For instance, a magnification factor of 2 will result in pixels that are half the size in each dimension. Consequently, the Gaussian functions representing each fitted localization will be binned four times more densely. The magnification parameter should be chosen based on an estimate of the smallest feature size expected in the sample. According to the Nyquist criterion, this results in a pixel size that is half the size of the smallest feature. Given the resolution capabilities of SMLM and the need to optimize computation time, the pixel size should not be smaller than 10 nm in principle.
+When adjusting the magnification of the rendered image in SMLM, it is crucial to consider that this magnification determines the new pixel size. For instance, a magnification factor of 2 will result in pixels that are half the size in each dimension. Consequently, the Gaussian functions representing each fitted localisation will be binned four times more densely. The magnification parameter should be chosen based on an estimate of the smallest feature size expected in the sample. According to the Nyquist criterion, this results in a pixel size that is half the size of the smallest feature. Given the resolution capabilities of SMLM and the need to optimise computation time, the pixel size should not be smaller than 10 nm in principle.
 
 <img width="1071" alt="Screenshot 2024-06-17 at 15 09 04" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e40cbc3a-8c8f-4d95-9574-b2024f5e6b60">
 

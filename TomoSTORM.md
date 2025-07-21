@@ -133,7 +133,7 @@ Use the following procedure to acquire image tiles across all sections in RL and
 3. Using 'Multi-dimensional Acquisition', select to image the multiple positions and to save the images. 
 4. Acquire image tiles.
 
-### Lateral stitching and overlay of RL and WF images
+## Lateral stitching and overlay of RL and WF images
 
 To reconstruct the stitched image, use the following ImageJ macro inside the FIJI macro editing script panel: [transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
 
@@ -165,17 +165,20 @@ Reference Values:
 
 ## Imaging an ROI at high magnification in WF mode
 
-A WF acquisition should be acquired for every FOV in addition to the SMLM acquisition. This allows the comparison of structure between the modalities and can aide with axial alignment and co-registration to the EM acquistions.
+A 100x WF image should be acquired for each ROI in each section prior to SMLM acquisition.  
 
-The WF acquisition should be acquired at low enough power density, as to limit photobleaching and not sufficient to induce the fluorophore to go into the dark state. The WF acquisition should always be acquired before the SMLM acquisition.
+The 100x WF image is useful because:
+- it can be correlated to an EM image of the same ROI to generate a CLEM overlay. The resolution accuracy of this CLEM overlay will be higher than a pre-embedding CLEM overlay because the signals come from the same section, the axial resolution of the WF image is already in the super resolution regime if the section is cut at 200 nm thickness or less, and out-of-plane fluorescence is removed during sectioning. 
+- it can be compared to the SMLM result from the same ROI to determine if there are any artefacts arising during reconstruction
+- it can act as an intermediate image to assist in overlay of the SMLM localisations to the EM image  
 
-The WF acquisition can be carried out using the multi-dimensional acquisition tool (MDA) inside uManager. Here a single time point image is acquired and saved to the folder of interest with a filename stating it is a WF acquisition. Iyt should be the exact same FOV that will be acquired for the SMLM acquisition. Ensure the pixel calibration has been undertaken and saved to ensure the metadat is correct.
+The 100x WF image should always be acquired before the SMLM acquisition. The 100x WF image should be acquired at a low power density so that photobleaching is limited and the fluorophores are not pushed into the dark state. The exact WF parameters (e.g. exposure, power density) will depend on the sample, but in our experiments we found that a power density of around 0.375 W/cm^2 and an exposure of 200 ms was adequate for GFP. In general, we recommend to maximise the dynamic range without saturation of the camera.  
 
-The widefield paramteres (e.g. exposure, power density) can be adjusted depending on the sample but for GFP a power density of around 0.375W/cm^2 and an exposure of 200ms was adequate. Try to maximise the dynamic range without saturation of the camera.
+The 100x WF image is acquired using the multi-dimensional acquisition tool (MDA) inside &mu;Manager. A single timepoint image is acquired and saved to a folder with a filename stating that it is a WF acquisition. The 100x WF image should be acquired from the exact same field of view that will be imaged in SMLM mode. Ensure that the pixel calibration has been undertaken and saved to ensure the metadata is correct.  
 
 ## Imaging the same ROI using SMLM acquisition
 
-After having acquired a WF acuisition of a ROI within a section and an optimal power denisty and exposure has been chosen, a SMLM acquisition of that FOV can be undertaken:
+After optimising the power density for SMLM acquisition and acquiring a 100x WF image from an ROI, as SMLM acquisition of the same ROI can be acquired:
 
 1. The optimal exposure should be such that a single fluorophore is only present in 1 or 2 frames as to maximise SNR while reducing the risk of multiple fluorophores overlapping which can degrade reconstruction
 2. The acquisition is undertaken using the MDA. The number of frames to be acquired should be set with no interval between frames. The file should be saved as a TIFF file and saved to an appropriate folder, indicating the section number and ROI being imaged.

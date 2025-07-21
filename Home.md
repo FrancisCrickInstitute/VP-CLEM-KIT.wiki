@@ -35,8 +35,7 @@ TomoSTORM is an open-source microscope based on the _openFrame_ modular microsco
 
 06. **Build the tomoSTORM light microscope** 
 
-    1. **General introduction to the _openFrame_ system**  
-   Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging: [General introduction to the _openFrame_ system](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#general-introduction-to-the-openframe-system)
+    1. [**General introduction to the _openFrame_ system**](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#general-introduction-to-the-openframe-system)
 
     2. **tomoSTORM build**  
 Once the individual components are assembled, configure the system for imaging by following this guide: [tomoSTORM build](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#tomostorm-build)
@@ -49,7 +48,9 @@ Once the individual components are assembled, configure the system for imaging b
 
 07. **Imaging with the tomoSTORM microscope**
 
-    1. **Imaging serial easyIRF sections at low magnification in Reflected Light (RL) and Widefield Fluorescence (WF) modes**  
+    1. [**General introduction to tomoSTORM imaging**](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#general-introduction-to-tomostorm-imaging)
+
+    2. **Imaging serial easyIRF sections at low magnification in Reflected Light (RL) and Widefield Fluorescence (WF) modes**  
 Tiled low-magnification (10x) images provide an overview of the serial section positions and enable the user to select regions of interest (ROIs) containing fluorescent labels. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition: [Imaging serial easyIRF sections at low magnification in RL and WF modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#imaging-serial-easyirf-sections-at-low-magnification-in-reflected-light-rl-and-widefield-fluorescence-wf-modes)
 
     2. **Lateral stitching and overlay of RL and WF images**  

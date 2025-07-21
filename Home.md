@@ -38,7 +38,8 @@ TomoSTORM is an open-source microscope based on the _openFrame_ modular microsco
     1. **General introduction to the _openFrame_ system**  
    Follow a step-by-step guide to assembling the components of the _openFrame_ modular microscope system, used for TomoSTORM imaging: [Introduction to _openFrame_](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#assembly-of-an-openframe)
 
-    2. **tomoSTORM build** Once the individual components are assembled, configure the system for imaging by following this guide: [tomoSTORM build](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe)
+    2. **tomoSTORM build**  
+Once the individual components are assembled, configure the system for imaging by following this guide: [tomoSTORM build](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#building-an-openframe)
 
     3. **Install &mu;Manager**  
    &mu;Manager 2.0 is the primary software used to control the microscope's hardware components. Learn how to install and configure it here: [Install &mu;Manager](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-Acquisition:-TomoSTORM#installing-%CE%BCmanager)

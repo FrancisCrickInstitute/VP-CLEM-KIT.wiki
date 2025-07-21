@@ -104,7 +104,7 @@ The coverslip is then imaged...
 
 The series of 2D images from each imaging mode must then be stitched laterally and aligned axially to create a digital representation of the original image volume.
 
-## Acquisition of low magnification (10x) image tiles
+## Imaging serial easyIRF sections at low magnification in Reflected Light (RL) and Widefield Fluorescence (WF) modes
 
 ### Pixel Size Calibration
 Before using MicroMagellan, calibrate the pixel size for each objective and camera combination. This can be done using the [&mu;Manager Pixel Size Calibration Plugin](https://micro-manager.org/Pixel_Calibrator_Plugin).  
@@ -119,40 +119,36 @@ Before using MicroMagellan, calibrate the pixel size for each objective and came
 
 ### Acquiring a tiled image using MicroMagellan software  
 
-Tiled images are captured using [MicroMagellan software](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager. Helpful resources can be found here:  
+Tiled images are captured using [MicroMagellan software](https://micro-manager.org/MicroMagellan), which is pre-installed with &mu;Manager.  
 
-- [MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)
-- [MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
+Helpful resources can be found here:  
+
+[MicroMagellan Example Video](https://www.youtube.com/watch?v=OzcImM6ax2w)  
+[MicroMagellan Documentation](https://micro-manager.org/MicroMagellan)
 
 Use the following procedure to acquire image tiles across all sections in RL and then WF imaging modes.  
 
 1. Using the 'Explore' button in MicroMagellan, navigate across the coverslip to locate and image all of the sections. A 0% overlap between the image tiles can be used initially for speed. To generate image tiles that can be stitched accurately (using software such as the BigStitcher plugin in FIJI), increase the percentage overlap between the tiles. 
-2. Once all sections have been located, use the grid and surfaces tab to create a new grid. Set the number of rows and columns to cover the whole area to be imaged. Name the grid and export the grid positions to the MicroManager Position List. 
-3. Using the multi-dimensional acquisition software, select to image the multiple positions and to save the images. 
+2. Once all sections have been located, use the 'Grid and Surfaces' tab to create a new grid. Set the number of rows and columns to cover the whole area to be imaged. Name the grid and export the grid positions to the MicroManager Position List. 
+3. Using 'Multi-dimensional Acquisition', select to image the multiple positions and to save the images. 
 4. Acquire image tiles.
 
-## Lateral stitching of RL and WF images and overlay
+### Lateral stitching and overlay of RL and WF images
 
-To reconstruct the stitched image, you can use the following ImageJ macro inside FIJI's macro editing script panel. You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for 0% overlapped tiles. Depending on the orientation of the camera and XY stage, you will need to adjust the applied transformations. This can be challenging as the sections may not always be in perfect ribbons and there can be whole FOVs between section without structure or sections needed in order to fully stitch the whole FOV.
+To reconstruct the stitched image, use the following ImageJ macro inside the FIJI macro editing script panel: [transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
 
-[transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
-
+You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for tiles with 0% overlap. Depending on the orientation of the camera and xy stage, it may be necessary to adjust the applied transformations. If the image tiles contain regions that have no sections, or the sections are not in perfect ribbons, this process will be more challenging. 
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 
-## Power Titration for SMLM
+## Power titration for imaging in single molecule localisation microscopy (SMLM) mode
 
-To determine the optimal power density for single-molecule localisation microscopy (SMLM) acquisitions in easyIRF sections, a power titration experiment should be performed. This process aims to balance fluorophore blinking efficiency with the need to minimise photobleaching, ensuring high signal-to-noise ratio (SNR) and effective localisation.
+To determine the optimal power density for SMLM of easyIRF sections, a power titration experiment should be performed for each new sample (probe and cell combination). This process aims to maximise fluorophore blinking for optimal localisation, minimise photobleaching and background signal, and drive sufficient fluorophores into the dark state for accurate SMLM.
 
-Identifying the optimal excitation power density enables:
-- Maximising fluorophore blinking suitable for localisation,
-- Minimising photobleaching and background signal,
-- Driving sufficient fluorophores into the dark state for accurate SMLM.
+Procedure:  
 
-Procedure: 
-
-1. Choose a cell or ROI visible across multiple serial sections with adequate and consistent fluorescence expression. Avoid imaging the same ROI repeatedly on the same section to prevent photobleaching artefacts.
-2. Image equivalent ROIs in adjacent serial sections prepared with similar characteristics.
+1. Choose a fluorescent region that is present across multiple sequential serial sections, with a fluorescence expression level representative of the ROIs to be imaged in the experiment. To prevent photobleaching artefacts in this step, avoid repeated imaging of individual ROIs.
+2. Image sequential ROIs in adjacent serial sections prepared with similar characteristics.
 3. Measure the area illuminated at the sample. This can be done using the camera, which has been pixel calibrated.
 4. Keep the number of frames and exposure time constant across all sections. (Typical exposure time: ~30 ms; may vary with fluorophore.)
 5. Vary the Excitation Power by adjusting the laser power incrementally across sections, covering the full dynamic range. Slower increments may be used at higher power levels. Approximately 10 levels could be chosen. Calculate power density as laser power divided by the illuminated area (e.g., W/cm²).
@@ -161,14 +157,13 @@ Procedure:
     - Frame-by-frame blinking behaviour.
     - Background fluorescence.
     - Presence of photobleaching.
-
 7. To determine the optimal power density: find the compromise between strong blinking, low background, and controlled photobleaching. This will vary depending on fluorophore and sample type.
 
 Reference Values:
 - For GFP, the optimal power density was found to be approximately 330 W/cm².
 - For AF488, the optimal was 1231 W/cm².
 
-## 100x Widefield fluorescence (WF) acquisition on a section
+## Imaging an ROI at high magnification in WF mode
 
 A WF acquisition should be acquired for every FOV in addition to the SMLM acquisition. This allows the comparison of structure between the modalities and can aide with axial alignment and co-registration to the EM acquistions.
 
@@ -178,7 +173,7 @@ The WF acquisition can be carried out using the multi-dimensional acquisition to
 
 The widefield paramteres (e.g. exposure, power density) can be adjusted depending on the sample but for GFP a power density of around 0.375W/cm^2 and an exposure of 200ms was adequate. Try to maximise the dynamic range without saturation of the camera.
 
-## SMLM acquisition on the same section
+## Imaging the same ROI using SMLM acquisition
 
 After having acquired a WF acuisition of a ROI within a section and an optimal power denisty and exposure has been chosen, a SMLM acquisition of that FOV can be undertaken:
 

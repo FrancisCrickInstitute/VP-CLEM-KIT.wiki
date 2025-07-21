@@ -165,9 +165,8 @@ Reference Values:
 
 ## Imaging an ROI at high magnification in WF mode
 
-A 100x WF image should be acquired for each ROI in each section prior to SMLM acquisition.  
+A 100x WF image should be acquired for each ROI in each section prior to SMLM acquisition. The 100x WF image is useful because:  
 
-The 100x WF image is useful because:
 - it can be correlated to an EM image of the same ROI to generate a CLEM overlay. The resolution accuracy of this CLEM overlay will be higher than a pre-embedding CLEM overlay because the signals come from the same section, the axial resolution of the WF image is already in the super resolution regime if the section is cut at 200 nm thickness or less, and out-of-plane fluorescence is removed during sectioning. 
 - it can be compared to the SMLM result from the same ROI to determine if there are any artefacts arising during reconstruction
 - it can act as an intermediate image to assist in overlay of the SMLM localisations to the EM image  
@@ -178,13 +177,14 @@ The 100x WF image is acquired using the multi-dimensional acquisition tool (MDA)
 
 ## Imaging the same ROI using SMLM acquisition
 
-After optimising the power density for SMLM acquisition and acquiring a 100x WF image from an ROI, as SMLM acquisition of the same ROI can be acquired:
+After optimising the power density for SMLM acquisition and acquiring a 100x WF image from an ROI, an SMLM acquisition of the same ROI can be acquired:
 
-1. The optimal exposure should be such that a single fluorophore is only present in 1 or 2 frames as to maximise SNR while reducing the risk of multiple fluorophores overlapping which can degrade reconstruction
-2. The acquisition is undertaken using the MDA. The number of frames to be acquired should be set with no interval between frames. The file should be saved as a TIFF file and saved to an appropriate folder, indicating the section number and ROI being imaged.
+1. The optimal exposure should be set such that a single fluorophore is only present in 1 or 2 frames. This maximises the signal-to-noise ratio while reducing the risk of multiple fluorophores overlapping, which can degrade the reconstruction.
+2. The SMLM acquisition is undertaken using the multi-dimensional acquisition tool (MDA) inside &mu;Manager. The number of frames to be acquired should be set with no interval between frames. The file should be saved as a TIFF file to an appropriate folder, indicating the section number and ROI being imaged in the filename.
 3. The power density should be set and exposure on the camera. Ensure the autofocus is on and continuously correcting for drift during the acquisition.
-4. With the power density set and laser on, wait until enough of the fluorophores have entered into the dark state, such that the structure being imaged is disappearing and that there aren't overlapping fluorophores. This can take 10s of seconds to a few minutes depending on the sample and power settings being used.
-5. Once the required blinking has been reached, the acquisition can be started.
-6. In general, at least 10000 frames is needed to achieve a reasonable reconstruction. The more frames acquired can increase the amount of photons reachuing the sensor and potentially the resolution, but this comes at the cost of data size. So a compromise needs to be chosen. Also the fluorescence can photobleach so there may be less information in later frames.
-7. Once the acquisition is complete, the laser can be turned off.
-8. The process can be repeated for the following section, to image the same FOV across the serial sections.
+4. With the power density set and laser on, wait until enough of the fluorophores have entered into the dark state, such that the structure being imaged is disappearing and fluorophores do not overlap. This can take from tens of seconds to a few minutes, depending on the sample and the power settings used.
+5. Once the required blinking level has been reached, the acquisition can be started.
+6. In general, at least 10000 frames are needed to achieve a reasonable SMLM reconstruction. A larger nummber of frames can increase the amount of photons reaching the sensor and potentially increase the resolution, but this comes at the cost of increasing data size, so a compromise needs to be chosen. Also, the fluorescence can photobleach over time, so there may be less information in later frames.
+7. Once the acquisition is complete, the laser can be turned off.  
+
+The process of acquiring a 100x WF image and an SMLM acquisition can be repeated across all sequential serial sections that contain the ROI, to generate a full fluorescence image volume for the structure at high resolution and super resolution. 

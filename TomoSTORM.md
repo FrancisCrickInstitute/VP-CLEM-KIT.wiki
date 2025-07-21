@@ -86,7 +86,9 @@ To install and operate OpenAF, follow the instructions in the [OpenAF GitHub rep
 
 ---
 
-# Imaging with the tomoSTORM microscope 
+# Imaging with the tomoSTORM microscope  
+
+## General introduction to tomoSTORM imaging
 
 TomoSTORM is a microscopy approach that combines a single molecule localisation microscopy (SMLM) technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. TomoSTORM is possible because fluorescent proteins and dyes blink in resin when samples are embedded using the easyIRF sample preparation protocol. 
 

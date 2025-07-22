@@ -95,7 +95,7 @@ This step aligns serial images into an image stack that represents the volume of
 
 
 # Array tomography 
-Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari (napari-mass) to enable the user to select sections and fluorescent ROIs in the RL and WF images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
+Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari, the **napari-microscopy array section setup (napari-mass)** plugin, to enable the user to select sections and fluorescent ROIs in the reflected light (RL) and widefield fluorescence (WF) images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
 
 10. **Installing napari and the napari-mass plugin**  
 The user should first download and install napari, and then install the napari-mass plugin.

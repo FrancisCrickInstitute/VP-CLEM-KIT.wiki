@@ -58,26 +58,33 @@ For napari layer operations such as adding, removing and modifying shapes, pleas
 
 ## Annotating section positions and selecting fluorescent ROIs using napari-mass
 
-Section positions can be annotated using the standard napari layer controls.
+### Annotating section positions  
+
+1. Use the shape tools in the napari `Layer controls` window to draw around the edge of one of the sections. 
 
 ![napari plugin 4 sections](https://github.com/user-attachments/assets/5a45ee35-8c87-42b9-aa9f-1368457ac567)
 
-### Copying sample sections
+2. Copy the first section annotation by: 
+* Selecting one of the shape modification modes:
+![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)   
+* Selecting the layer that contains the annotation of the first section in the `Layers` window
+* Selecting the `Copy` button in the napari-mass window  
 
-![MASS sample controls](https://github.com/user-attachments/assets/6353cff1-6b1a-4bd6-877c-478987eb0bd6)
 
-For the sample layer, sections can be copied as follows:
-* Select one of the shape modification modes:
-![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
-* Select a shape
-* Select the ‘Copy’ button
-* Click on the view at the desired (centre) position
-* A copy of the selected shape will be created
+3. Paste the first section annotation onto other sections in the series by: 
+* Clicking on the main view at the central position of each section to paste the shape
+* Repeat for each of the sections in the series
 
-## Defining Regions of Interest (ROIs)
+![MASS sample controls](https://github.com/user-attachments/assets/6353cff1-6b1a-4bd6-877c-478987eb0bd6)  
 
-To populate the template view at the bottom right, select the desired layer first (e.g. Sample), then select the ‘Populate’ button at the bottom.
-This will populate the template view with the image data based on annotated shapes of the selected layer.
+
+4. Populate the `Template view` with the stack of selected sections  
+* Select the layer that contains the section annotations in the napari `Layer` window
+* Select the ‘Populate’ button in the `Template controls` in napari-mass. This will populate the template view with the image data extracted from the annotated section outlines
+
+
+### Defining fluorescent Regions of Interest (ROIs)
+
 Now the desired layer for template annotation needs to be selected (e.g. Rois), and shapes can be drawn in the template view in the same way as in the main view. To add a polygon shape, select the create polygon mode:
 ![napari create shape mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/4b6a1b56-4aa6-400d-8757-80d8ef0e5949)
 

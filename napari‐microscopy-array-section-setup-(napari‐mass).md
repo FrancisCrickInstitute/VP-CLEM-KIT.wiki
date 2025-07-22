@@ -23,7 +23,7 @@ After installation, a plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**
 
 
-### napari-mass interface
+## Create a napari-mass project
 
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 

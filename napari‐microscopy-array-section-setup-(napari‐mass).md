@@ -1,52 +1,52 @@
-# Napari MASS plugin
+# napari-mass plugin
 
-The Microscopy Array Section Setup (MASS) napari plugin, source code and notes can be found on github, see links below.
+The **napari-microscopy array section setup (napari-mass)** plugin, source code and notes can be found on github here:  
+
+* napari-mass github page: https://github.com/FrancisCrickInstitute/napari-mass
+* Developer installation notes: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
+* Running napari-mass as a container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md  
+
+
+## napari and napari-mass installation  
 
 To install napari along with its GUI libraries use pip:
 
 `python -m pip install napari[all]`
 
-To install the napari MASS plugin
+To install the napari-mass plugin
 * Open napari
 * In napari from the top menu select `Plugins`
 * In the Plugin Manager search bar, search for `napari-mass`
 * Select the napari-mass plugin and select the `Install` button
 
-After installation, a Plugin can be found in the Plugins menu called:
+After installation, a plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**
 
-For reference:
-* napari-mass github page: https://github.com/FrancisCrickInstitute/napari-mass
-* Developer installation notes: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/install_notes.md
-* Running napari-mass as container: https://github.com/FrancisCrickInstitute/napari-mass/blob/main/notes/running_containter_how_to.md
 
-
-## napari MASS interface
+### napari-mass interface
 
 When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
 
 ![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
 
 
-## Project tab
+### Project tab
 
-When opening, first the project file needs to be selected. This can either be a new project, or an existing one, which will store information like which images to use and other parameters. To select the project file select the […] button to the right of ‘Filename’.
-After selecting a project file, other parameters can be set, and then the ‘Initialise project’ button to enable the next tab.
+On opening napari-mass, the user should either create a new project file or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date. To open a project file, select the `[…]` button to the right of `Filename`. After selecting a project file, parameters can be set, and then the `Initialise project` button selected to move to the next tab.
 
 ![MASS plugin project](https://github.com/user-attachments/assets/facdc980-323d-4d4e-adcc-000e437a8cd6)
 
 
-## Input tab
+### Input tab
 
-On the Input tab, the desired layers can be set, normally removing any undesired layers. The source images can be selected next using the controls, or alternatively drag & dropped into the main napari view. When using a single layered image, only ‘Source’ needs to be set. Next the layers can be initialised by selecting the ‘Initialise layers’ button.
-This will load the image(s) and any existing annotation data, display the layers in the main viewer, and enable the relevant layer tabs.
+In the `Input` tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be 'dragged & dropped' into the napari 'main view' window. When using a single-layered image, only `Source` needs to be set. The layers can then be initialised by selecting the `Initialise layers` button. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
 
 ![MASS plugin input](https://github.com/user-attachments/assets/a537e8c7-a10c-4127-973b-f7adb53f3d01)
 
 
-## Layers
+### Layers
 
-Each MASS layer tab has controls relevant to the corresponding layer.
+Each napari-mass layer tab has controls relevant to the corresponding layer.
 
 ![MASS plugin sample](https://github.com/user-attachments/assets/bfee4fad-7ef2-4eec-b157-2b1195e36f6c)
 
@@ -54,12 +54,11 @@ Matching layers in napari layer controls.
 
 ![napari layer controls](https://github.com/user-attachments/assets/ca44b7c9-2367-46d4-8a74-26abd8129e37)
 
-For napari layer operations such as adding, removing and modifying shapes please see general napari user manual.
-https://napari.org/stable/tutorials/fundamentals/viewer.html
+For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html)
 
-## Defining sample sections
+## Annotating section positions and selecting fluorescent ROIs using napari-mass
 
-Sample sections can be defined using the standard napari layer controls.
+Section positions can be annotated using the standard napari layer controls.
 
 ![napari plugin 4 sections](https://github.com/user-attachments/assets/5a45ee35-8c87-42b9-aa9f-1368457ac567)
 

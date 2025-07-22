@@ -95,22 +95,19 @@ This step aligns serial images into an image stack that represents the volume of
 
 
 # Array tomography 
-Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari, the **napari-microscopy array section setup (napari-mass)** plugin, to enable the user to select sections and fluorescent ROIs in the reflected light (RL) and widefield fluorescence (WF) images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
+Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari, the [**napari-microscopy array section setup (napari-mass)** plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#napari-mass-plugin), to enable the user to select sections and fluorescent ROIs in the reflected light (RL) and widefield fluorescence (WF) images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
 
 10. **Installing napari and the napari-mass plugin**  
-The user should first download and install napari, and then install the napari-mass plugin.
-
-    1. To install napari, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-plugin)  
-    1. The napari-mass plugin can be installed using [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-plugin)
+The user should first download and install napari, and then install the napari-mass plugin following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#napari-and-napari-mass-installation)  
 
 11. **Annotating section positions and selecting fluorescent ROIs using napari-mass**  
 The RL and WF images from the tomoSTORM microscope are loaded into napari-mass, allowing the user to outline the sections and select fluorescent ROIs. This results in positional information that can be loaded into the EM software to target ROIs for array tomography.  
  
     1. **Create a napari-mass project**  
-  Create a napari-mass project to store image settings following [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#napari-mass-interface). Using a project allows the settings to be saved so that the project can be reopened for further work at a later date. The RL and WF images acquired on the tomoSTORM microscope can then be imported [as explained here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#input-tab).  
+  Create a napari-mass project to store image settings following [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#create-a-napari-mass-project). Using a project allows the settings to be saved so that the project can be reopened for further work at a later date. The RL and WF images acquired on the tomoSTORM microscope can then be imported.  
 
     2. **Annotate sections and select fluorescent ROIs in napari-mass**  
-  Annotate the edges of the sections to define their positions, and select fluorescent ROIs within each section for downstream imaging in the electron microscope following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Napari-MASS-plugin#defining-sample-sections). The section and ROI positions are stored in the napari-mass project settings.  
+  Annotate the edges of the sections to define their positions and select fluorescent ROIs within each section for downstream imaging in the electron microscope following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#annotating-section-positions-and-selecting-fluorescent-rois-using-napari-mass). The section and ROI positions are stored in the napari-mass project settings.  
 
 12. **Post-stain the sections**  
 To add electron contrast to the cells and/ or tissues in the easyIRF sections for array tomography, follow [this protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast)

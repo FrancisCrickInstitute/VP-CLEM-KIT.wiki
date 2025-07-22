@@ -56,9 +56,9 @@ Matching layers in napari layer controls.
 
 For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html)
 
-## Annotating section positions and selecting fluorescent ROIs using napari-mass
+## Annotate section positions and select fluorescent ROIs using napari-mass
 
-### Annotating section positions  
+### Annotate section positions  
 
 1. Use the shape tools in the napari `Layer controls` window to draw around the edge of one of the sections. 
 
@@ -95,7 +95,7 @@ To re-order sections, follow this procedure:
 * When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.
 
 
-### Defining fluorescent Regions of Interest (ROIs)
+### Define fluorescent Regions of Interest (ROIs)
 
 Once all sections have been stacked in order in the `Template view`, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
 

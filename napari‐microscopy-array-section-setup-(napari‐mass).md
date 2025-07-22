@@ -80,40 +80,33 @@ For napari layer operations such as adding, removing and modifying shapes, pleas
 
 4. Populate the `Template view` with the stack of selected sections  
 * Select the layer that contains the section annotations in the napari `Layer` window
-* Select the ‘Populate’ button in the `Template controls` in napari-mass. This will populate the template view with the image data extracted from the annotated section outlines
+* Select the ‘Populate’ button in the `Template controls` in napari-mass. This will populate the template view with the image data extracted from the annotated section outlines  
 
+### Modifying section order
 
-### Defining fluorescent Regions of Interest (ROIs)
+After the sections have been annotated, the section order can be modified using the `Order mode` checkbox in the `Sample` tab in the napari-mass plugin controls window. The current position of a section in the overall order will be shown by a numeric label in the centre of each section. Once re-ordering is started, new numeric labels will be shown in the centre of sections that have been re-ordered. Note that once the re-ordering process has been started, all sections need to be selected to complete the process.
 
-Now the desired layer for template annotation needs to be selected (e.g. Rois), and shapes can be drawn in the template view in the same way as in the main view. To add a polygon shape, select the create polygon mode:
-![napari create shape mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/4b6a1b56-4aa6-400d-8757-80d8ef0e5949)
-
-Then click to add polygon edges, finally pressing Escape to exit polygon creation.
-
-![napari plugin 4 roi](https://github.com/user-attachments/assets/1151cde9-d052-452b-ae0c-1d01f7056674)
-
-When done annotating template shapes, while the same layer is selected (e.g. Rois), the bottom ‘Propagate’ button can be selected to propagate the template annotation(s) to all the sections.
-
-![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
-
-The output data is automatically stored in the folder/file that was selected on the ‘Project’ tab. (e.g. /mass/data.mass.json). This is the file that can be imported into e.g. SBEMimage.
-
-
-## Modifying section order
-
-The section order can be modified using the Order mode checkbox in the Sample tab (see the Layer tab screenshot above). This will show the current order by a numeric label in the centre of each section. Once started ordering, new labels are shown in the sections that have been selected so far. Note that once started, all of the sections need to be selected.
+To re-order sections, follow this procedure:  
 
 * Select one of the shape modification modes:
 ![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
-* In the Sample tab select the Order mode checkbox to activate it
+* In the napari-mass plugin controls window, select the `Sample` tab and then check the `Order mode` checkbox to activate it
 * Perform a mouse click inside each of the sections in the desired order
 * When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and redraw the screen when completed.
 
 
-## Define ROIs
+### Defining fluorescent Regions of Interest (ROIs)
 
-* Select Sample layer/tab
-* Select Populate button in bottom template view
-* Select ROIs layer/tab
-* Define ROIs by drawing shapes in template view
-* When done, select Propagate button in bottom template view
+Once all sections have been stacked in order in the `Template view`, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
+
+* Select a new Roi layer in the napari `Layers` window.
+* Select a shape in the napari `Layers tools` window e.g. a polygon:
+![napari create shape mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/4b6a1b56-4aa6-400d-8757-80d8ef0e5949)
+* Click around the fluorescent ROI in the `Template view` to add polygon edges, finally pressing `Escape` on your keyboard to exit polygon creation.
+* Repeat this process to select multiple ROIs.
+![napari plugin 4 roi](https://github.com/user-attachments/assets/1151cde9-d052-452b-ae0c-1d01f7056674)  
+* When selection of fluorescent ROIs is complete, ensure that the Roi layer is still selected in the napari `Layers` window, and click the ‘Propagate’ button in the napari-mass `Template controls` window to propagate the selections to all the sections in the stack.
+
+![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
+
+The output data (positions of sections and ROIs) is automatically stored in the folder/file that was selected in the ‘Project’ tab of the napari-mass plugin controls window as a json file (e.g. /mass/data.mass.json). This file can be imported into SBEMimage software to control array tomography image acquisition on the desktop Phenom Pharos SEM.

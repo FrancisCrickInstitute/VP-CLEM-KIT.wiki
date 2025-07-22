@@ -109,8 +109,8 @@ The RL and WF images from the tomoSTORM microscope are loaded into napari-mass, 
     2. **Annotate sections and select fluorescent ROIs in napari-mass**  
   Annotate the edges of the sections to define their positions and select fluorescent ROIs within each section for downstream imaging in the electron microscope following [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#annotate-section-positions-and-select-fluorescent-rois-using-napari-mass). The section and ROI positions are stored in the napari-mass project settings.  
 
-12. **Post-stain the sections**  
-To add electron contrast to the cells and/ or tissues in the easyIRF sections for array tomography, follow [this protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-sections-to-add-electron-contrast)
+12. **Post-stain the easyIRF sections to add electron contrast**  
+To add electron contrast to the cells and/ or tissues in the easyIRF sections for array tomography, follow [this protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Post%E2%80%90staining-easyIRF-sections-to-add-electron-contrast#protocol-for-post-staining-easyirf-sections-to-add-electron-contrast)
 
 13. **Install SBEMimage on the Phenom Pharos desktop SEM**  
 The open source software SBEMimage is connected to the Phenom Pharos through the application programming interface (API). To install SBEMImage, please follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-SBEMimage)

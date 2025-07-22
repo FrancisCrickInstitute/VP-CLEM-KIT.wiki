@@ -84,14 +84,14 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
    Note: For more information on parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#photon-conversion-parameters)  
    Note: For more information on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#about-magnification-in-smlm)
 
-09. **Axial alignment of WF and SMLM images**  
-This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used. Ensure you have downloaded the [required plugins](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-images#requirements).  
+09. **Axial alignment of WF, SMLM and EM image stacks**  
+This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used. Ensure you have downloaded the [required plugins](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#requirements).  
  
     1. **Automatic alignment using FIJI plugins**  
-       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-images#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)
+       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)
 
     2. **Manual alignment using TrakEM2**  
-       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-images#manual-alignment-with-trakem2) 
+       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#manual-alignment-with-trakem2) 
 
 
 # Array tomography 

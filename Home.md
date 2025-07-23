@@ -119,9 +119,9 @@ The open source software SBEMimage is connected to the Phenom Pharos through the
 To image serial sections and ROIs in array tomography mode on the Phenom Pharos using SBEMimage, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Array-Tomography)
 
 15. **EM image processing: Manual lateral tile stitching**  
-To image large ROIs with sufficient resolution to see intracullular structures, it is likely that multiple image tiles will have been acquired on the benchtop SEM. These tiles can be stitched together to form a single image following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2)
+To image large ROIs with sufficient resolution to see intracellular structures, it is likely that multiple image tiles will have been acquired on the benchtop SEM. These tiles can be stitched together to form a single image following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2)
 
-16. **EM Image processing: Manual axial image registration**  
+16. **EM Image processing: Manual axial alignment of EM image stacks**  
 To create an aligned stack from the serial EM images, use the TrakEM2 plugin in FIJI. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#manual-alignment-with-trakem2)
 
 # Correlative image processing: Overlay of LM and EM images  

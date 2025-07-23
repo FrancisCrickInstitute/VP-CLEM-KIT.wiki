@@ -28,15 +28,17 @@ Safety critical: All procedures designated safety critical must be performed in 
 2. Carefully wipe away any residual immersion oil from the bottom of the ITO-coated coverslip with 70% ethanol, ensuring that no oil or ethanol contaminates the top surface of the coverslip with the sections on.
 3. Place the coverslip section-side up on a hotplate set to 60°C for 10 mins to improve section adherance. Remove the coverslip from the hotplate and allow to cool.
 4. Make the uranyl acetate/ potassium permanganate stain:
-    * For each coverslip to be stained, add 500 ul of 4% UA to an eppendorf tube and freeze at -20°C
-    * Remove the eppendorf from the freezer and add 500 ul of 1% KMnO<sub>4</sub> to the frozen vial and leave to thaw at room temperature
-5. Place parafilm on the lid of the staining box
-* Add droplets of distilled water on the parafilm (drops of water depend on the number of coverslips to be stained)
-* Once thawed, vortex the mixture of UA with KMNO4
-* Pipette out the mixture using a syringe, and place a filter on the syringe 
-* Filter out drops into the parafilm (same number as water drops)
-* Immediately float coverslips on the staining mixture with sections facing down 
-* Close the lid and stain for 10 mins at room temperature in the dark
+    * For each coverslip to be stained, add 500 μl of 4% UA to an eppendorf tube and freeze at -20°C
+    * Remove the eppendorf from the freezer and add 500 μl of 1% KMnO<sub>4</sub> to the frozen vial and leave to thaw at room temperature
+    * Once thawed, vortex the UA/ KMnO<sub>4</sub> mixture.
+    * Transfer the mixture to a syringe and attach a 22 μm syringe filter.
+5. Prepare the petri dish or plastic box for coverslip staining
+    * Invert the lid of the petri dish or plastic box and line with a piece of parafilm.
+    * Add droplets of distilled water on the parafilm (drops of water depend on the number of coverslips to be stained)
+    * Add droplets of UA/ KMnO<sub>4</sub> staining solution to the parafilm from the syringe with filter.
+6. Stain the sections on coverslips
+    * Invert the coverslips onto the UA/ KMnO<sub>4</sub> staining solution so that the sections are in contact with the solution. 
+    * Invert the bottom of the petri dish or plastic box onto the lid and leave to stain for 10 mins at room temperature in the dark.
 * Move the coverslips and float into the water droplet 
 * Fill 5x beakers with distilled water
 * Dip the coverslip 10x in each beaker

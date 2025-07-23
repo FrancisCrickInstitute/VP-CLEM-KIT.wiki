@@ -23,14 +23,14 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
  
 ![Picture 1](https://github.com/user-attachments/assets/d0b15028-b960-4e0c-9915-5d4bc6cd000b)                                                                                                                  
 
-## Overview imaging with the NavCAM
+## Stub overview imaging with the NavCAM optical camera
 
 * Create a new folder to save images (under users).
-* In SBEMimage, select the `Main Controls` tab, and then in the `Stack Acquisition` section click the `settings` button **(1)** and choose the folder where images will be saved.
-* In the tool bar under the main viewport window, click the `Image stub` button **(2)**. A pop up window called `Acquire Stub Overview` will appear **[3]**. Perform the following steps:  
+* In SBEMimage, select the `Main Controls` tab, and then in the `Stack Acquisition` section click the `Settings` button **(1)** and choose the folder where images will be saved.
+* In the toolbar under the main viewport window, click the `Image stub` button **(2)**. A pop up window called `Acquire Stub Overview` will appear **(3)**. Perform the following steps:  
     * Check the `LM mode` box. 
-    * For `Centre` enter 0 for X and 0 for Y/
-    * For `Grid size` enter 1 for rows and 1 for cols.
+    * For `Centre` enter 0 for `X` and 0 for `Y`.
+    * For `Grid size` enter 1 for `rows` and 1 for `cols`.
     * For `Magnification` enter 42.
     * Click `Image stub` to start imaging. The NavCAM image will appear in the viewport **(4)**.
     * Click `OK` to acknowledge the message once the stub overview acquisition is complete **(5)**. 
@@ -39,23 +39,22 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ![Picture 3](https://github.com/user-attachments/assets/21267671-84ca-4997-9681-6d444d3f4d31)
 
-## Overview imaging with SEM [back scattered electron (BSE) detector)]
+## Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
 
-* Navigate to the Phenom Pharos Interface **[6]** 
-* Click on the **+** **[7]** to move from NavCAM to SEM mode **[8]** 
-* On the pool down menu at the top **[8]**, click on advanced settings **[9]** set the BSE detector t0 3 kV **[10]** beam intensity to 3,9 **[11]**
-* Zoom in (about 30000x) **[12]**, and adjust the focus of the sample **[13]** and astigmatism  **[14]**
-* Adjust Brightness and contrast **[15]**
+* Navigate to the Phenom Pharos Interface **(6)**. 
+* Click on the **`+`** symbol **(7)** to move from the NavCAM to SEM mode **(8)**.
+* Click on the down arrowhead at the top of the Phenom User Interface **(9)** and adjust the BSE detector to 3 kV **(10)** and the beam intensity to 3,9 **(11)**.
+* Use the buttons in the menu at the bottom lefthand side of the screen to `Zoom` in to ~30,000 magnification **(12)**, and adjust the `Focus` **(13)** and `Astigmatism` **(14)**.
+* Adjust `Brightness and Contrast` **(15)**.
 
 ![Picture 4](https://github.com/user-attachments/assets/4580be1d-2004-42ba-9bed-6cf407b3893e)
 
-* Toggle back to SBEMimage, click image stub button **[16]** a pop up box will appear **[17]** 
-* Perform the following steps;   
-    * Under Centre, enter 0 for X and 0 for Y **Double check if this is correct on the Phenom**
-    * Under Grid size, increase the number of rows and columns to cover section ribbons (use the NavCAM image of as guide)
-    * Under Magnification, it should read 450 x **Double check if this is correct on the Phenom**   
-    * Click image stub to start imaging, the stage will move from NavCAM to SEM mode, SEM images will show under the viewport **[18]**
-    * Click OK once completed **[19]**
+* Toggle back to SBEMimage, and click the `Image stub` button in the toolbar under the main viewport window **[16]**. A pop up window called `Acquire Stub Overview` will appear **(17)**. Perform the following steps:  
+    * For `Centre` enter 0 for `X` and 0 for `Y`. **Double check if this is correct on the Phenom**
+    * For `Grid size` increase the number of `rows` and `cols` to include all sections on the coverslip, using the NavCAM image as a guide.
+    * For `Magnification` enter 450. **Double check if this is correct on the Phenom**   
+    * Click `Image stub` to start imaging. The stage will move from NavCAM to SEM mode and the SEM images will be displayed in the viewport **(18)**.
+    * Click `OK` to acknowledge the message once the stub overview acquisition is complete **(19)**.
 
 ![Picture 5](https://github.com/user-attachments/assets/2589b8d6-0769-4584-9e7d-91f0ee82fc91)
 

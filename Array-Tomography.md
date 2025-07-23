@@ -1,35 +1,39 @@
-This guide explains step-by-step how to image sections in a array tomography format on a Phenom Pharos using SBEMimage to produce a 3D EM data set. Although the protocol below is enough to get you started, we suggest you familiarise yourself with the Phenon Pharos instruction manual and SBEMimage software manual. Detailed information about SBEMimage can be found here: https://github.com/SBEMimage/SBEMimage/ and general documentation can be found here: https://sbemimage.readthedocs.io/
+This guide explains step-by-step how to image sections in array tomography format on the Phenom Pharos desktop scanning electron microscope using the open source software SBEMimage to produce a volume EM dataset. Although the protocol below is enough to get you started, we suggest you familiarise yourself with the Phenom Pharos instruction manual and SBEMimage software manual. Detailed information about SBEMimage can be found on the [SBEMimage github page](https://github.com/SBEMimage/SBEMimage/) and in the [SBEMimage documentation](https://sbemimage.readthedocs.io/).
 
 ## Materials
-* SEM stub grip twizzers
+* SEM stub gripper tweezers
 * Gloves
-* Samples d samples on stubs
-* Silver paint
+* ITO-coated coverslip containing post-stained easyIRF sections prepared as described in this wiki.
 
-# Imaging section ribbons on the Phenom Pharos 
+## Equipment
+* Phenom Pharos desktop scanning electron microscope  
 
-## Loading of a sample
-* Using gloves and stub grip twizzers, insert the stub on the sample holder
-* Double click on the Phenom Pharos User Interface icon on the desktop to open
-* When the door is ready to open, lift up the lid
-* Insert the sample holder and close the lid [sample will already show under microscope optical camera (NavCAM]
-* Focus the sample using the mouse scroll wheel
-* Double click on SBEMimage icon on the desktop to open
-* Select configuration "tfs.ini" and press OK
+Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
+
+# Imaging serial easyIRF sections on the Phenom Pharos desktop SEM
+
+## Loading the sample
+* Wearing gloves and using stub gripper tweezers, insert the stub into the Phenom Pharos sample holder.
+* Double-click on the `Phenom Pharos User Interface icon` on the desktop to open.
+* When the door is ready to open, lift up the lid.
+* Insert the sample holder and close the lid. 
+* The sample will be visible in the microscope optical camera (NavCAM) window. Focus on the sections using the mouse scroll wheel.
+* Double-click on the `SBEMimage icon` on the desktop to open.
+* Select configuration`tfs.ini` and press `OK`.
  
 ![Picture 1](https://github.com/user-attachments/assets/d0b15028-b960-4e0c-9915-5d4bc6cd000b)                                                                                                                  
 
-## Overview imaging with NavCAM
+## Overview imaging with the NavCAM
 
-* Create a new folder to save images (under users)
-* In SBEMimage, main controls, stack acquisition, click the acquisition settings button **[1]** and choose the folder where images will be  saved
-* Click image stub button **[2]**, a pop up box for stub acquisition will appear **[3]**, perform the following steps;  
-    * Check the LM mode box 
-    * Under Centre, enter 0 for X and 0 for Y
-    * Under Grid size, enter 1 for rows and 1 for column
-    * Under Magnification, it should read 42 x
-    * Click image stub to start imaging, the NavCAM image will show under the viewport **[4]**
-    * Click OK once completed **[5]** 
+* Create a new folder to save images (under users).
+* In SBEMimage, select the `Main Controls` tab, and then in the `Stack Acquisition` section click the `settings` button **(1)** and choose the folder where images will be saved.
+* In the tool bar under the main viewport window, click the `Image stub` button **(2)**. A pop up window called `Acquire Stub Overview` will appear **[3]**. Perform the following steps:  
+    * Check the `LM mode` box. 
+    * For `Centre` enter 0 for X and 0 for Y/
+    * For `Grid size` enter 1 for rows and 1 for cols.
+    * For `Magnification` enter 42.
+    * Click `Image stub` to start imaging. The NavCAM image will appear in the viewport **(4)**.
+    * Click `OK` to acknowledge the message once the stub overview acquisition is complete **(5)**. 
 
 ![Picture 2](https://github.com/user-attachments/assets/5937ffd3-4295-4bc9-ae58-0ca2ccc97d1e)
 

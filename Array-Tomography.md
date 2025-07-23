@@ -58,39 +58,43 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ![Picture 5](https://github.com/user-attachments/assets/2589b8d6-0769-4584-9e7d-91f0ee82fc91)
 
-## Importing data from NAPARI to SBEMimage
+## Importing section and ROI position data from napari-mass to SBEMimage
 
-* Copy the MASS data file generated from NAPARI and the image file corresponding to the data file to the folder created above
-* Under the Array tab **[20]**, click Array data file **[21]**
+* For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
+* In SBEMimage, select the `Array` tab **(20)** and click the `...` box to the right of 'Array data file` **(21)**.
 
 ![Picture 6](https://github.com/user-attachments/assets/008548b2-eeaf-4fac-90e8-9f866c401c87)
 
-* Select and import a MASS data file **[22]**
+* Select and import the napari-mass json file **(22)**.
 
 ![Picture 7](https://github.com/user-attachments/assets/5f537383-a15d-43e9-b741-e9ec846aab62)
 
-**Note:** This will generate a template grids for each ROI, allowing grid settings to be changed for each ROI
+**Note:** This will generate a template grid for each ROI, allowing grid settings to be customised for each ROI.
 
 ![Picture 8](https://github.com/user-attachments/assets/39ad5126-5ff0-44ce-88bf-97c07c32bd67)
 
-* Click Array image file **[23]**, a pop up box for image import will appear; 
-    * Select and import a image file corresponding to the data file **[24]** 
-    * Enter the name/description **[25]**
-    * Change the transparency to 50%, **[26]** 
-    * Click OK **[27]**, LM image will be imported and show under the viewport **[28]**
+* Click the `...` box to the right of `Array image file` **(23)**. A pop up window called `Import image` will appear. In this window: 
+    * Click the `Folder` icon **(24)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
+    * Enter the `Name/description` **(25)**.
+    * Change the `Transparency` to 50.00 **(26)**. 
+    * Click `OK` **(27)**. The RL/WF image will be imported and displayed in the main viewport window **(28)**.
 
 ![Picture 9](https://github.com/user-attachments/assets/6146b7a1-9b64-4298-a2cc-c03bb31548cc)
 
-* Rotate the LM image **[28]** until it is aligned to the EM image
-    * This is done by right clicking on the imported image **[28]** **(check if this is correct)**, select the image **[29]**, click modify  under **[30]**, then change rotation **[31]** and flip the image if needed **[32]**
-   * Click OK **[33]** 
-   * If the imported image does not directly align to the EM, press CTRL + ALT + left click to drag the imported image. Shortcuts are found  by clicking on the **?** **[34]**
+* Rotate the RL/WF image **(28)** until it is aligned to the EM image as follows:
+   * Right-click on the RL/WF image **(28)** to open the `Modify images` pop up window **(check if this is correct)**.
+   * Select the image name **(29)** in the `Modify images` window.
+   * Click `Modify` **(30)**.
+   * In the `Import image` window, change the `Rotation` **(31)** and `Flip Y axis` if needed **(32)**.
+   * Click `OK` in the `Import image` window **[33]**. 
+   * If the imported image does not directly align to the EM, press `CTRL+ALT+left-click` to drag the imported image.  
+Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(34)** in the toolbar under the main viewport window.
 
 ![Picture 10](https://github.com/user-attachments/assets/9cf8fdfe-b699-4385-9b3f-805b0c17d4ff)
 
-**Note:** The pixel size, image centre and rotation are used if these are present on the metadata. Make sure to save images in a proper format (recommended format is **ome.tif**)
+**Note:** In the `Image import` window `Pixel size`, `Image centre` and `Rotation` are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
 
-* Once aligned **[35]** click create ROI grids **[36]** to create ROI grids from the imported data file based on the grid settings defined for each ROI 
+* Once the RL/WF image is aligned to the stub overview EM image **(35)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(36)** to define the ROIs that will be imaged in array tomography mode. 
 
 ![Picture 11](https://github.com/user-attachments/assets/96789399-1560-4884-8507-ffa2d248a19e)
 

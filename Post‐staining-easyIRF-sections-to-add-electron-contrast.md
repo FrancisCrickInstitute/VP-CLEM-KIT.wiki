@@ -19,7 +19,7 @@ Safety critical: All procedures designated safety critical must be performed in 
 * Hot plate
 * Glass beakers
 * SEM stubs compatible with the scanning electron microscope to be used for imaging
-* Carbon sticky tabs
+* Sticky carbon tabs
 * Silver paint
 * SEM stub tweezers
  
@@ -32,30 +32,34 @@ Safety critical: All procedures designated safety critical must be performed in 
     * Remove the eppendorf from the freezer and add 500 μl of 1% KMnO<sub>4</sub> to the frozen vial and leave to thaw at room temperature
     * Once thawed, vortex the UA/ KMnO<sub>4</sub> mixture.
     * Transfer the mixture to a syringe and attach a 22 μm syringe filter.
-5. Prepare the petri dish or plastic box for coverslip staining
+5. Make the Reynold's lead citrate stain.
+    *
+6. Prepare the petri dish or plastic box for the UA/ KMnO<sub>4</sub> staining step.
     * Invert the lid of the petri dish or plastic box and line with a piece of parafilm.
-    * Add droplets of distilled water on the parafilm (drops of water depend on the number of coverslips to be stained)
-    * Add droplets of UA/ KMnO<sub>4</sub> staining solution to the parafilm from the syringe with filter.
-6. Stain the sections on coverslips
-    * Invert the coverslips onto the UA/ KMnO<sub>4</sub> staining solution so that the sections are in contact with the solution. 
+    * Cover the bottom part of the petri dish or plastic box with foil, this will be used as a cover during staining to exclude light.
+    * Place droplets of distilled water on the parafilm (drops of water depend on the number of coverslips to be stained).
+    * Place syringe-filtered droplets of UA/ KMnO<sub>4</sub> staining solution onto the parafilm.
+    * Fill five glass beakers with distilled water.
+7. Stain the sections with UA/ KMnO<sub>4</sub>
+    * Invert the coverslips onto the UA/ KMnO<sub>4</sub> staining solution drops so that the sections are in contact with the solution. 
     * Invert the bottom of the petri dish or plastic box onto the lid and leave to stain for 10 mins at room temperature in the dark.
-* Move the coverslips and float into the water droplet 
-* Fill 5x beakers with distilled water
-* Dip the coverslip 10x in each beaker
-* Dispose waste into appropriate waste bottles
-* Replace parafilm with a clean one
-* Add droplets of distilled water on the parafilm (same as before)
-* Pipette out Reynold's lead citrate using a syringe, and place a filter on the syringe 
-* Filter out drops into the parafilm (same number as water drops)
-* Immediately float coverslips on the stain with sections facing down 
-* Close the lid and stain for 10 mins at room temperature
-* Move the coverslips and float into the water droplet 
-* Fill 5x beakers with distilled water
-* Dip the coverslip 10x in each beaker
-* Dispose waste into appropriate waste bottles
-* Air dry coverslips
-* Mount into the SEM Stub using carbon tape
-* Coat edges with silver tape
+    * After 10 mins, remove the cover and wash the coverslips by floating on the water droplet. 
+    * Dip the coverslip ten times in each beaker of water to wash (fifty times in total).
+    * **What happens to the coverslips here?**
+8. Prepare the petri dish or plastic box for the Reynold's lead citrate staining step.
+    * Remove the staining solution and water droplets from the parafilm and dispose of in appropriate waste containers according to local rules.
+    * Replace the parafilm.
+    * Place droplets of distilled water on the parafilm (drops of water depend on the number of coverslips to be stained).
+    * Place syringe-filtered droplets of Reynold's lead citrate staining solution onto the parafilm.
+    * Fill five glass beakers with distilled water. 
+9. Stain the sections with Reynold's lead citrate
+    * Invert the coverslips onto the Reynold's lead citrate staining solution drops so that the sections are in contact with the solution. 
+    * Invert the bottom of the petri dish or plastic box onto the lid and leave to stain for 10 mins at room temperature in the dark.
+    * After 10 mins, remove the cover and wash the coverslips by floating on the water droplet. 
+    * Dip the coverslip ten times in each beaker of water to wash (fifty times in total).
+    * **What happens to the coverslips here?**
+10. Air dry the coverslips.
+11. Mount the coverlips onto SEM stubs using a sticky carbon tab and coat the edges of the coverslip with silver paint to form a conductive path from the ITO-coated surface to the stub.
 
 ![1](https://github.com/user-attachments/assets/c9c41349-7b9d-4755-a391-f7dcb6a3539f)
 

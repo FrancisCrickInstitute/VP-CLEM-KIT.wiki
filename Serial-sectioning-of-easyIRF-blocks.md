@@ -27,22 +27,29 @@ stress, personal injuries due to increased flammability and explosion hazards. E
 * 20 ml syringes
 * 22 micrometer filters
 * Distilled water
-* Needles
+* Needles 23Gx1" - Nr.16
 * Petri dishes
 * Sandpaper
-* Cocktail stick with an eyelash stuck to the end
+* Cocktail stick with an eyelash stuck to the end or Superfine Eyelash with handle (Agar Scientific)
 * Optional: Draft shield for the ultramicrotome
 
 ## Equipment
 * Ultramicrotome (e.g. Leica Microsystems UC7 or RMC PowerTome)
 * Glow discharge system (e.g. Quorum Technologies GloQube)
- 
+
 ## Procedure
+
+### Cocktail stick with eyelash
+
+Follow this [protocol](https://academic.oup.com/mt/article/22/6/46/6815535) to make your own cocktail stick with eyelash or purchase one already made from agar scientific [here](https://www.agarscientific.com/eyelash-with-handle).
+
 ### Coverslip Removal
-1. Locate the coverslips in the polymerised resin blocks. Since the LR White resin and the glass are both clear, it can be difficult to see the coverslips in the block. If this is the case, move the block under a lamp to locate the coverslip edges and use a permanent marker to draw a line on the resin block to indicate the coverslip position.
-2. **SAFETY CRITICAL** Use a jewellers saw to cut around the coverslips. 
+Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a detailed explanation on how to remove coverslips. Please bear in mind that the LR White resin is brittle compare to epoxy resins and care should be taken when submerging the coverslip on liquid nitrogen as detailed on step 3 below.
+
+1. Locate the coverslips in the polymerised resin blocks **(A)**. Since the LR White resin and the glass are both clear, it can be difficult to see the coverslips in the block. If this is the case, move the block under a lamp to locate the coverslip edges and use a permanent marker to draw a line on the resin block to indicate the coverslip position.
+2. **SAFETY CRITICAL** Use a jewellers saw to cut around the coverslips **(B)**. 
 3. **SAFETY CRITICAL** Remove the coverslip from the resin block using LN<sub>2</sub>. Using cryo-compatible long tweezers, hold the block so that the glass touches the surface of the LN<sub>2</sub>. The glass should contract faster than the resin and detach from the resin. The LR White resin is prone to cracking when cooled, so proceed carefully and do not fully immerse the block in the LN<sub>2</sub>.
-4. Storing the blocks in the dark at 4°C may help to extend the duration of fluorescence preservation.
+4. Storing the blocks in the dark at 4°C may help to extend the duration of fluorescence preservation **(C)**.
 
 ![1](https://github.com/user-attachments/assets/c9d768be-061b-4ea2-8f78-042c0bd585f1)
 

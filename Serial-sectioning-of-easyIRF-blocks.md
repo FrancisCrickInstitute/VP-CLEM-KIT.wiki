@@ -29,7 +29,7 @@ stress, personal injuries due to increased flammability and explosion hazards. E
 * Distilled water
 * Needles 23Gx1" - Nr.16
 * Petri dishes
-* Sandpaper
+* Sandpaper (Grade 320 CW)
 * Cocktail stick with an eyelash stuck to the end or Superfine Eyelash with handle (Agar Scientific)
 * Optional: Draft shield for the ultramicrotome
 
@@ -44,7 +44,7 @@ stress, personal injuries due to increased flammability and explosion hazards. E
 Follow this [protocol](https://academic.oup.com/mt/article/22/6/46/6815535) to make your own cocktail stick with eyelash or purchase one already made from agar scientific [here](https://www.agarscientific.com/eyelash-with-handle).
 
 ### Coverslip Removal
-Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a detailed explanation on how to remove coverslips. Please bear in mind that the LR White resin is brittle compare to epoxy resins and care should be taken when submerging the coverslip on liquid nitrogen as detailed on step 3 below.
+Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a detailed explanation on how to remove coverslips. Please bear in mind that the LR White resin is brittle compared to epoxy resins and care should be taken when removing the coverslip with LN<sub>2</sub> as described on step 3 below.
 
 1. Locate the coverslips in the polymerised resin blocks **(A)**. Since the LR White resin and the glass are both clear, it can be difficult to see the coverslips in the block. If this is the case, move the block under a lamp to locate the coverslip edges and use a permanent marker to draw a line on the resin block to indicate the coverslip position.
 2. **SAFETY CRITICAL** Use a jewellers saw to cut around the coverslips **(B)**. 
@@ -54,10 +54,10 @@ Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a 
 ![1](https://github.com/user-attachments/assets/c9d768be-061b-4ea2-8f78-042c0bd585f1)
 
 ### Mounting the resin block for sectioning
-5. Use a small piece of Blu Tack (or similar) to attach the resin block to the top of the sample chuck in the ultramicrotome, and use the binoculars to check that the cell monolayer is facing upwards. It may be necessary to move the block with respect to the light source to see the cells. 
-6. **SAFETY CRITICAL** Once it has been confirmed that the surface with the cells is facing upwards, place the block on a flat surface and cut out a small piece of the block (~ 2 mm x 2 mm) using a razor blade.
-7. Select a blank resin block and use sandpaper to roughen the top surface on which the sample will be mounted to aid attachment. Secure the blank resin block into sample holder chuck of the ultramicrotome.
-8. Attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue and leave to set.
+5. Use a small piece of Blu Tack (or similar) **(A, indicated by arrow)** to attach the resin block **(A, indicated by green square)** to the top of the sample chuck in the ultramicrotome **(A, indicated asterisk)** , and use the binoculars to check that the cell monolayer is facing upwards **(B)**. It may be necessary to move the block with respect to the light source to see the cells. 
+6. **SAFETY CRITICAL** Once it has been confirmed that the surface with the cells is facing upwards, place the block on a parafilm and on a flat surface and cut out a small piece of the block (~ 2 mm x 2 mm) using a razor blade **(C)**.
+7. Select a blank resin block and use sandpaper to roughen the top surface on which the sample will be mounted to aid attachment **(D)**. Secure the blank resin block into sample holder chuck of the ultramicrotome.
+8. Attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue and leave to set **(E)** .
 
 ![1](https://github.com/user-attachments/assets/5d04dd27-6922-47f1-bfbe-17f2c858b5fa)
 
@@ -65,7 +65,7 @@ Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a 
 Note: Ultramicrotomy is a skill that takes months to learn and years to perfect. If the VP-CLEM-Kit is deployed in a light microscopy facility or a lower resource setting, we recommend contacting the nearest electron microscopy facility to request support with cutting sections. If you are interested to learn more about the process, please see the video tutorial here: [Ultrathin sectioning with a diamond knife](https://www.youtube.com/watch?v=Dpfgtj7xmZY)
 
 9. **SAFETY CRITICAL** With the block mounted in the sample holder chuck of the ultramicrotome, trim the block using a razor blade. We suggest trimming the block face to a size of ~1.2 mm x 700 µm, but this will depend on the sample and the operator preference.
-10. To aid in cutting a ribbon of sections, the ultramicrotome operator may want to polish the sides of the mesa using a diamond trimming knife. A 90 degree diamond trimming knife can be used (as opposed to a 45 degree trimming knife) to ensure that the all serial sections have the same size, which is useful for downstream array tomography.  
+10. To aid in cutting a ribbon of sections, the ultramicrotome operator may want to polish the sides of the mesa (we suggest polishing the block face to a size of ~1.00 mm x 500 µm using a diamond trimming knife **(A-G)**. A 90 degree diamond trimming knife can be used (as opposed to a 45 degree trimming knife) to ensure that the all serial sections have the same size, which is useful for downstream array tomography.  
 
 ![2](https://github.com/user-attachments/assets/6d20ae17-72b9-492b-a342-725a3e06b0ee)
 
@@ -73,15 +73,16 @@ Note: Ultramicrotomy is a skill that takes months to learn and years to perfect.
 
 For detailed instructions on cutting ultrathin serial sections for array tomography, please see the publication: [A practical guide to starting SEM array tomography - an accessible volume EM technique](https://doi.org/10.1016/bs.mcb.2022.12.023) by White & Burden (2023).  
 
-11. Remove the diamond trimming knife and set the knife clearance angle to zero degrees. Secure the 45 degree ultra-histo Jumbo diamond knife onto the knife holder.  
-12. Place and secure the paper clip at the back of the knife boat.  
+11. Remove the diamond trimming knife and set the knife clearance angle to zero degrees. Secure the 45 degree ultra-histo Jumbo diamond knife onto the knife holder **(A)**.  
+12. Place and secure the paper clip at the back of the knife boat **(A)**.  
 13. Perform a fine alignment of the diamond knife to the sample block face.  
 14. Place an ITO-coated coverslip onto a petri dish with parafilm using tweezers and check which side of the coverslip is coated and conductive using a multimeter.  
-15. Glow discharge the ITO-coated coverslip (see settings below). Rinse the ITO-coated coverslip in water to remove any dust using a syringe. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up.  
-16. Fill the boat with water.  
-17. Place the draft cover onto the ultramicrotome. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec.
-18. Remove the draft cover. Using an eye lash, push section ribbons towards the ITO-coated coverslip, making sure the sections attach in the middle of the coverslip to facilitate imaging on the light microscope. Secure the first section onto the back of the ITO-coated coverslip.  
-19. Slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
+15. Glow discharge the ITO-coated coverslip (see settings below) **(B)**. Rinse the ITO-coated coverslip in water to remove any dust using a syringe. 
+16. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up and fill the boat with water **(C)**.  
+17. Place the draft cover onto the ultramicrotome **(D)**. 
+18. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec **(E, indicated by dotted arrow)**.
+19. Remove the draft cover. Using an eye lash **(E, indicated by arrow)** push section ribbons towards the ITO-coated coverslip, making sure the sections attach in the middle of the coverslip to facilitate imaging on the light microscope. Secure the first section onto the back of the ITO-coated coverslip.  
+20. Slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip **(F)**. If they move, use the eyelash to keep the section ribbons in place.  
 20. Carefully remove the ITO-coated coverslip using tweezers. Let the coverslip air dry. Place the coverslip in the petri dish and store in the dark at 4°C.  
 
 Note: Sections can be stored and imaged for at least 2 weeks after cutting (possibly longer). However we advise to image them within 48 h as the fluorescence signal may decline over time. This is especially important if performing single molecule localisation microscopy.

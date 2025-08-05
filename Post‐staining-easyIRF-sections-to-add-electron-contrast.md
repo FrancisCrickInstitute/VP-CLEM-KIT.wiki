@@ -10,7 +10,7 @@ Before post staining of sections, prepare the following stock solutions;
 ## Staining Procedure:
 1. Carefully remove the ITO-coated coverslip from the metal slide holder (following tomoSTORM light microscope), and remove any no-residue tape from the coverslip.
 2. Carefully wipe away any residual immersion oil from the bottom of the ITO-coated coverslip with 70% ethanol, ensuring that no oil or ethanol contaminates the top surface of the coverslip with the sections on.
-3. Post stain the easy-IRF sections using this [protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Crick_easyIRF_poststaining_protocol_v1.pdf)
+3. Post stain the easyIRF sections using this [protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Crick_easyIRF_poststaining_protocol_v1.pdf)
 
 
 

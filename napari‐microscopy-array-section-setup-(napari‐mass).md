@@ -23,28 +23,29 @@ After installation, a plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**
 
 
-## Create a napari-mass project
-
-When activating the plugin, a tabbed widget will be displayed in the right-hand side of the napari window.
+## Workflow
+### Create a napari-mass project
+* Open the bash terminal
+* Open napari: 
+    * conda activate napari-mass-env
+    * napari
+* Once napari main view opens, click plugins and then select Microscopy Array Section Setup (MASS), a tabbed widget will be displayed in the right-hand side of the napari window.
 
 ![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
+Put an image of just the napari interface wilth labels similar to what Joost has but without the loaded image
 
+* Under Project tab, create a project folder by selecting the `[…]` button to the right of `Filename`.
+    * Name the project folder e.g sample name. This is where the created files will be saved.
+* Click `Initialise project` button 
 
-### Project tab
+Note: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
 
-On opening napari-mass, the user should either create a new project file or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date. To open a project file, select the `[…]` button to the right of `Filename`. After selecting a project file, parameters can be set, and then the `Initialise project` button selected to move to the next tab.
+* Under Input tab, upload the overlaid RF and WF image by by select the `[…]` button to the right of `Source`.
+* Click `Initialise layers` button. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
 
-![MASS plugin project](https://github.com/user-attachments/assets/facdc980-323d-4d4e-adcc-000e437a8cd6)
+Note: In the `Input` tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be 'dragged & dropped' into the napari 'main view' window. When using a single-layered image, only `Source` needs to be set. 
 
-
-### Input tab
-
-In the `Input` tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be 'dragged & dropped' into the napari 'main view' window. When using a single-layered image, only `Source` needs to be set. The layers can then be initialised by selecting the `Initialise layers` button. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
-
-![MASS plugin input](https://github.com/user-attachments/assets/a537e8c7-a10c-4127-973b-f7adb53f3d01)
-
-
-### Layers
+Layers;
 
 Each napari-mass layer tab has controls relevant to the corresponding layer.
 
@@ -56,9 +57,7 @@ Matching layers in napari layer controls.
 
 For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html)
 
-## Annotate section positions and select fluorescent ROIs using napari-mass
-
-### Annotate section positions  
+### Annotate section positions and select fluorescent ROIs using napari-mass
 
 1. Use the shape tools in the napari `Layer controls` window to draw around the edge of one of the sections. 
 

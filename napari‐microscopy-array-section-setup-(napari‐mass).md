@@ -9,9 +9,7 @@ The **napari-microscopy array section setup (napari-mass)** plugin, source code 
 
 ## napari and napari-mass installation  
 
-To install napari along with its GUI libraries use pip:
-
-`python -m pip install napari[all]`
+To create a conda environment and install napari along with its GUI libraries, follow the latest instructions at [this site](https://napari.org/stable/tutorials/fundamentals/installation.html#napari-installation).
 
 To install the napari-mass plugin
 * Open napari

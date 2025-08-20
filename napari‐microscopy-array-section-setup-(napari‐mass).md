@@ -24,19 +24,32 @@ After installation, a plugin can be found in the Plugins menu called:
 
 
 ## Workflow
-### Create a napari-mass project
-* Open the bash terminal
-* Open napari: 
-    * conda activate napari-mass-env
-    * napari
-* Once napari main view opens, click plugins and then select Microscopy Array Section Setup (MASS), a tabbed widget will be displayed in the right-hand side of the napari window.
+1. **Activate the environment**: 
+```
+conda activate napari-mass-env
+``` 
+2. **Run napari** 
+```
+napari
+``` 
+3. A napari main window will open.
 
-![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
-Put an image of just the napari interface wilth labels similar to what Joost has but without the loaded image
+<img width="763" height="476" alt="Opening napari" src="https://github.com/user-attachments/assets/06efe02f-5bea-496e-947c-562655480517" />
 
-* Under Project tab, create a project folder by selecting the `[…]` button to the right of `Filename`.
+4. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
+
+<img width="844" height="476" alt="select plugin" src="https://github.com/user-attachments/assets/5e5c1820-78cf-49d0-9c2a-cecdf30c2a25" />
+
+5. A tabbed widget will be displayed in the right-hand side of the napari window, with project tab highlighted.
+
+<img width="771" height="472" alt="window project" src="https://github.com/user-attachments/assets/1f79fe7e-1948-4100-9cfe-136f87eb56da" />
+
+6. Under Project tab **(C)**, create a project folder by selecting the `[…]` button to the right of `Filename` **(D)**.
     * Name the project folder e.g sample name. This is where the created files will be saved.
-* Click `Initialise project` button 
+
+7. Click `Initialise project` button **(E)**
+
+<img width="507" height="471" alt="Project settings" src="https://github.com/user-attachments/assets/52493efe-c9b2-4ac3-821d-95a29cd01f42" />
 
 Note: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
 
@@ -109,3 +122,9 @@ Once all sections have been stacked in order in the `Template view`, individual 
 ![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
 
 The output data (positions of sections and ROIs) is automatically stored in the folder/file that was selected in the ‘Project’ tab of the napari-mass plugin controls window as a json file (e.g. /mass/data.mass.json). This file can be imported into SBEMimage software to control array tomography image acquisition on the desktop Phenom Pharos SEM.
+
+
+
+
+![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
+Put an image of just the napari interface wilth labels similar to what Joost has but without the loaded image

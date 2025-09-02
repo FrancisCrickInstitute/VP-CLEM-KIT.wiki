@@ -98,7 +98,6 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 <img width="288" height="388" alt="Draft cover" src="https://github.com/user-attachments/assets/61db548a-aa91-4532-bc49-5cd116ecb64a" />
 
 19. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec.
-
 20. Remove the draft cover. Using an eye lash, push section ribbons towards the ITO-coated coverslip, making sure the sections attach in the middle of the coverslip to facilitate imaging on the light microscope. Secure the first section onto the back of the ITO-coated coverslip.
 
 <img width="337" height="387" alt="Move ribbon" src="https://github.com/user-attachments/assets/ead9c67c-dd12-4353-8715-8fbc9d87b66b" />

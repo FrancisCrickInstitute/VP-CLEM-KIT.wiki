@@ -21,9 +21,9 @@ After installation, a plugin can be found in the Plugins menu called:
 **Microscopy Array Section Setup (napari-mass)**
 
 
-## Workflow for section selection and ROIs
+## Workflow for section selection and regions of interest
 
-### Open napari
+### Opening napari
 1. **Activate the environment**: 
 ```
 conda activate napari-mass-env
@@ -32,21 +32,22 @@ conda activate napari-mass-env
 ```
 napari
 ``` 
-3. A napari main window will open.
+
+A napari main window will open.
 
 <img width="1512" height="982" alt="1 Napari main window" src="https://github.com/user-attachments/assets/7adbd70d-ebbf-4583-8455-ba71fb3ca81c" />
 
-### Create napari mass project
+### Create a napari-mass project
 
-4. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
+3. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
 
 <img width="462" height="97" alt="2  Initiate Plugins" src="https://github.com/user-attachments/assets/c78cda2e-25ac-4997-b3b6-ce467b287b4c" />
 
-5. A tabbed widget will be displayed in the right-hand side of the napari window, with project tab highlighted.
+A tabbed widget will be displayed in the right-hand side of the napari window, with project tab highlighted.
 
 <img width="1512" height="941" alt="3  Initiated widget" src="https://github.com/user-attachments/assets/904a34c4-45e5-49f5-9e59-113dadbde6cb" />
 
-6. Under Project tab **(C)**, create a project folder by selecting the `[…]` button to the right of `Filename` **(D)**.
+5. Under Project tab **(C)**, create a project folder by selecting **(D)** the `[…]` button to the right of `Filename` .
     * Name the project folder e.g sample name. This is where the created files will be saved.
 
 <img width="509" height="460" alt="4 Projects" src="https://github.com/user-attachments/assets/5c459783-bcf1-4797-863e-ae8db5da2ff7" />

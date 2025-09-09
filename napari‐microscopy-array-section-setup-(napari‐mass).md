@@ -68,7 +68,7 @@ Notes: In the Input tab, the desired layers can be selected by removing any unde
 
 <img width="3021" height="1950" alt="7  Annotations" src="https://github.com/user-attachments/assets/41accd54-6454-4f05-87e7-3b90eec69d66" />
 
-### Annotate section positions and select fluorescent ROIs using napari-mass
+### Annotate section positions using napari-mass
 
 Notes: For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html).
 
@@ -86,20 +86,20 @@ Notes: For napari layer operations such as adding, removing and modifying shapes
 
 11. Repeat step 9 and 10 for each of the sections in the series. 
 
-12. Select populate **(P)** to create a stack of all the annotated sections.
+12. When all the sections have been annotated, ensure that the sample layer is still selected on the napari layers window, and then click populate **(P)** button in the template controls in napari-mass. 
 
 <img width="2995" height="1860" alt="11 Populate" src="https://github.com/user-attachments/assets/d6243bca-ecf6-4f44-a079-eb5f486eca09" />
 
 This will populate the template view with the image data extracted from the annotated section outlines.
 
+<img width="1512" height="982" alt="12  Stacked images" src="https://github.com/user-attachments/assets/da0ae1bf-c59f-4d5d-9851-a9d2516e44ae" />
 
+### Modifying sections order
 
-### Modifying section order
+Notes: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the sections order using the instructions in step 13, otherwise proceed to step 14 to define the regions of interest. 
+After the sections have been annotated, the section order can be modified using the order mode checkbox in the `Sample` tab in the napari-mass plugin controls window. The current position of a section in the overall order will be shown by a numeric label in the centre of each section. Once re-ordering is started, new numeric labels will be shown in the centre of sections that have been re-ordered. Note that once the re-ordering process has been started, all sections need to be selected to complete the process.**
 
-Note: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the section order using the below instructions, otherwise proceed to defining Fluorescent Regions of Interest. 
-After the sections have been annotated, the section order can be modified using the `Order mode` checkbox in the `Sample` tab in the napari-mass plugin controls window. The current position of a section in the overall order will be shown by a numeric label in the centre of each section. Once re-ordering is started, new numeric labels will be shown in the centre of sections that have been re-ordered. Note that once the re-ordering process has been started, all sections need to be selected to complete the process.**
-
-16. To re-order sections, 
+13. To re-order sections, 
     * Select one of the shape modification modes:
 ![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
     * In the napari-mass plugin controls window, select the `Sample` tab and then check the `Order mode` checkbox to activate it
@@ -109,15 +109,11 @@ After the sections have been annotated, the section order can be modified using 
 
 ### Define fluorescent Regions of Interest (ROIs)
 
-Note: Once all sections have been stacked in order in the `Template view`, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
+Once all sections have been stacked in order in the template view, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
 
-17. Select a new Roi layer in the napari `Layers` window.
-18. Select a shape in the napari `Layers tools` window e.g. a polygon:
-![napari create shape mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/4b6a1b56-4aa6-400d-8757-80d8ef0e5949)
-19. Click around the fluorescent ROI in the `Template view` to add polygon edges, finally pressing `Escape` on your keyboard to exit polygon creation.
-20. Repeat this process to select multiple ROIs.
-![napari plugin 4 roi](https://github.com/user-attachments/assets/1151cde9-d052-452b-ae0c-1d01f7056674)  
-21. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari `Layers` window, and click the ‘Propagate’ button in the napari-mass `Template controls` window to propagate the selections to all the sections in the stack.
+14. Ensure that the ROI layer is selected on the napari layers window **(Q)**, then select one of the shapes **(R)** and then **(S)**, zoom in on the template view so that the region of interest is clear, then draw around the ROI(s) **(L)**. Making sure you have enough space around it.
+
+15. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari `Layers` window, and click the ‘Propagate’ button in the napari-mass `Template controls` window to propagate the selections to all the sections in the stack.
 
 ![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
 

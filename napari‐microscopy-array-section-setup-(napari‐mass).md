@@ -47,38 +47,52 @@ A tabbed widget will be displayed in the right-hand side of the napari window, w
 
 <img width="1512" height="941" alt="3  Initiated widget" src="https://github.com/user-attachments/assets/904a34c4-45e5-49f5-9e59-113dadbde6cb" />
 
-5. Under Project tab **(C)**, create a project folder by selecting **(D)** the `[…]` button to the right of `Filename` .
-    * Name the project folder e.g sample name. This is where the created files will be saved.
+4. Under Project tab **(C)**, create a project folder by selecting the file browser button to the right of the Filename **(D)**.
+    * Name the project folder e.g sample name. This is where the created files will be saved. You could also copy the WF/RF image to be used on this folder so that all the files needed are in one place.
 
 <img width="509" height="460" alt="4 Projects" src="https://github.com/user-attachments/assets/5c459783-bcf1-4797-863e-ae8db5da2ff7" />
 
-7. Click `Initialise project` button **(E)**
+5. Click initialise project button **(E)**
 
-Note: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
+Notes: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
 
-8. Under Input tab **(F)**, upload the overlaid RF and WF image by select the `[…]` button to the right of `Source`**(G)**.
+6. Under Input tab **(F)**, upload the overlaid RF and WF image by selecting the file browser button to the right of Source **(G)**.
 
 <img width="511" height="298" alt="5 Load low mag images" src="https://github.com/user-attachments/assets/51a2d7c7-3787-4b74-84e3-ff9d50f20912" />
 
-9. Click `Initialise layers` button **(H)**. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
+7. Click initialise layers button **(H)**. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
 
-<img width="1510" height="945" alt="6 Loaded image" src="https://github.com/user-attachments/assets/2bdc04ec-048c-447c-8ca8-03cf645bb463" />
+<img width="3023" height="1887" alt="6 Loaded image and associated annotations" src="https://github.com/user-attachments/assets/d066f6f7-ac88-4e6a-a2be-54c6c8528e4e" />
 
-Note: In the `Input` tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be 'dragged & dropped' into the napari 'main view' window. When using a single-layered image, only `Source` needs to be set. 
+Notes: In the Input tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be dragged & dropped into the napari main view window. When using a single-layered image, only Source needs to be set. 
+
+<img width="3021" height="1950" alt="7  Annotations" src="https://github.com/user-attachments/assets/41accd54-6454-4f05-87e7-3b90eec69d66" />
 
 ### Annotate section positions and select fluorescent ROIs using napari-mass
 
-For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html)
+Notes: For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html).
 
-10. Zoom in on the image **(I)** using a mouse wheel, then select shape **(J)** and then **(H)** using the shape tools in the napari `Layer controls` window to draw around the edges of one of the sections. **Double click to close and exit the shape.**
+8. Zoom in on the image **(I)** using a mouse wheel, select shape **(J)** and then **(K)** in the napari layer controls window and draw around the edges of section one **(L)**. **Double click to close the shape.**
 
-11. Copy the first section annotation by selecting shape **(I)**, then select the layer that contains the annotation of the first section in the `Layers` window, then selecting the `Copy` button in the napari-mass window. 
+<img width="1512" height="982" alt="Zoom in and draw" src="https://github.com/user-attachments/assets/760b2a43-2b39-4d8d-a654-83c49bc6dee1" />
 
-12. Paste the first section annotation onto other sections in the series by clicking on the main view at the central position of each section to paste the shape **(J)**.
+9. Copy the first section annotation by selecting one of the shapes in **(M)**, then click on the annotation of the first section **(N)**, then select the copy button in the napari-mass window **(O)**.
 
-13. Repeat for each of the sections in the series for all the sections. 
-14. Select populate **(H)** to create a stack of the selected sections.
-15. Select the layer containing the section annotations in the napari `Layer` window **(H)**, then select the ‘Populate’ button in the `Template controls` in napari-mass. This will populate the template view with the image data extracted from the annotated section outlines 
+<img width="1512" height="982" alt="8 Copy annotation" src="https://github.com/user-attachments/assets/3fc7a01a-981c-44a7-8510-9d2d0a816ebb" />
+
+10. Paste the first section annotation onto other sections in the series by clicking on the main view at the central position of each section to paste the shape.
+
+<img width="1512" height="982" alt="9 Paste annotation" src="https://github.com/user-attachments/assets/03aef558-f928-4cc7-962f-8b39d8c8be1a" />
+
+11. Repeat step 9 and 10 for each of the sections in the series. 
+
+12. Select populate **(P)** to create a stack of all the annotated sections.
+
+<img width="2995" height="1860" alt="11 Populate" src="https://github.com/user-attachments/assets/d6243bca-ecf6-4f44-a079-eb5f486eca09" />
+
+This will populate the template view with the image data extracted from the annotated section outlines.
+
+
 
 ### Modifying section order
 

@@ -33,9 +33,12 @@ conda activate napari-mass-env
 napari
 ``` 
 
-A napari main window will open.
+3. A napari main window will open.
 
-<img width="1512" height="982" alt="1 Napari main window" src="https://github.com/user-attachments/assets/7adbd70d-ebbf-4583-8455-ba71fb3ca81c" />
+![Napari main window](https://github.com/user-attachments/assets/7adbd70d-ebbf-4583-8455-ba71fb3ca81c]
+
+![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
+
 
 ### Create a napari-mass project
 

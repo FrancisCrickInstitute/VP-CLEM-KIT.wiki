@@ -37,37 +37,40 @@ napari
 
 ![Napari main window](https://github.com/user-attachments/assets/7adbd70d-ebbf-4583-8455-ba71fb3ca81c)
 
-![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
-
-
 ### Create a napari-mass project
 
-3. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
+4. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
 
 <img width="462" height="97" alt="2  Initiate Plugins" src="https://github.com/user-attachments/assets/c78cda2e-25ac-4997-b3b6-ce467b287b4c" />
 
-A tabbed widget will be displayed in the right-hand side of the napari window, with project tab highlighted.
+5. A tabbed widget will be displayed in the right-hand side of the napari window, with **project tab** highlighted.
 
-<img width="1512" height="941" alt="3  Initiated widget" src="https://github.com/user-attachments/assets/904a34c4-45e5-49f5-9e59-113dadbde6cb" />
+![Initiated widget](https://github.com/user-attachments/assets/904a34c4-45e5-49f5-9e59-113dadbde6cb)
 
-4. Under Project tab **(C)**, create a project folder by selecting the file browser button to the right of the Filename **(D)**.
-    * Name the project folder e.g sample name. This is where the created files will be saved. You could also copy the WF/RF image to be used on this folder so that all the files needed are in one place.
+6. Under Project tab **(C)**, create a project folder by selecting the file browser button to the right of the Filename **(D)**.
+    * Name the project folder e.g sample name. This is where the created files will be saved. 
+
+7. Click initialise project button **(E)**
 
 <img width="509" height="460" alt="4 Projects" src="https://github.com/user-attachments/assets/5c459783-bcf1-4797-863e-ae8db5da2ff7" />
 
-5. Click initialise project button **(E)**
+Note: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
 
-Notes: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
+8. Copy the overlaid RF/WF image to the project folder created in **step 6** so that all the files needed are in one place.
 
-6. Under Input tab **(F)**, upload the overlaid RF and WF image by selecting the file browser button to the right of Source **(G)**.
+9. Under Input tab **(F)**, upload the overlaid RF/WF image by selecting the file browser button to the right of Source **(G)**.
+
+10. Click initialise layers button **(H)**. 
+
+![Load low mag images](https://github.com/user-attachments/assets/51a2d7c7-3787-4b74-84e3-ff9d50f20912)
 
 <img width="511" height="298" alt="5 Load low mag images" src="https://github.com/user-attachments/assets/51a2d7c7-3787-4b74-84e3-ff9d50f20912" />
 
-7. Click initialise layers button **(H)**. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
+11. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
 
-<img width="3023" height="1887" alt="6 Loaded image and associated annotations" src="https://github.com/user-attachments/assets/d066f6f7-ac88-4e6a-a2be-54c6c8528e4e" />
+![Loaded image and associated annotations](https://github.com/user-attachments/assets/d066f6f7-ac88-4e6a-a2be-54c6c8528e4e)
 
-Notes: In the Input tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be dragged & dropped into the napari main view window. When using a single-layered image, only Source needs to be set. 
+Note: In the Input tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be dragged & dropped into the napari main view window. When using a single-layered image, only Source needs to be set. 
 
 <img width="3021" height="1950" alt="7  Annotations" src="https://github.com/user-attachments/assets/41accd54-6454-4f05-87e7-3b90eec69d66" />
 

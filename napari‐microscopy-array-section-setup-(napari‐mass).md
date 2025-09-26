@@ -41,7 +41,7 @@ napari
 
 4. Once napari main view opens, click plugins **(A)** and then select Microscopy Array Section Setup (MASS) **(B)**. 
 
-<img width="462" height="97" alt="2  Initiate Plugins" src="https://github.com/user-attachments/assets/c78cda2e-25ac-4997-b3b6-ce467b287b4c" />
+![Initiate Plugins](https://github.com/user-attachments/assets/c78cda2e-25ac-4997-b3b6-ce467b287b4c)
 
 5. A tabbed widget will be displayed in the right-hand side of the napari window, with **project tab** highlighted.
 
@@ -52,7 +52,7 @@ napari
 
 7. Click initialise project button **(E)**
 
-<img width="509" height="460" alt="4 Projects" src="https://github.com/user-attachments/assets/5c459783-bcf1-4797-863e-ae8db5da2ff7" />
+![Projects](https://github.com/user-attachments/assets/5c459783-bcf1-4797-863e-ae8db5da2ff7)
 
 Note: In the Project's tab, the user can either create a new project file (as described above) or open an existing project file. Project files store information about which images to use and associated parameters, so that projects can be reopened at a later date.
 
@@ -64,66 +64,65 @@ Note: In the Project's tab, the user can either create a new project file (as de
 
 ![Load low mag images](https://github.com/user-attachments/assets/51a2d7c7-3787-4b74-84e3-ff9d50f20912)
 
-<img width="511" height="298" alt="5 Load low mag images" src="https://github.com/user-attachments/assets/51a2d7c7-3787-4b74-84e3-ff9d50f20912" />
+11. This will load the image(s) and any associated annotations in the main view, display the layers, and enable the relevant layer controls/tabs.
 
-11. This will load the image(s) and any associated annotations, display the layers in the main view, and enable the relevant layer tabs.
+![Annotations](https://github.com/user-attachments/assets/41accd54-6454-4f05-87e7-3b90eec69d66)
 
-![Loaded image and associated annotations](https://github.com/user-attachments/assets/d066f6f7-ac88-4e6a-a2be-54c6c8528e4e)
-
-Note: In the Input tab, the desired layers can be selected by removing any undesired layers. The source images can then be selected using the controls, or alternatively the images can be dragged & dropped into the napari main view window. When using a single-layered image, only Source needs to be set. 
-
-<img width="3021" height="1950" alt="7  Annotations" src="https://github.com/user-attachments/assets/41accd54-6454-4f05-87e7-3b90eec69d66" />
+Note: In the Inputs tab, the desired layers can be selected by removing any undesired layers. The source images can be selected using the controls, or alternatively the images can be dragged & dropped into the napari main view window. When using a single-layered image, only Source needs to be set. 
 
 ### Annotate section positions using napari-mass
 
-Notes: For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html).
+Note: For napari layer operations such as adding, removing and modifying shapes, please see the general napari user manual [here](https://napari.org/stable/tutorials/fundamentals/viewer.html).
 
-8. Zoom in on the image **(I)** using a mouse wheel, select shape **(J)** and then **(K)** in the napari layer controls window and draw around the edges of section one **(L)**. **Double click to close the shape.**
+12. Zoom-in on the image **(I)** using a mouse wheel, select shape **(J)** and then **(K)** in the napari layer controls window and draw around the edges of the first section **(L)**. Double click to close the shape.
 
-<img width="1512" height="982" alt="Zoom in and draw" src="https://github.com/user-attachments/assets/760b2a43-2b39-4d8d-a654-83c49bc6dee1" />
+![Zoom in and draw](https://github.com/user-attachments/assets/760b2a43-2b39-4d8d-a654-83c49bc6dee1)
 
-9. Copy the first section annotation by selecting one of the shapes in **(M)**, then click on the annotation of the first section **(N)**, then select the copy button in the napari-mass window **(O)**.
+Note: We advise to draw sections annotation from the first section to the last or if you have partial sections draw the annotation from the first full section and then drag the annotation to the first partial section. **You could also draw sections randomly and re-order them, see modifying sections order below**
 
-<img width="1512" height="982" alt="8 Copy annotation" src="https://github.com/user-attachments/assets/3fc7a01a-981c-44a7-8510-9d2d0a816ebb" />
+13. Copy the first section's annotation by selecting one of the shapes in **(M)**, then click on the section annotation drawn on the first section **(N)**, select the copy button in the napari-mass window **(O)**.
 
-10. Paste the first section annotation onto other sections in the series by clicking on the main view at the central position of each section to paste the shape.
+![Copy annotation](https://github.com/user-attachments/assets/3fc7a01a-981c-44a7-8510-9d2d0a816ebb)
 
-<img width="1512" height="982" alt="9 Paste annotation" src="https://github.com/user-attachments/assets/03aef558-f928-4cc7-962f-8b39d8c8be1a" />
+14. Paste the first section annotation onto other sections in the series in sequence by clicking on the main view at the central position of each section to paste the shape.
 
-11. Repeat step 9 and 10 for each of the sections in the series. 
+![Paste annotation](https://github.com/user-attachments/assets/03aef558-f928-4cc7-962f-8b39d8c8be1a)
 
-12. When all the sections have been annotated, ensure that the sample layer is still selected on the napari layers window, and then click populate **(P)** button in the template controls in napari-mass. 
+15. Making sure that the previous annotation is selected, repeat step 13 and 14 for each of the sections in the series. 
 
-<img width="2995" height="1860" alt="11 Populate" src="https://github.com/user-attachments/assets/d6243bca-ecf6-4f44-a079-eb5f486eca09" />
+16. When all the sections have been annotated, ensure that the sample layer is still selected on the napari layers window, then click populate **(P)** button in the template controls. 
 
-This will populate the template view with the image data extracted from the annotated section outlines.
+![Populate](https://github.com/user-attachments/assets/d6243bca-ecf6-4f44-a079-eb5f486eca09)
 
-<img width="1512" height="982" alt="12  Stacked images" src="https://github.com/user-attachments/assets/da0ae1bf-c59f-4d5d-9851-a9d2516e44ae" />
+17. This will populate the template view with the image data extracted from the annotated section outlines.
+
+![Stacked images](https://github.com/user-attachments/assets/da0ae1bf-c59f-4d5d-9851-a9d2516e44ae)
 
 ### Modifying sections order
 
 Notes: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the sections order using the instructions in step 13, otherwise proceed to step 14 to define the regions of interest. 
 After the sections have been annotated, the section order can be modified using the order mode checkbox in the `Sample` tab in the napari-mass plugin controls window. The current position of a section in the overall order will be shown by a numeric label in the centre of each section. Once re-ordering is started, new numeric labels will be shown in the centre of sections that have been re-ordered. Note that once the re-ordering process has been started, all sections need to be selected to complete the process.**
 
-13. To re-order sections, 
-    * Select one of the shape modification modes:
+18. To re-order sections, select one of the shape modification modes
 ![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
-    * In the napari-mass plugin controls window, select the `Sample` tab and then check the `Order mode` checkbox to activate it
-    * Perform a mouse click inside each of the sections in the desired order
-    * When all sections have been clicked, select the Order mode checkbox again to deactivate it. This will perform the re-ordering and      redraw the screen when completed.
+19. In the napari-mass plugin controls window, select the sample tab and then check the order mode checkbox to activate it.
+20. Perform a mouse click inside each of the sections in the desired order
+21. When all sections have been clicked, select the order mode checkbox again to deactivate it. This will perform the re-ordering and      redraw the screen when completed.
 
 
 ### Define fluorescent Regions of Interest (ROIs)
 
-Once all sections have been stacked in order in the template view, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
+Note: Once all sections have been stacked in order in the template view, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
 
-14. Ensure that the ROI layer is selected on the napari layers window **(Q)**, then select one of the shapes **(R)** and then **(S)**, zoom in on the template view so that the region of interest is clear, then draw around the ROI(s) **(L)**. Making sure you have enough space around it.
+22. Ensure that the ROI layer is selected on the napari layers window **(Q)**, then select one of the shapes **(R)** and then **(S)**, zoom-in on the template view so that the region(s) of interest are clear, then draw around the ROI(s) **(L)**, making sure that the ROI(s) is in the centre of the box with generous amount of space around it to make sure that the ROI is contained in all the sections.This will help also in subsequent steps in SBEMimage.
 
-15. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari `Layers` window, and click the ‘Propagate’ button in the napari-mass `Template controls` window to propagate the selections to all the sections in the stack.
+23. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari layers window, and click the propagate button in the napari-mass template controls window **(L)**.
+
+24. This will propagate the ROI selections to all the sections in the stack.
 
 ![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
 
-The output data (positions of sections and ROIs) is automatically stored in the folder/file that was selected in the ‘Project’ tab of the napari-mass plugin controls window as a json file (e.g. /mass/data.mass.json). This file can be imported into SBEMimage software to control array tomography image acquisition on the desktop Phenom Pharos SEM.
+25. The output data (positions of sections and ROIs) is automatically stored in the folder/file that was selected in the project tab of the napari-mass plugin controls window as a json file (e.g. /mass/data.mass.json). This file can be imported into SBEMimage software to control array tomography image acquisition on the desktop Phenom Pharos SEM.
 
 ![napari MASS layout](https://github.com/user-attachments/assets/3dc19484-5e3d-4484-807f-600ae249321f)
 

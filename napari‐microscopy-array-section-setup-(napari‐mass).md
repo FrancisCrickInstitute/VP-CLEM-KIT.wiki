@@ -94,32 +94,26 @@ Note: We advise to draw sections annotation from the first section to the last o
 
 17. When all the sections have been annotated, ensure that the sample layer is still selected on the napari layers window, then click populate **(P)** button in the template controls. 
 
-![Populate](https://github.com/user-attachments/assets/d6243bca-ecf6-4f44-a079-eb5f486eca09)
+![Populate](https://github.com/user-attachments/assets/9b566480-e068-4f73-aa5d-f6ddc5986271)
 
-18. This will populate the template view with the image data extracted from the annotated section outlines.
+18. This will populate the template view with the image data extracted from the annotated section outlines **(Q)**.
 
-![Stacked images](https://github.com/user-attachments/assets/da0ae1bf-c59f-4d5d-9851-a9d2516e44ae)
+![Staked images](https://github.com/user-attachments/assets/6dfbc754-b415-486c-992b-2529486bcccc)
 
 Note: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the sections order using the instructions in step 19, otherwise proceed to step 24 to define the regions of interest. 
 
-19. To re-order sections, select one of the shape modification modes
-![napari selection modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/7360564/27bd5a98-40fb-47f8-bb75-d9079b23b9f3)
+19. To re-order sections;
+    * Select one of the shape modification modes **(R)**.
+    * In the napari-mass plugin controls layer window, select the sample tab **(S)** then check the order mode checkbox **(T)** to activate    it.
+    * The current position of a section in the overall order will be shown by a numeric label in the centre of each section **(U)**.
 
-20. In the napari-mass plugin controls window, select the sample tab and then check the order mode checkbox to activate it. 
+![Reorder sections](https://github.com/user-attachments/assets/fc5ca141-8ae0-45bc-9362-40bf5e6cdad8)
 
-**IMAGE HERE**
+    * Click inside each of the sections in the series in the desired order, in order to re-order them.  Note that once the re-ordering process has been started, all sections need to be selected to complete the process.
+    * When all sections have been clicked, select the order mode checkbox again to deactivate it **(V)**. This will perform the re-ordering and redraw the screen when completed.
+    * Click on Populate **(W)**.
 
-21. The current position of a section in the overall order will be shown by a numeric label in the centre of each section.
-
-**IMAGE HERE**
-
-22. Perform a mouse click inside each of the sections in the desired order.  
-
-Note that once the re-ordering process has been started, all sections need to be selected to complete the process.
-
-23. When all sections have been clicked, select the order mode checkbox again to deactivate it. This will perform the re-ordering and      redraw the screen when completed.
-
-**24. The order mode checkbox can be rechecked to confirm that the sections are in the correct order.** Click on Populate.
+![Uncheck and populate](https://github.com/user-attachments/assets/3fe4a007-e701-41ef-af7d-274d72f38dcb)
 
 
 ### Define fluorescent Regions of Interest (ROIs)

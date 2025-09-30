@@ -102,30 +102,30 @@ Note: We advise to draw sections annotation from the first section to the last o
 
 Note: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the sections order using the instructions in step 19, otherwise proceed to step 24 to define the regions of interest. 
 
-19. To re-order sections;
-    * Select one of the shape modification modes **(R)**.
-    * In the napari-mass plugin controls layer window, select the sample tab **(S)** then check the order mode checkbox **(T)** to activate    it.
-    * The current position of a section in the overall order will be shown by a numeric label in the centre of each section **(U)**.
+19. To re-order sections, elect one of the shape modification modes **(R)**.
+20. In the napari-mass plugin controls layer window, select the sample tab **(S)** then check the order mode checkbox **(T)** to activate    it.
+21. The current position of a section in the overall order will be shown by a numeric label in the centre of each section **(U)**.
 
 ![Reorder sections](https://github.com/user-attachments/assets/fc5ca141-8ae0-45bc-9362-40bf5e6cdad8)
 
-    * Click inside each of the sections in the series in the desired order, in order to re-order them.  Note that once the re-ordering process has been started, all sections need to be selected to complete the process.
-    * When all sections have been clicked, select the order mode checkbox again to deactivate it **(V)**. This will perform the re-ordering and redraw the screen when completed.
-    * Click on Populate **(W)**.
+22. Click inside each of the sections in the series in the desired order, in order to re-order them.  Note that once the re-ordering process has been started, all sections need to be selected to complete the process.
+23. When all sections have been clicked, select the order mode checkbox again to deactivate it **(V)**. This will perform the re-ordering and redraw the screen when completed. 
+24. Click on Populate **(W)**.
 
 ![Uncheck and populate](https://github.com/user-attachments/assets/3fe4a007-e701-41ef-af7d-274d72f38dcb)
-
 
 ### Define fluorescent Regions of Interest (ROIs)
 
 Note: Once all sections have been stacked in order in the template view, individual fluorescent ROIs can be selected. The positions of these ROIs will be used to define target regions for subsequent imaging in array tomography mode in SBEMimage software on the Phenom Pharos desktop SEM.  
 
-25. Ensure that the ROI layer is selected on the napari layers window **(Q)**, then select one of the shapes **(R)** and then **(S)**, zoom-in on the template view so that the region(s) of interest are clear, then draw around the ROI(s) **(L)**, making sure that the ROI(s) is in the centre of the box with generous amount of space around it to make sure that the ROI is contained in all the sections.This will help also in subsequent steps in SBEMimage.
+25. Ensure that the ROI layer is selected on the napari layers window **(X)**, then select one of the shapes **(Y)** and then **(Z)**, zoom-in on the template view so that the region(s) of interest are clear, then draw around the ROI(s) **($)**, making sure that the ROI(s) is in the centre of the box with generous amount of space around it to make sure that the ROI is contained in all the sections.This will help also in subsequent steps in SBEMimage.
 
-23. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari layers window, and click the propagate button in the napari-mass template controls window **(L)**.
+23. When selection of fluorescent ROIs is complete, ensure that the ROI layer is still selected in the napari layers window, and click the propagate button in the napari-mass template controls window **(&)**.
+
+![Draw ROIs](https://github.com/user-attachments/assets/0a5f540b-bc35-4322-86fb-af9652bd04ce)
 
 24. This will propagate the ROI selections to all the sections in the stack.
 
-![napari plugin 4 rois](https://github.com/user-attachments/assets/e985673d-7e3e-4855-afb3-6ce011836c32)
+![Propagated ROIs](https://github.com/user-attachments/assets/6cc2c093-5a2e-4fe5-a374-f454aac3b156)
 
 25. The output data (positions of sections and ROIs) is automatically stored in the folder/file that was selected in the project tab of the napari-mass plugin controls window as a json file (e.g. /mass/data.mass.json). This file can be imported into SBEMimage software to control array tomography image acquisition on the desktop Phenom Pharos SEM.

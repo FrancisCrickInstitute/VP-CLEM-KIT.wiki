@@ -13,43 +13,89 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 # Imaging serial easyIRF sections on the Phenom Pharos desktop SEM
 
 ## Loading the sample
-* Wearing gloves and using stub gripper tweezers, insert the stub into the Phenom Pharos sample holder.
-* Double-click on the `Phenom Pharos User Interface icon` on the desktop to open.
-* When the door is ready to open, lift up the lid.
-* Insert the sample holder and close the lid. 
-* The sample will be visible in the microscope optical camera (NavCAM) window. Focus on the sections using the mouse scroll wheel.
-* Double-click on the `SBEMimage icon` on the desktop to open.
-* Select configuration`tfs.ini` and press `OK`.
- 
-![Picture 1](https://github.com/user-attachments/assets/d0b15028-b960-4e0c-9915-5d4bc6cd000b)                                                                                                                  
+
+1. Wearing gloves and using stub gripper tweezers, `insert the stub` into the Phenom Pharos sample holder.
+
+<img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
+
+2. Double-click on the `Phenom Pharos User Interface icon` on the desktop to open Phenom Pharos software.
+
+<img width="75" height="92" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
+
+3. When the door is ready to open, `lift up the lid`.
+
+4.`Insert the sample holder` into the Phenom Pharos stage holder and `close the lid`.
+
+<img width="75" height="92" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
+
+5. The sample will be visible in the microscope optical camera (NavCAM) window.
+
+![4 NAVCam](https://github.com/user-attachments/assets/0d43e8e7-56e1-4cba-b8e0-8edbf22508c8)
+
+6. `Focus on the sections` using the mouse scroll wheel.
+
+7. Double-click on the `SBEMimage icon` on the desktop to open SBEMimage software.
+
+<img width="71" height="81" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
+
+8. This will open SBEMimage console and configuration pop up window.
+
+<img width="957" height="511" alt="6 SBEMimage console" src="https://github.com/user-attachments/assets/290a5af6-fc09-4d27-9f49-d5e62ddc0901" />
+
+<img width="265" height="370" alt="6 Configuration box" src="https://github.com/user-attachments/assets/c12d74ee-4a3a-49e1-9dbe-52ff970e9fa7" />
+
+9. Select configuration `tfs.ini` and press `OK`.
+
+<img width="265" height="370" alt="7 Choose configuration " src="https://github.com/user-attachments/assets/761979fa-b460-4a14-a01b-85bf4a3136f7" />                                                                                                               
 
 ## Stub overview imaging with the NavCAM optical camera
 
-* Create a new folder to save images (under users).
-* In SBEMimage, select the `Main Controls` tab, and then in the `Stack Acquisition` section click the `Settings` button **(1)** and choose the folder where images will be saved.
-* In the toolbar under the main viewport window, click the `Image stub` button **(2)**. A pop up window called `Acquire Stub Overview` will appear **(3)**. Perform the following steps:  
+10. In SBEMimage, select the `Main Controls` tab **1**, and then in the `Stack Acquisition` **2** click the `Settings` button **(3)** and create a folder where images will be saved (under \Users).
+
+![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
+
+11. In the toolbar under the main viewport window, click the `Image stub` button **(4)**. 
+
+12. A pop up window called `Acquire Stub Overview` will appear **(5)**. Perform the following steps;  
     * Check the `LM mode` box. 
     * For `Centre` enter 0 for `X` and 0 for `Y`.
     * For `Grid size` enter 1 for `rows` and 1 for `cols`.
     * For `Magnification` enter 42.
-    * Click `Image stub` to start imaging. The NavCAM image will appear in the viewport **(4)**.
-    * Click `OK` to acknowledge the message once the stub overview acquisition is complete **(5)**. 
+    * Click `Image stub` to start imaging. 
 
-![Picture 2](https://github.com/user-attachments/assets/5937ffd3-4295-4bc9-ae58-0ca2ccc97d1e)
+<img width="246" height="347" alt="9 Acquire Stub" src="https://github.com/user-attachments/assets/1b833ee6-5999-447f-992d-d3380049db3a" />
 
-![Picture 3](https://github.com/user-attachments/assets/21267671-84ca-4997-9681-6d444d3f4d31)
+13. The NavCAM image will appear in the viewport **(6)**. Click `OK` to acknowledge the message once the stub overview acquisition is complete **(7)**. 
+
+![10 NavCAM image](https://github.com/user-attachments/assets/3a8e0fd9-4fa5-47bf-8c9c-eef2875018e6)
 
 ## Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
 
-* Navigate to the Phenom Pharos Interface **(6)**. 
-* Click on the **`+`** symbol **(7)** to move from the NavCAM to SEM mode **(8)**.
-* Click on the down arrowhead at the top of the Phenom User Interface **(9)** and adjust the BSE detector to 3 kV **(10)** and the beam intensity to 3,9 **(11)**.
-* Use the buttons in the menu at the bottom lefthand side of the screen to `Zoom` in to ~30,000 magnification **(12)**, and adjust the `Focus` **(13)** and `Astigmatism` **(14)**.
-* Adjust `Brightness and Contrast` **(15)**.
+14. Navigate to the Phenom Pharos Interface, and click on the **`+`** symbol **(8)**. This will move the stage from the NavCAM to SEM mode.
 
-![Picture 4](https://github.com/user-attachments/assets/4580be1d-2004-42ba-9bed-6cf407b3893e)
+![11 Phenom Pharos Interface](https://github.com/user-attachments/assets/0f244fa2-1ae2-44c1-80f0-6267c8997d16)
 
-* Toggle back to SBEMimage, and click the `Image stub` button in the toolbar under the main viewport window **[16]**. A pop up window called `Acquire Stub Overview` will appear **(17)**. Perform the following steps:  
+15. Once on the SEM mode **9**, click on the down arrowhead at the top of the Phenom User Interface **(10)**.
+
+![12 SEM mode](https://github.com/user-attachments/assets/69a7c6a6-1f1d-45ac-bd2b-ae9569e9aa6b)
+
+16. Click on the advanced tab **(11)** and enter the password in order to change the detector settings.
+
+![13  Advance tab](https://github.com/user-attachments/assets/13926c1c-e1a0-4f51-bc99-73b058274dbb)
+
+17. Under accelerated voltage, click on custom and enter 3 kV **(12)**, under beam intensity, click on custom and enter 3,9 **(13)**. 
+
+18. For the detector, choose BSD Full **(14)** and for vacuum chose high (0.10Pa) **(15)**. 
+
+![14 KV setting](https://github.com/user-attachments/assets/361fb11c-16c7-4a39-b169-9b636a7d5c1e)
+
+Note: Detector settings used will depend on the sample preparation protocol, the above settings have been tested for easyIRF samples.
+
+19.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust `Magnification`( ~2000 x) **(16)**, adjust the `Focus` **(17)** and `Astigmatism` **(18)**. Then adjust `Brightness and Contrast` **(19)**.
+
+![15 Setting menu bar](https://github.com/user-attachments/assets/3b6af78d-492e-4504-b505-479389cbf208)
+
+20. Toggle back to SBEMimage, and click the `Image stub` button in the toolbar under the main viewport window **[20]**. A pop up window called `Acquire Stub Overview` will appear **(21)**. Perform the following steps:  
     * For `Centre` enter 0 for `X` and 0 for `Y`. **Double check if this is correct on the Phenom**
     * For `Grid size` increase the number of `rows` and `cols` to include all sections on the coverslip, using the NavCAM image as a guide.
     * For `Magnification` enter 450. **Double check if this is correct on the Phenom**   
@@ -60,12 +106,12 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ## Importing section and ROI position data from napari-mass to SBEMimage
 
-* For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
-* In SBEMimage, select the `Array` tab **(20)** and click the `...` box to the right of 'Array data file` **(21)**.
+21. For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
+22. In SBEMimage, select the `Array` tab **(20)** and click the `...` box to the right of 'Array data file` **(21)**.
 
 ![Picture 6](https://github.com/user-attachments/assets/008548b2-eeaf-4fac-90e8-9f866c401c87)
 
-* Select and import the napari-mass json file **(22)**.
+23. Select and import the napari-mass json file **(22)**.
 
 ![Picture 7](https://github.com/user-attachments/assets/5f537383-a15d-43e9-b741-e9ec846aab62)
 
@@ -73,11 +119,12 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ![Picture 8](https://github.com/user-attachments/assets/39ad5126-5ff0-44ce-88bf-97c07c32bd67)
 
-* Click the `...` box to the right of `Array image file` **(23)**. A pop up window called `Import image` will appear. In this window: 
-    * Click the `Folder` icon **(24)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
-    * Enter the `Name/description` **(25)**.
-    * Change the `Transparency` to 50.00 **(26)**. 
-    * Click `OK` **(27)**. The RL/WF image will be imported and displayed in the main viewport window **(28)**.
+24. Click the `...` box to the right of `Array image file` **(23)**. A pop up window called `Import image` will appear. In this window: 
+25. Click the `Folder` icon **(24)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
+26. Enter the `Name/description` **(25)**.
+27. Change the `Transparency` to 50.00 **(26)**. 
+
+28. Click `OK` **(27)**. The RL/WF image will be imported and displayed in the main viewport window **(28)**.
 
 ![Picture 9](https://github.com/user-attachments/assets/6146b7a1-9b64-4298-a2cc-c03bb31548cc)
 

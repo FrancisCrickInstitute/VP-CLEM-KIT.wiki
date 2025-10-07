@@ -50,7 +50,7 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ## Stub overview imaging with the NavCAM optical camera
 
-10. In SBEMimage, select the `Main Controls` tab **1**, and then in the `Stack Acquisition` **2** click the `Settings` button **(3)** and create a folder where images will be saved (under \Users).
+10. In SBEMimage, select the `Main Controls` tab **(1)**, and then in the `Stack Acquisition` **(2)** click the `Settings` button **(3)** and create a folder where images will be saved (under \Users).
 
 ![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
 
@@ -75,7 +75,7 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ![11 Phenom Pharos Interface](https://github.com/user-attachments/assets/0f244fa2-1ae2-44c1-80f0-6267c8997d16)
 
-15. Once on the SEM mode **9**, click on the down arrowhead at the top of the Phenom User Interface **(10)**.
+15. Once on the SEM mode **(9)**, click on the down arrowhead at the top of the Phenom User Interface **(10)**.
 
 ![12 SEM mode](https://github.com/user-attachments/assets/69a7c6a6-1f1d-45ac-bd2b-ae9569e9aa6b)
 
@@ -91,62 +91,74 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 Note: Detector settings used will depend on the sample preparation protocol, the above settings have been tested for easyIRF samples.
 
-19.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust `Magnification`( ~2000 x) **(16)**, adjust the `Focus` **(17)** and `Astigmatism` **(18)**. Then adjust `Brightness and Contrast` **(19)**.
+19.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust `Magnification`(~2000 x) **(16)**, adjust the `Focus` **(17)** and `Astigmatism` **(18)**. Then adjust `Brightness and Contrast` **(19)**.
 
 ![15 Setting menu bar](https://github.com/user-attachments/assets/3b6af78d-492e-4504-b505-479389cbf208)
 
-20. Toggle back to SBEMimage, and click the `Image stub` button in the toolbar under the main viewport window **[20]**. A pop up window called `Acquire Stub Overview` will appear **(21)**. Perform the following steps:  
-    * For `Centre` enter 0 for `X` and 0 for `Y`. **Double check if this is correct on the Phenom**
-    * For `Grid size` increase the number of `rows` and `cols` to include all sections on the coverslip, using the NavCAM image as a guide.
-    * For `Magnification` enter 450. **Double check if this is correct on the Phenom**   
-    * Click `Image stub` to start imaging. The stage will move from NavCAM to SEM mode and the SEM images will be displayed in the viewport **(18)**.
-    * Click `OK` to acknowledge the message once the stub overview acquisition is complete **(19)**.
+20. Toggle back to SBEMimage, and click the `Image stub` button in the toolbar under the main viewport window **[20]**. 
+21. A pop up window called `Acquire Stub Overview` will appear **(21)**. Perform the following steps;  
+    * For `Centre` enter 0 for `X` and 0 for `Y`. 
+    * For `Grid size` increase the number of `rows` and `cols` to include all sections on the coverslip, using the NavCAM image as a guide. 
+    * For `Magnification` enter 450. 
+    * Click `Image stub` to start imaging. 
 
-![Picture 5](https://github.com/user-attachments/assets/2589b8d6-0769-4584-9e7d-91f0ee82fc91)
+<img width="1034" height="965" alt="16 EM stub acquire" src="https://github.com/user-attachments/assets/57487785-ab26-4f6d-8317-1ca89032cc81" />
+
+
+22. The stage will move from NavCAM to SEM mode and the SEM images will be displayed in the viewport **(22)**.
+
+<img width="1043" height="968" alt="17 EM overview image" src="https://github.com/user-attachments/assets/053fd84f-8dca-488c-8724-31172dc777eb" />
+
+23. Click `OK` to acknowledge the message once the stub overview acquisition is complete **(23)**.
 
 ## Importing section and ROI position data from napari-mass to SBEMimage
 
-21. For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
-22. In SBEMimage, select the `Array` tab **(20)** and click the `...` box to the right of 'Array data file` **(21)**.
+24. For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
+25. In SBEMimage, select the `Array` tab **(24)** and click the `file browser button` to the right of 'Array data file` **(25)**.
 
-![Picture 6](https://github.com/user-attachments/assets/008548b2-eeaf-4fac-90e8-9f866c401c87)
+![18_Open ArrayTab](https://github.com/user-attachments/assets/b20dda1c-6f1a-4551-9e66-c9181198cb63)
 
-23. Select and import the napari-mass json file **(22)**.
+26. Select the napari-mass json file and click open to import the file **(26)**.
 
-![Picture 7](https://github.com/user-attachments/assets/5f537383-a15d-43e9-b741-e9ec846aab62)
+<img width="945" height="587" alt="19_Upload json file" src="https://github.com/user-attachments/assets/a71c8eb1-b20e-43ca-b920-dba9bc67d111" />
 
-**Note:** This will generate a template grid for each ROI, allowing grid settings to be customised for each ROI.
+27. This will generate a template grid for each ROI, allowing grid settings to be customised for each ROI.
 
-![Picture 8](https://github.com/user-attachments/assets/39ad5126-5ff0-44ce-88bf-97c07c32bd67)
+![20 ROIs template](https://github.com/user-attachments/assets/4d226794-22b7-4e6c-8175-3fedb8e2e500)
 
-24. Click the `...` box to the right of `Array image file` **(23)**. A pop up window called `Import image` will appear. In this window: 
-25. Click the `Folder` icon **(24)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
-26. Enter the `Name/description` **(25)**.
-27. Change the `Transparency` to 50.00 **(26)**. 
+28. Click the `file browser button` to the right of `Array image file` **(27)**. 
+29. A pop up window called `Import image` will appear. Perform the following;
+    * Click the `Folder` icon **(28)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
+    * Enter the `Name/description` **(29)**.
+    * Change the `Transparency` to 50.00 **(30)**. 
+    * Click `OK` **(31)**. 
 
-28. Click `OK` **(27)**. The RL/WF image will be imported and displayed in the main viewport window **(28)**.
+![21 Import RL:WF image](https://github.com/user-attachments/assets/d448b0e0-fa01-431a-a83b-cdfadb2188a8)
 
-![Picture 9](https://github.com/user-attachments/assets/6146b7a1-9b64-4298-a2cc-c03bb31548cc)
-
-* Rotate the RL/WF image **(28)** until it is aligned to the EM image as follows:
-   * Right-click on the RL/WF image **(28)** to open the `Modify images` pop up window **(check if this is correct)**.
-   * Select the image name **(29)** in the `Modify images` window.
-   * Click `Modify` **(30)**.
-   * In the `Import image` window, change the `Rotation` **(31)** and `Flip Y axis` if needed **(32)**.
-   * Click `OK` in the `Import image` window **[33]**. 
+30. The RL/WF image will be imported and displayed in the main viewport window **(32)**.
+31. Rotate the RL/WF image until it is aligned to the EM image as follows:
+   * Right-click on the RL/WF image **(32)**, to open the `Modify images` pop up window **(check if this is correct)**.
+   * Select the image name **(33)** in the `Modify images` window.
+   * Click `Modify` **(34)**.
+   * In the `Import image` window, change the `Rotation` **(35)** and `Flip Y axis` if needed **(36)**.
+   * Click `OK` in the `Import image` window **[37]**. 
    * If the imported image does not directly align to the EM, press `CTRL+ALT+left-click` to drag the imported image.  
-Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(34)** in the toolbar under the main viewport window.
 
-![Picture 10](https://github.com/user-attachments/assets/9cf8fdfe-b699-4385-9b3f-805b0c17d4ff)
+Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)** in the toolbar under the main viewport window.
+
+![22 Modify imported image](https://github.com/user-attachments/assets/8d3c324c-bd4f-4942-a922-7dc6d7edf78a)
+
+![23 Change rotation](https://github.com/user-attachments/assets/1fe475c5-c08c-44fe-8c69-636fbee6435b)
 
 **Note:** In the `Image import` window `Pixel size`, `Image centre` and `Rotation` are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
 
-* Once the RL/WF image is aligned to the stub overview EM image **(35)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(36)** to define the ROIs that will be imaged in array tomography mode. 
+32. Once the RL/WF image is aligned to the stub overview EM image **(39)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(40)** to define the ROIs that will be imaged in array tomography mode. 
 
-![Picture 11](https://github.com/user-attachments/assets/96789399-1560-4884-8507-ffa2d248a19e)
 
-## Imaging at medium resolution - 200 pixel size
-After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution , e.g. 200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
+
+
+## Imaging at medium resolution - 100 pixel size
+After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution , e.g. 100 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
 
 * Under Main controls button, tile grids, click on the dropdown arrow and select all grid 0 **[35]**
 * Click the tiles settings button **[36]** a pop up box for grid 0 acquisition settings will appear **[37]**. Perform the following steps;  

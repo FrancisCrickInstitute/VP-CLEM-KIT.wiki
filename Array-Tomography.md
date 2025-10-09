@@ -111,6 +111,22 @@ Note: Detector settings used will depend on the sample preparation protocol, the
 
 23. Click `OK` to acknowledge the message once the stub overview acquisition is complete **(23)**.
 
+
+## Imaging at medium resolution - 100 pixel size
+
+After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution , e.g. 100 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
+
+* Under Main controls button, tile grids, click on the dropdown arrow and select all grid 0 **[35]**
+* Click the tiles settings button **[36]** a pop up box for grid 0 acquisition settings will appear **[37]**. Perform the following steps;  
+    * Under Size, change the number of rows and columns to cover section ribbons
+    * Under Tile size, choose appropriate pixel size **(check on the phenom Pharos what value to recommend)**
+    * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
+    * Under pixel size enter 200 nm 
+    * Under dwell time, should 5 us. 
+    * Under bit depth, should 16 bit
+    * Click Select grid active and click on save settings for grid 0
+Under main controls, click start acquisition **[38]*** 
+
 ## Importing section and ROI position data from napari-mass to SBEMimage
 
 24. For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
@@ -124,7 +140,7 @@ Note: Detector settings used will depend on the sample preparation protocol, the
 
 27. This will generate a template grid for each ROI, allowing grid settings to be customised for each ROI.
 
-![20 ROIs template](https://github.com/user-attachments/assets/4d226794-22b7-4e6c-8175-3fedb8e2e500)
+![20 ROIs template](https://github.com/user-attachments/assets/41833959-9a60-402a-90de-691914941813)
 
 28. Click the `file browser button` to the right of `Array image file` **(27)**. 
 29. A pop up window called `Import image` will appear. Perform the following;
@@ -152,47 +168,48 @@ Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)**
 
 **Note:** In the `Image import` window `Pixel size`, `Image centre` and `Rotation` are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
 
-32. Once the RL/WF image is aligned to the stub overview EM image **(39)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(40)** to define the ROIs that will be imaged in array tomography mode. 
+32. Once the RL/WF image is aligned to the stub overview EM image **(39)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(40)**. 
 
+![24 Aligned and createROI](https://github.com/user-attachments/assets/ea67fa98-0abe-4c99-81c0-ddf7f3c5ab6a)
 
+33. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the image resolution needed.
 
+![25 CreatedROI](https://github.com/user-attachments/assets/7b249531-bc82-4719-9db1-26c2343e4466)
 
-## Imaging at medium resolution - 100 pixel size
-After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution , e.g. 100 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
+## Imaging high resolution (10 nm pixel size)
 
-* Under Main controls button, tile grids, click on the dropdown arrow and select all grid 0 **[35]**
-* Click the tiles settings button **[36]** a pop up box for grid 0 acquisition settings will appear **[37]**. Perform the following steps;  
-    * Under Size, change the number of rows and columns to cover section ribbons
-    * Under Tile size, choose appropriate pixel size **(check on the phenom Pharos what value to recommend)**
+NB:SECTION BELOW NEEDS TO BE DOUBLE CHECKED
+
+34. In the `Array` tab of SBEMimage, click on 'Select all' button **(41) ** and then 'Check' button (42) to activate the ROIs. Then, right click on the  'Set' button (43), a pop up box will appear. Perform the following;
+    * Change pixel size to 10 nm
+    * Under Tile size, choose 3840 x 2400
     * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
-    * Under pixel size enter 200 nm 
-    * Under dwell time, should 5 us. 
-    * Under bit depth, should 16 bit
-    * Click Select grid active and click on save settings for grid 0
-Under main controls, click start acquisition **[38]*** 
+    * Under dwell time, choose 10 us. 
+    * Under bit depth, choose 16 bit.
+    * Click Select grid active and click on save settings for ROI #
+    * Right click and select update all ROIs **
 
-
-## Imaging high resolution - 20/10 nm pixel size
-
-* Right click on ROI tile box **[37]**, a pop up box will appear. 
-* Perform the following 
+The above step in 34 can also be done as described below. 
+    * Right click on ROI tile box **(41)**, a pop up box will appear. Perform the following;
     * Change pixel size to 10 nm
     * Under Tile size, choose 3840 x 2400
     * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
     * Under dwell time, should 10 us. 
     * Under bit depth, should 16 bit
     * Click Select grid active and click on save settings for ROI #
-    * Right click and select update all ROIs **[ check how to do this] 
+    * Right click and select update all ROIs. This will adjust the tile box based on the pixel size
 
-* Find a cell to focus on near the ROI, zoom in high to focus sample. Correct astigmatism if needed
+picture
 
-*Under Focus tools button, select appropriate ROI. 
-    * Make sure all the tiles are selected
+35. Find a cell to focus on near the ROI, zoom in high (40000 to 60000). Perform focus and correct astigmatism if needed.
+36. Under Focus tools button, select ROI#. 
+    * Make sure all the tiles in this ROI are selected (highlighted)
     * Under ROI, choose tile 1 and click set
-    * Repeat for all the tiles
+    * Repeat the above step for all the tiles in this set
 
-*Under Main focus button, click start acquisition 
+37. Under Main focus button, click start acquisition.
 
+38. It is possible to acquire multiple ROI at a time. We recommend starting with 5 to 10 ROIs. To do this perform step 35 and 36 for all ROIs. Once done, perform step 37 and assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES
 

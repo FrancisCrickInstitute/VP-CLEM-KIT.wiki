@@ -172,13 +172,11 @@ Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)**
 
 ![24 Aligned and createROI](https://github.com/user-attachments/assets/ea67fa98-0abe-4c99-81c0-ddf7f3c5ab6a)
 
-33. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the image resolution needed.
+33. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the pixel size needed.
 
 ![25 CreatedROI](https://github.com/user-attachments/assets/7b249531-bc82-4719-9db1-26c2343e4466)
 
 ## Imaging high resolution (10 nm pixel size)
-
-NB:SECTION BELOW NEEDS TO BE DOUBLE CHECKED
 
 34. In the `Array` tab of SBEMimage, click on 'Select all' button **(41) ** and then 'Check' button (42) to activate the ROIs. Then, right click on the  'Set' button (43), a pop up box will appear. Perform the following;
     * Change pixel size to 10 nm
@@ -186,10 +184,12 @@ NB:SECTION BELOW NEEDS TO BE DOUBLE CHECKED
     * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
     * Under dwell time, choose 10 us. 
     * Under bit depth, choose 16 bit.
-    * Click Select grid active and click on save settings for ROI #
+    * Click Select grid active and click on save settings for ROI#
     * Right click and select update all ROIs **
 
-The above step in 34 can also be done as described below. 
+![26 Highresimaging](https://github.com/user-attachments/assets/686ec4a4-fd8c-49d1-ba39-b837e82d2655)
+
+35. The above step in 34 can also be done as described below. 
     * Right click on ROI tile box **(41)**, a pop up box will appear. Perform the following;
     * Change pixel size to 10 nm
     * Under Tile size, choose 3840 x 2400
@@ -197,19 +197,19 @@ The above step in 34 can also be done as described below.
     * Under dwell time, should 10 us. 
     * Under bit depth, should 16 bit
     * Click Select grid active and click on save settings for ROI #
-    * Right click and select update all ROIs. This will adjust the tile box based on the pixel size
+    * Right click and select update all ROIs. This will adjust the tile box based on the pixel size.
 
-picture
+![27 adjustedROIs](https://github.com/user-attachments/assets/00daefe3-ee6e-4948-8c05-04185caf1c5c)
 
-35. Find a cell to focus on near the ROI, zoom in high (40000 to 60000). Perform focus and correct astigmatism if needed.
-36. Under Focus tools button, select ROI#. 
+36. Find a cell to focus on near the ROI, zoom in high (40000 to 60000). Perform focus and correct astigmatism if needed.
+37. Under Focus tools button, select ROI#. 
     * Make sure all the tiles in this ROI are selected (highlighted)
-    * Under ROI, choose tile 1 and click set
+    * Under ROI, choose tile 1 and click set.
     * Repeat the above step for all the tiles in this set
 
-37. Under Main focus button, click start acquisition.
+38. Under Main focus button, click start acquisition.
 
-38. It is possible to acquire multiple ROI at a time. We recommend starting with 5 to 10 ROIs. To do this perform step 35 and 36 for all ROIs. Once done, perform step 37 and assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
+39. It is possible to acquire multiple ROI at a time. We recommend starting with 5 to 10 ROIs. To do this perform step 35 and 36 for all ROIs. Once done, perform step 37 and assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES
 

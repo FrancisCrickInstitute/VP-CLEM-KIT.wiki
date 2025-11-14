@@ -207,7 +207,7 @@ Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)**
     * Under ROI, choose tile 1 and click set.
     * Repeat the above step for all the tiles in this set
 
-38. Under Main focus button, click start acquisition.
+38. Under Main controls button, click start acquisition.
 
 39. It is possible to acquire multiple ROI at a time. We recommend starting with 5 to 10 ROIs. To do this perform step 35 and 36 for all ROIs. Once done, perform step 37 and assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
 

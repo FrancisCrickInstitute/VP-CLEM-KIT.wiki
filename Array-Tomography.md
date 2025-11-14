@@ -197,7 +197,7 @@ Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)**
     * Under dwell time, should 10 us. 
     * Under bit depth, should 16 bit
     * Click Select grid active and click on save settings for ROI #
-    * Right click and select update all ROIs. This will adjust the tile box based on the pixel size.
+    * Right click and select update all ROIs (Propogate properties of ROI to all sections). This will adjust the tile box based on the pixel size.
 
 ![27 adjustedROIs](https://github.com/user-attachments/assets/00daefe3-ee6e-4948-8c05-04185caf1c5c)
 

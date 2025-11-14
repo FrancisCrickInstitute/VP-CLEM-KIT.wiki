@@ -20,11 +20,13 @@ This section contains instructions for preserving fluorescent labels during resi
 
 01. **[List of parts, consumables and reagents required for the easyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)**  
 
-02. **[The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)**  
+02. **[UV CryoCooler](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/UV-CryoCooler)**
 
-03. **[The easyIRF protocol for tissue]()**  
+03. **[The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)**  
 
-04. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
+04. **[The easyIRF protocol for tissue]()**  
+
+05. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
 
 
 # TomoSTORM

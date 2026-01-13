@@ -394,19 +394,6 @@ Before applying power:
 
 ---
 
-## Related Documentation
-
-- [[PLT Box Features and Specifications]] - System overview and specifications
-- [Manufacturing Files](../../tree/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files) - Download Gerber, BOM, and CPL files
-- [Firmware Source](../../blob/main/documentation/UV%20CryoCooler/Electronics/Firmware/UV_Cryo_V5_20.ino) - ESP32 firmware for programming
-
-### External Resources
-
-- [JLCPCB - How to Place a PCBA Order](https://jlcpcb.com/help/article/how-do-i-place-a-pcba-order)
-- [JLCPCB - PCB Assembly FAQs](https://jlcpcb.com/help/article/pcb-assembly-faqs)
-- [JLCPCB Component Orientation Fix Guide (GitHub)](https://github.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix)
-
----
 
 <div align="center">
 

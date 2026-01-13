@@ -35,13 +35,9 @@ Developed by the Viral Pathogens CLEM-KIT team, this system enables reproducible
 
 | Resource | Description |
 |----------|-------------|
-| [Firmware Source](../../blob/main/documentation/UV%20CryoCooler/Electronics/Firmware/UV_Cryo_V5_20.ino) | ESP32 Arduino firmware (V5.20) |
-| [Manufacturing Files](../../tree/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files) | BOM, Gerbers, Pick and Place |
-| [EDA Project](../../tree/main/documentation/UV%20CryoCooler/Electronics/EDA) | EasyEDA schematic and PCB design |
-| [System Summary](../../blob/main/documentation/UV%20CryoCooler/Electronics/cryoUV_system_summary.md) | Technical overview document |
-
-> **Note:** If these links do not work, replace the `../../` prefix with your full repository URL:
-> `https://github.com/YOUR_ORG/VP-CLEM-KIT/blob/main/documentation/UV%20CryoCooler/Electronics/...`
+| [Firmware Source](../../blob/main/documentation/PLT Box/Electronics/Firmware/UV_Cryo_V5_20.ino) | ESP32 Arduino firmware (V5.20) |
+| [Manufacturing Files](../../tree/main/documentation/PLT Box/Electronics/Manufacturing%20Files) | BOM, Gerbers, Pick and Place |
+| [EDA Project](../../tree/main/documentation/PLT Box/Electronics/EDA) | EasyEDA schematic and PCB design |
 
 ---
 

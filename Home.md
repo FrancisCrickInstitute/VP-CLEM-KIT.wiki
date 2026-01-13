@@ -20,7 +20,7 @@ This section contains instructions for preserving fluorescent labels during resi
 
 01. **[List of parts, consumables and reagents required for the easyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/Table%201%20VP-CLEM-KIT%20list%20of%20parts%20with%20costs.pdf)**  
 
-02. **[UV CryoCooler](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/UV-CryoCooler)**
+02. **[PLT Box](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/PLT-Box)**
 
 03. **[The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)**  
 

@@ -385,6 +385,6 @@ Before applying power:
 
 **Francis Crick Institute**
 
-*Research. Discovery. Innovation.*
+*Discoveries to change lives*
 
 </div>

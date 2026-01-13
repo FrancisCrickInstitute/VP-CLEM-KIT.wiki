@@ -206,7 +206,7 @@ For full component details, see the [Bill of Materials (BOM)](../../blob/main/do
 
 ## Firmware
 
-The complete firmware source is available at: [UV_Cryo_V5_20.ino](../../blob/main/documentation/UV%20CryoCooler/Electronics/Firmware/UV_Cryo_V5_20.ino)
+The complete firmware source is available at: [UV_Cryo_V5_20.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware/UV_Cryo_V5_20.ino)
 
 | Property | Value |
 |----------|-------|
@@ -239,7 +239,7 @@ The complete firmware source is available at: [UV_Cryo_V5_20.ino](../../blob/mai
 | LED Connections | FPC 6-pin (x2) |
 | Cooler Connection | XY103-5.0-2P screw terminal |
 
-For PCB fabrication, see [Gerber Files](../../tree/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files).
+For PCB fabrication, see [Gerber Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files).
 
 ---
 
@@ -290,16 +290,7 @@ For PCB fabrication, see [Gerber Files](../../tree/main/documentation/UV%20CryoC
 | Hardware Version | V2 |
 | Firmware Version | V5.20 |
 | Document Date | January 2025 |
-| Team | Viral Pathogens CLEM-KIT |
-
----
-
-## Related Documentation
-
-- [System Summary](../../blob/main/documentation/UV%20CryoCooler/Electronics/cryoUV_system_summary.md) - Technical overview
-- [Firmware Source](../../blob/main/documentation/UV%20CryoCooler/Electronics/Firmware/UV_Cryo_V5_20.ino) - Full source code
-- [Bill of Materials](../../blob/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files/BOM.csv) - Component list
-- [PCB Design Files](../../tree/main/documentation/UV%20CryoCooler/Electronics/EDA) - EasyEDA project
+| Team | CLEM-KIT |
 
 ---
 

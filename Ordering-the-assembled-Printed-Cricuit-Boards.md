@@ -389,8 +389,8 @@ Before applying power:
 |---|---|
 | System | PLT Box Control System |
 | Guide Version | 1.1 |
-| Document Date | January 2025 |
-| Team | Viral Pathogens CLEM-KIT |
+| Document Date | January 2026 |
+| Team | CLEM-KIT |
 
 ---
 

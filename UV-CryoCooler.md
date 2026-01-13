@@ -35,9 +35,9 @@ Developed by the Viral Pathogens CLEM-KIT team, this system enables reproducible
 
 | Resource | Description |
 |----------|-------------|
-| [Firmware Source](../../blob/main/documentation/PLT Box/Electronics/Firmware/UV_Cryo_V5_20.ino) | ESP32 Arduino firmware (V5.20) |
-| [Manufacturing Files](../../tree/main/documentation/PLT Box/Electronics/Manufacturing%20Files) | BOM, Gerbers, Pick and Place |
-| [EDA Project](../../tree/main/documentation/PLT Box/Electronics/EDA) | EasyEDA schematic and PCB design |
+| [Firmware Source](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT Box/Electronics/Firmware/UV_Cryo_V5_20.ino) | ESP32 Arduino firmware (V5.20) |
+| [Manufacturing Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT Box/Electronics/Manufacturing%20Files) | BOM, Gerbers, Pick and Place |
+| [EDA Project](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT Box/Electronics/EDA) | EasyEDA schematic and PCB design |
 
 ---
 

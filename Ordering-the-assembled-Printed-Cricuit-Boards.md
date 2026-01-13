@@ -28,20 +28,6 @@ For additional guidance, refer to these official resources:
 
 ---
 
-## Manufacturing Files
-
-Download these files from the repository before starting:
-
-| File | Purpose | Repository Location |
-|------|---------|---------------------|
-| [Gerbers.zip](../../blob/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files/Gerbers.zip) | PCB fabrication data | `Manufacturing Files/Gerbers.zip` |
-| [BOM.csv](../../blob/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files/BOM.csv) | Component list with LCSC part numbers | `Manufacturing Files/BOM.csv` |
-| [PickAndPlace.csv](../../blob/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files/PickAndPlace.csv) | Component placement coordinates | `Manufacturing Files/PickAndPlace.csv` |
-
-> **Tip:** Download all three files to the same folder on your computer for easy access during the ordering process.
-
----
-
 ## Step 1: Create a JLCPCB Account
 
 If you already have an account, skip to Step 2.

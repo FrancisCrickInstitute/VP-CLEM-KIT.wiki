@@ -40,6 +40,9 @@ Developed by the Viral Pathogens CLEM-KIT team, this system enables reproducible
 | [EDA Project](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/EDA) | EasyEDA schematic and PCB design |
 
 ---
+## Ordering the Assembled PCBs
+
+---
 
 ## Key Features
 

@@ -114,6 +114,6 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 
 <img width="271" height="390" alt="Pik up ITO" src="https://github.com/user-attachments/assets/7c26af74-eb05-4d18-ab4a-93d429d43d5f" />
 
-27. Leave the coverslip air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
+27. Leave the coverslip to air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
 
 Note: Sections can be stored and imaged for at least 2 weeks after cutting (possibly longer). However, we advise to image them within 48 h as the fluorescence signal may decline over time. This is especially important if performing single molecule localisation microscopy.

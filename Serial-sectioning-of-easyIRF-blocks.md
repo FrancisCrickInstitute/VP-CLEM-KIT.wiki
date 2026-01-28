@@ -69,7 +69,7 @@ Note: Ultramicrotomy is a skill that takes months to learn and years to perfect.
 
 <img width="243" height="168" alt="trimming block wit razor blade" src="https://github.com/user-attachments/assets/2aefba06-bc08-43be-962b-6c57488e77ed" />
 
-11. To aid in cutting a ribbon of sections, the ultramicrotome operator may want to polish the sides of the mesa (we suggest polishing the block face to a final size of ~1.0 mm x 500 µm using a diamond trimming knife **(A-F)**. A 90 degree diamond trimming knife can be used (as opposed to a 45 degree trimming knife) to ensure that all serial sections have the same size, which is useful for downstream array tomography. For more information on how to enhance ribbon sticking , please see [here](https://www.google.com/search?q=reza+shahidi+&sca_esv=2d75fd89a7b477b4&rlz=1C5GCCM_en&udm=7&biw=1745&bih=871&aic=0&sxsrf=ANbL-n6ZtFuM6OY4R6X_lLNmfKyuXBIqfA%3A1769595722742&ei=SuN5afX7LK6dhbIP-dbRoAM&ved=0ahUKEwj1yMzjga6SAxWuTkEAHXlrFDQQ4dUDCBE&uact=5&oq=reza+shahidi+&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIg1yZXphIHNoYWhpZGkgMgQQIxgnMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjILEAAYgAQYhgMYigUyCxAAGIAEGIYDGIoFMgUQABjvBTIIEAAYgAQYogRIvCJQtQhYzRtwAXgAkAEAmAFZoAHvB6oBAjE1uAEDyAEA-AEBmAIQoAKPCMICBxAjGCcYrgKYAwCIBgGSBwIxNqAH4kiyBwIxNbgHjAjCBwQyLjE0yAcSgAgA&sclient=gws-wiz-modeless-video&safe=active&ssui=on#fpstate=ive&vld=cid:88eea0c2,vid:t3JmPFekXvQ,st:0) for using a diamond knife or [here](https://www.volumeem.org/trainings-and-tutorials.html) for using a glue and an eyelash.
+11. To aid in cutting a ribbon of sections, the ultramicrotome operator may want to polish the sides of the mesa (we suggest polishing the block face to a final size of ~1.0 mm x 500 µm using a diamond trimming knife **(A-F)**, please see [here](https://www.google.com/search?q=reza+shahidi+&sca_esv=2d75fd89a7b477b4&rlz=1C5GCCM_en&udm=7&biw=1745&bih=871&aic=0&sxsrf=ANbL-n6ZtFuM6OY4R6X_lLNmfKyuXBIqfA%3A1769595722742&ei=SuN5afX7LK6dhbIP-dbRoAM&ved=0ahUKEwj1yMzjga6SAxWuTkEAHXlrFDQQ4dUDCBE&uact=5&oq=reza+shahidi+&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLXZpZGVvIg1yZXphIHNoYWhpZGkgMgQQIxgnMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjILEAAYgAQYhgMYigUyCxAAGIAEGIYDGIoFMgUQABjvBTIIEAAYgAQYogRIvCJQtQhYzRtwAXgAkAEAmAFZoAHvB6oBAjE1uAEDyAEA-AEBmAIQoAKPCMICBxAjGCcYrgKYAwCIBgGSBwIxNqAH4kiyBwIxNbgHjAjCBwQyLjE0yAcSgAgA&sclient=gws-wiz-modeless-video&safe=active&ssui=on#fpstate=ive&vld=cid:88eea0c2,vid:t3JmPFekXvQ,st:0) for more details. A 90 degree diamond trimming knife can be used (as opposed to a 45 degree trimming knife) to ensure that all serial sections have the same size, which is useful for downstream array tomography.
 
 <img width="658" height="394" alt="Polish block with diamond trimmer" src="https://github.com/user-attachments/assets/9ab6137f-b292-4d88-a629-46391365489f" />
 
@@ -92,7 +92,7 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 
 <img width="644" height="217" alt="5bii" src="https://github.com/user-attachments/assets/8191181d-782a-4beb-a27c-69136f92ae2c" />
 
-18. Rinse the ITO-coated coverslip in water to remove any dust using a syringe.
+18. Rinse the ITO-coated coverslip with water using a pressurised syringe to remove any dust.
 19. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up and fill the boat with water.  
 
 <img width="343" height="324" alt="insert ITO and fill water" src="https://github.com/user-attachments/assets/c2531980-55c1-4d90-9bf6-8f22bf74b46e" />

@@ -83,36 +83,37 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 
 <img width="325" height="323" alt="Secure knife and clip" src="https://github.com/user-attachments/assets/ad8e12c5-dbe2-4b38-869f-1a7829bd47f5" />
 
-15. Perform a fine alignment of the diamond knife to the sample block face.  
-16. Place an ITO-coated coverslip onto a petri dish with parafilm using tweezers and check which side of the coverslip is coated and conductive using a multimeter.  
-17. Glow discharge the ITO-coated coverslip (see settings below). 
+15. Perform a fine alignment of the diamond knife to the sample block face.
+16. Set the cutting window's start and stop position.
+17. Place an ITO-coated coverslip onto a petri dish with parafilm using tweezers and check which side of the coverslip is coated and conductive using a multimeter.  
+18. Glow discharge the ITO-coated coverslip (see settings below). 
 
 <img width="465" height="326" alt="glow discharge" src="https://github.com/user-attachments/assets/58169e68-ab31-4628-a154-88f734d855b3" />
 <img width="644" height="217" alt="5bii" src="https://github.com/user-attachments/assets/8191181d-782a-4beb-a27c-69136f92ae2c" />
 
-18. Rinse the ITO-coated coverslip with water using a pressurised syringe to remove any dust.
-19. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up and fill the boat with water.  
+19. Rinse the ITO-coated coverslip with water using a pressurised syringe to remove any dust.
+20. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up and fill the boat with water.  
 
 <img width="343" height="324" alt="insert ITO and fill water" src="https://github.com/user-attachments/assets/c2531980-55c1-4d90-9bf6-8f22bf74b46e" />
 
-20. Place the draft cover onto the ultramicrotome.
+21. Place the draft cover onto the ultramicrotome.
 
 <img width="288" height="388" alt="Draft cover" src="https://github.com/user-attachments/assets/61db548a-aa91-4532-bc49-5cd116ecb64a" />
 
-21. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec.
-22. Remove the draft cover. 
-23. Using an eyelash; 
+22. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec.
+23. Once complete, stop the cutting and remove the draft cover. 
+24. Using an eyelash; 
     * Loosen any sections attached on the diamond knife by running the eyelash at the back of diamond knife. 
     * Move the section ribbons towards the ITO-coated coverslip, making sure the sections attach in the middle of the coverslip to  facilitate imaging on the light microscope. 
     * Secure the first section onto the back of the ITO-coated coverslip.
 
 <img width="326" height="386" alt="10_move sections" src="https://github.com/user-attachments/assets/a456f667-eccd-4f5e-b888-50fee4f692bf" />
 
-24. Once the sections are secure to the back of the ITO, slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
-25. Carefully remove the ITO-coated coverslip using tweezers. 
+25. Once the sections are secure to the back of the ITO, slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
+26. Carefully remove the ITO-coated coverslip using tweezers. 
 
 <img width="271" height="390" alt="Pik up ITO" src="https://github.com/user-attachments/assets/7c26af74-eb05-4d18-ab4a-93d429d43d5f" />
 
-26. Leave the coverslip air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
+27. Leave the coverslip air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
 
 Note: Sections can be stored and imaged for at least 2 weeks after cutting (possibly longer). However, we advise to image them within 48 h as the fluorescence signal may decline over time. This is especially important if performing single molecule localisation microscopy.

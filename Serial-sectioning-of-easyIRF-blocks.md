@@ -57,7 +57,7 @@ Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a 
 5. Use a small piece of Blu Tack (or similar) **(A, indicated by arrow)** to attach the resin block **(A, indicated by green square)** to the top of the sample chuck in the ultramicrotome **(A, indicated by asterisk)**, and use the binoculars to check that the cell monolayer is facing upwards **(B)**. It may be necessary to move the block with respect to the light source to see the cells. 
 6. **SAFETY CRITICAL** Once it has been confirmed that the surface with the cells is facing upwards, place the block on a parafilm and on a flat surface and cut out a small piece of the block (~ 2 mm x 2 mm) using a razor blade **(C)**.
 7. **SAFETY CRITICAL** Select a blank resin block and use sandpaper to roughen the top surface on which the sample will be mounted to aid attachment **(D)**. Fine dust from resin is toxic, follow local safety rules.
-8. Secure the blank resin block into sample holder chuck of the ultramicrotome, and attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue **(E)**.
+8. **SAFETY CRITICAL** Secure the blank resin block into sample holder chuck of the ultramicrotome, and attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue **(E)**.
 9. Leave to set
 
 <img width="670" height="523" alt="prepare block for trimming" src="https://github.com/user-attachments/assets/bfbfe576-14fa-46ca-8c06-5a387cc9a40b" />

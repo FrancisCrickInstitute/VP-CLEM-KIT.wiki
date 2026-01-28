@@ -88,8 +88,6 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 17. Glow discharge the ITO-coated coverslip (see settings below). 
 
 <img width="465" height="326" alt="glow discharge" src="https://github.com/user-attachments/assets/58169e68-ab31-4628-a154-88f734d855b3" />
-
-
 <img width="644" height="217" alt="5bii" src="https://github.com/user-attachments/assets/8191181d-782a-4beb-a27c-69136f92ae2c" />
 
 18. Rinse the ITO-coated coverslip with water using a pressurised syringe to remove any dust.

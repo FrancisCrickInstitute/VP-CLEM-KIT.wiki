@@ -53,7 +53,7 @@ The contoller board is meant to be used with a [Mean Well GST220A24-R7B
 ](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) power supply. The powersupply can also power the freezer (most compressor automotive freezers accept 12 to 24V) via dedicated screw terminals.
 
 ### Stand-offs
-It's is highly recommended to mount the light panel to the lid of the freezer using [stand-ofss](https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0225/25558529) in order to provide enough convection cooling though the back of the panel board. 
+It's is highly recommended to mount the light panel to the lid of the freezer using [stand-offs](https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0225/25558529) in order to provide enough convection cooling though the back of the panel board. 
 
 ---
 ## Key Features

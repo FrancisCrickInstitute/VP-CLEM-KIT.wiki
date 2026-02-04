@@ -1,5 +1,3 @@
-# Array Tomography with Phenom Pharos desktop SEM using SBEMimage
-
 This guide explains step-by-step how to image sections in array tomography format on the Phenom Pharos desktop scanning electron microscope using the open source software SBEMimage to produce a volume EM dataset. Although the protocol below is enough to get you started, we suggest you familiarise yourself with the Phenom Pharos instruction manual and SBEMimage software manual. Detailed information about SBEMimage can be found on the [SBEMimage github page](https://github.com/SBEMimage/SBEMimage/) and in the [SBEMimage documentation](https://sbemimage.readthedocs.io/).
 
 ## Materials
@@ -13,15 +11,15 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Serial easyIRF sections on the Phenom Pharos desktop SEM
 Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
 
-## Procedure
+## Procedure:
 
 ### Loading the sample
 
-1. Wearing gloves and using stub gripper tweezers, `insert the stub` into the Phenom Pharos sample holder.
+1. Wearing gloves and using stub gripper tweezers, **insert the stub** into the Phenom Pharos sample holder.
 
 <img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
 
-2. Double-click on the `Phenom Pharos User Interface icon` on the desktop to open Phenom Pharos software.
+2. Double-click on the **Phenom Pharos User Interface icon** on the desktop to open Phenom Pharos software.
 
 <img width="75" height="92" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
 

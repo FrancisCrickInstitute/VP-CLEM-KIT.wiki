@@ -107,12 +107,13 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
     * Move the section ribbons towards the ITO-coated coverslip, making sure the sections attach in the middle of the coverslip to  facilitate imaging on the light microscope. 
     * Secure the first section onto the back of the ITO-coated coverslip.
 
-<img width="326" height="386" alt="10_move sections" src="https://github.com/user-attachments/assets/a456f667-eccd-4f5e-b888-50fee4f692bf" />
+<img width="380" height="381" alt="10_move sections_" src="https://github.com/user-attachments/assets/4f9ffab9-52a6-425c-a1d4-9d305922f669" />
+
 
 25. Once the sections are secure to the back of the ITO, slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
 26. Carefully remove the ITO-coated coverslip using tweezers. 
 
-<img width="271" height="390" alt="Pik up ITO" src="https://github.com/user-attachments/assets/7c26af74-eb05-4d18-ab4a-93d429d43d5f" />
+<img width="271" height="390" alt="11_Pickup ITO" src="https://github.com/user-attachments/assets/4da2e098-30f4-4449-982d-8276a40a1eba" />
 
 27. Leave the coverslip to air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
 

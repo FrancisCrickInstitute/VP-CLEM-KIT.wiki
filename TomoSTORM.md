@@ -137,9 +137,31 @@ Use the following procedure to acquire image tiles across all sections in RL and
 
 ## Lateral stitching and overlay of RL and WF images
 
-To reconstruct the stitched image, use the following ImageJ macro inside the FIJI macro editing script panel: [transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip)
+To reconstruct the stitched image, use the following ImageJ macro inside the FIJI macro editing script panel: [transform_tiles.zip](https://github.com/user-attachments/files/20872879/transform_tiles.zip). You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for tiles with 0% overlap. Depending on the orientation of the camera and xy stage, it may be necessary to adjust the applied transformations. If the image tiles contain regions that have no sections, or the sections are not in perfect ribbons, this process will be more challenging.
 
-You will need to adjust the number of rows and columns to match your tiled grid area. This macro works for tiles with 0% overlap. Depending on the orientation of the camera and xy stage, it may be necessary to adjust the applied transformations. If the image tiles contain regions that have no sections, or the sections are not in perfect ribbons, this process will be more challenging. 
+### Procedure
+
+1. Open FIJI.
+2. Drag and drop the folder containing 10x magnification fluorescent tile images (labelled as tile_1) and click OK.
+3. Drag and drop the folder containing 10x magnification reflection tile images(labelled as tile_1) and click OK.
+3. Drag and drop the transform_tiles macro into FIJI to open it.
+4. Adjust the number of rows and columns to match your tiled grid area.
+5. Click run, this will give a montage of the reflection tiles.
+6. Repeat step 5 for the fluorescence tiles.
+7. Under Image, then Colour, select Merge Channels. 
+   Under C2 (green), select the montaged image for fluorescence.
+   Under C4 (grey), select the montaged image for reflection.
+   Check create composite and keep source images.
+   Click OK, this will generate a composite (merge) image.
+8. Save all three images (the fluorescence, reflection and composite).
+   Click File, then Save as, select OME-TIFF...
+   Create or select a folder to save the images to.
+   Under file name, label with sample name and end with .ome.tif (e.g. EM04788_02_merge.ome.tif.
+   On the pop-up window, choose write each Z section to a separate file.
+   Click OK
+   On the pop-up window, choose uncompressed for the compression type.
+   Click OK. 
+9. The image will be saved as .ome.tif, which will be used for downstream analysis in Napari and SBEMimage.
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 

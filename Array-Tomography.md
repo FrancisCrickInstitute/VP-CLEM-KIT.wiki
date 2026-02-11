@@ -3,8 +3,10 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Materials
 * SEM stub gripper tweezers
 * Gloves
-* ITO-coated coverslip containing post-stained easyIRF sections prepared as described in this wiki.
+* 13x13 mm ITO-coated coverslip containing post-stained easyIRF sections prepared as described in this wiki.
 
+**Note:** If you are using a 22x22 mm ITO, this will need to be cut smaller as the stage movement of the Phenom Pharos is limited. Therefore we advise using the 13x13 mm or cutting the 22x22 mm ITO before picking up sections to avoid breaking the ITO where the sections are. 
+ 
 ## Equipment
 * Phenom Pharos desktop scanning electron microscope  
 
@@ -18,6 +20,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 1. Wearing gloves and using stub gripper tweezers, **insert the stub** into the Phenom Pharos sample holder.
 
 <img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
+
 
 2. Double-click on the **Phenom Pharos User Interface icon** on the desktop to **open Phenom Pharos software**.
 
@@ -33,40 +36,42 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![4 NAVCam](https://github.com/user-attachments/assets/0d43e8e7-56e1-4cba-b8e0-8edbf22508c8)
 
-6. **Focus on the sections** using the mouse scroll wheel. Shortcuts are available on the Phenon Pharos user documentation
+6. **Focus on the sections** using the mouse scroll wheel. Shortcuts are available on the Phenon Pharos user documentation.
 
 7. Double-click on the **SBEMimage icon** on the desktop to **open SBEMimage software**.
 
 <img width="71" height="81" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
 
-8. This will open **SBEMimage console** and **configuration** pop up window.
+8. This will open **SBEMimage console** pop up window.
 
 <img width="957" height="511" alt="6 SBEMimage console" src="https://github.com/user-attachments/assets/290a5af6-fc09-4d27-9f49-d5e62ddc0901" />
 
+9. It will also open the **configuration** pop up window.
+
 <img width="265" height="370" alt="6 Configuration box" src="https://github.com/user-attachments/assets/c12d74ee-4a3a-49e1-9dbe-52ff970e9fa7" />
 
-9. Select configuration **tfs.ini** and press **OK**.
+10. Select configuration **tfs.ini** and press **OK**.
 
 <img width="265" height="370" alt="7 Choose configuration " src="https://github.com/user-attachments/assets/761979fa-b460-4a14-a01b-85bf4a3136f7" />                                                                                                               
 
 ### Stub overview imaging with the NavCAM optical camera
 
-10. In SBEMimage, select the **Main Controls** tab **(1)**, and then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved (under \Users).
+11. In SBEMimage, select the **Main Controls** tab **(1)**, and then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved (under \Users).
 
 ![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
 
-11. In the toolbar under the main viewport window, click the `Image stub` button **(4)**. 
+12. In the toolbar under the main viewport window, click the **Image stub** button **(4)**. 
 
-12. A pop up window called `Acquire Stub Overview` will appear **(5)**. Perform the following steps;  
-    * Check the `LM mode` box. 
-    * For `Centre` enter 0 for `X` and 0 for `Y`.
-    * For `Grid size` enter 1 for `rows` and 1 for `cols`.
+13. A pop up window, **Acquire Stub Overview** will appear **(5)**. Perform the following steps;  
+    * Check the **LM mode** box. 
+    * For **Centre** enter 0 for **X** and 0 for **Y**.
+    * For **Grid size** enter 1 for **rows** and 1 for **cols**.
     * For `Magnification` enter 42.
     * Click `Image stub` to start imaging. 
 
 <img width="246" height="347" alt="9 Acquire Stub" src="https://github.com/user-attachments/assets/1b833ee6-5999-447f-992d-d3380049db3a" />
 
-13. The NavCAM image will appear in the viewport **(6)**. Click `OK` to acknowledge the message once the stub overview acquisition is complete **(7)**. 
+14. The NavCAM image will appear in the viewport **(6)**. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
 
 ![10 NavCAM image](https://github.com/user-attachments/assets/3a8e0fd9-4fa5-47bf-8c9c-eef2875018e6)
 

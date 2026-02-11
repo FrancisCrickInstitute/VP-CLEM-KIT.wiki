@@ -34,6 +34,7 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
 
 3. **Adjust Canvas Size (If Needed)**:  
    - Right-click on the black area and select **Display > Autoresize canvas/LayerSet**.  
+   - If the tiles still do not fit on the canvas, right-click on the black area and select **Display > Resize canvas/LayerSet** and increase the width and height based on your total tile size. 
 
 4. **Arrange the Tiles**:  
    - Drag the images into position.  
@@ -43,6 +44,16 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
 
    <img width="800" alt="TrakEM2 to stitch tiles" src="https://github.com/user-attachments/assets/69aeff4e-53a5-4a89-98fc-ae71c615b780" />
 
+5. **Stitching tiles:**
+
+    - Once the tiles are roughly in place, right-click on the canvas and select **Align > Montage all images in this layer/LayerSet**. 
+    - Select **least squares (linear feature correspondences)** and click **OK**.
+    - On the next pop-up box, accept the **default parameter** and click **OK**.
+    - On the next pop-up box, select **Translation** for the expected transformation and click **OK**.
+    - On the next pop-up box, select **Translation** for the desired transformation and click **OK**.
+    - On the next pop-up box, select **tiles are roughly in place** and click **OK**.
+    - If the stitched image is **desirable**, perform **step 3.2 and 3.3** below.
+    - If the stitched image is **NOT desirable**, perform step 3 below.
 
 ### 3. Finalizing the Stitching  
 

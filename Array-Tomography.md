@@ -9,7 +9,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 * Phenom Pharos desktop scanning electron microscope  
 
 ## Serial easyIRF sections on the Phenom Pharos desktop SEM
-Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
+**Note:** To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
 
 ## Procedure:
 
@@ -19,13 +19,13 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 <img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
 
-2. Double-click on the **Phenom Pharos User Interface icon** on the desktop to open Phenom Pharos software.
+2. Double-click on the **Phenom Pharos User Interface icon** on the desktop to **open Phenom Pharos software**.
 
 <img width="75" height="92" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
 
-3. When the door is ready to open, `lift up the lid`.
+3. When the door is ready to open, **lift up the lid**.
 
-4.`Insert the sample holder` into the Phenom Pharos stage holder and `close the lid`.
+4. **Insert the sample holder** into the Phenom Pharos stage holder and **close the lid**.
 
 <img width="75" height="92" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
 
@@ -33,25 +33,25 @@ Note: To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxi
 
 ![4 NAVCam](https://github.com/user-attachments/assets/0d43e8e7-56e1-4cba-b8e0-8edbf22508c8)
 
-6. `Focus on the sections` using the mouse scroll wheel.
+6. **Focus on the sections** using the mouse scroll wheel. Shortcuts are available on the Phenon Pharos user documentation
 
-7. Double-click on the `SBEMimage icon` on the desktop to open SBEMimage software.
+7. Double-click on the **SBEMimage icon** on the desktop to **open SBEMimage software**.
 
 <img width="71" height="81" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
 
-8. This will open SBEMimage console and configuration pop up window.
+8. This will open **SBEMimage console** and **configuration** pop up window.
 
 <img width="957" height="511" alt="6 SBEMimage console" src="https://github.com/user-attachments/assets/290a5af6-fc09-4d27-9f49-d5e62ddc0901" />
 
 <img width="265" height="370" alt="6 Configuration box" src="https://github.com/user-attachments/assets/c12d74ee-4a3a-49e1-9dbe-52ff970e9fa7" />
 
-9. Select configuration `tfs.ini` and press `OK`.
+9. Select configuration **tfs.ini** and press **OK**.
 
 <img width="265" height="370" alt="7 Choose configuration " src="https://github.com/user-attachments/assets/761979fa-b460-4a14-a01b-85bf4a3136f7" />                                                                                                               
 
-## Stub overview imaging with the NavCAM optical camera
+### Stub overview imaging with the NavCAM optical camera
 
-10. In SBEMimage, select the `Main Controls` tab **(1)**, and then in the `Stack Acquisition` **(2)** click the `Settings` button **(3)** and create a folder where images will be saved (under \Users).
+10. In SBEMimage, select the **Main Controls** tab **(1)**, and then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved (under \Users).
 
 ![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
 

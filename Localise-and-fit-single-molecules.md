@@ -54,7 +54,7 @@ Key parameters to adjust:
 * **Min. Net Gradient**: The minimum gradient required to recognize a spot.
     * Suggested range: 900–2000. Higher values reduce noise but might miss faint spots.
 * **Fitting Method**: Use "MLE, integrated Gaussian" for efficient fitting.
-* **Photon Conversion Parameters**: Enter your camera-specific values to get accurate photon counts. Details on these parameters are explained in the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters) section.
+* **Photon Conversion Parameters**: Enter your camera-specific values to get accurate photon counts. Details on these parameters are explained in the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#photon-conversion-parameters) section.
 
 You can [use this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#optimal-parameters) as a guide to look for your optimal parameters.
 

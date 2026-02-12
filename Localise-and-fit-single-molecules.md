@@ -56,7 +56,7 @@ Key parameters to adjust:
 * **Fitting Method**: Use "MLE, integrated Gaussian" for efficient fitting.
 * **Photon Conversion Parameters**: Enter your camera-specific values to get accurate photon counts. Details on these parameters are explained in the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#photon-conversion-parameters) section.
 
-You can [use this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Light-Microscopy-super-resolution-analysis:-localization-and-filtering#optimal-parameters) as a guide to look for your optimal parameters.
+You can [use this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#optimal-parameters) as a guide to look for your optimal parameters.
 
 ### Undrift the localisations
 

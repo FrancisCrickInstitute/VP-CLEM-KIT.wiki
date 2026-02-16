@@ -13,7 +13,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Serial easyIRF sections on the Phenom Pharos desktop SEM
 **Note:** To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
 
-### Procedure:
+## Procedure:
 
 ### Loading the sample
 
@@ -59,7 +59,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
 
-12. In the toolbar under the main viewport window, click the **Image stub** button **(4)**. 
+12. In the toolbar under the **main viewport window**, click the **Image stub** button **(4)**. 
 
 13. A pop up window, **Acquire Stub Overview** will appear **(5)**. Perform the following steps;  
     * Check the **LM mode** box. 
@@ -70,27 +70,27 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="246" height="347" alt="9 Acquire Stub" src="https://github.com/user-attachments/assets/1b833ee6-5999-447f-992d-d3380049db3a" />
 
-14. The NavCAM image will appear in the viewport **(6)**. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
+14. The **NavCAM image** will appear in the viewport **(6)**. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
 
 ![10 NavCAM image](https://github.com/user-attachments/assets/3a8e0fd9-4fa5-47bf-8c9c-eef2875018e6)
 
 ## Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
 
-15. Navigate to the Phenom Pharos Interface, and click on the **+** symbol **(8)**. This will move the stage from the NavCAM to SEM mode.
+15. **Navigate to the Phenom Pharos Interface**, and click on the **+** symbol **(8)**. This will move the stage from the NavCAM to SEM mode.
 
 ![11 Phenom Pharos Interface](https://github.com/user-attachments/assets/0f244fa2-1ae2-44c1-80f0-6267c8997d16)
 
-16. Once on the SEM mode **(9)**, click on the **down arrowhead** at the top of the Phenom User Interface **(10)**.
+16. Once on the **SEM mode** **(9)**, click on the **down arrowhead** at the top of the Phenom User Interface **(10)**.
 
 ![12 SEM mode](https://github.com/user-attachments/assets/69a7c6a6-1f1d-45ac-bd2b-ae9569e9aa6b)
 
-17. Click on the advanced tab **(11)** and enter the password in order to change the detector settings.
+17. Click on the **Advanced tab** **(11)** and enter the password in order to change the detector settings.
 
 ![13  Advance tab](https://github.com/user-attachments/assets/13926c1c-e1a0-4f51-bc99-73b058274dbb)
 
-18. Under **accelerated voltage**, click on custom and enter **3.0 kV** **(12)**, under **beam intensity**, click on custom and enter **3.9** **(13)**. 
+18. Under **Accelerated Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
 
-19. For the detector, choose **BSD Full** **(14)** and for vacuum chose **high (0.10Pa)** **(15)**. 
+19. For the **Detector**, choose **BSD Full** **(14)** and for **Vacuum** chose **high (0.10Pa)** **(15)**. 
 
 ![14 KV setting](https://github.com/user-attachments/assets/361fb11c-16c7-4a39-b169-9b636a7d5c1e)
 
@@ -100,17 +100,17 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![15 Setting menu bar](https://github.com/user-attachments/assets/3b6af78d-492e-4504-b505-479389cbf208)
 
-21. Toggle back to SBEMimage, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
+21. Toggle back to **SBEMimage**, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
 
 22. A pop up window, **Acquire Stub Overview** will appear **(21)**. Perform the following steps;  
     * For **Centre** enter 0 for **X** and 0 for **Y**. 
-    * For **Grid size** increase the number of **rows** and **cols** to include all sections on the coverslip. A good starting point would be 22 rows x 4 cols, increase or decrease from here.
+    * For **Grid size** increase the number of **rows** and **cols** to include all sections on the coverslip. A good starting point would be 20 rows x 10 cols, increase or decrease from here.
     * For **Magnification**, leave it at 450. 
     * Click **Image stub** to start imaging. 
 
 <img width="1034" height="965" alt="16 EM stub acquire" src="https://github.com/user-attachments/assets/57487785-ab26-4f6d-8317-1ca89032cc81" />
 
-23. SEM images will be displayed in the viewport **(22)**.
+23. **SEM images** will be displayed in the viewport **(22)**.
 
 <img width="1043" height="968" alt="17 EM overview image" src="https://github.com/user-attachments/assets/053fd84f-8dca-488c-8724-31172dc777eb" />
 
@@ -120,16 +120,16 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
 
-25. Under **Main controls** button, **tile grids**, click on the **dropdown arrow** and select **GRID 0** **[35]**
+25. Under **Main controls** button, **tile grids**, click on the **dropdown arrow** and select **GRID 0** **[35]**.
 26. Click the **tiles settings** button **[36]**, a pop up box for **GRID 0 acquisition settings** will appear **[37]**. 
 27. Perform the following steps;  
-    * Under **Size**, change the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide.
-    * Under **Tile size**, **choose 960 x 600**, **check which options are available**
-    * Under Tile overlap, the recommended is at least 9% but these needs to be tested for a pixel size.
-    * Under pixel size enter 200 nm.
-    * Under dwell time, should 1 us. 
-    * Under bit depth, should 8 bit.
-    * Click **Select grid active** and click on **save settings for GRID 0**.
+    * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide.
+    * Under **Tile size (px)**, choose an appropriate tile size **960 x 600** provides enough resolution, **check which options are available**
+    * Under **Tile overlap**, the recommended is **at least 9%** but these needs to be tested for a **tile size**.
+    * Under **Pixel size** enter **200 nm**.
+    * Under **Dwell time**, should **1 us**. 
+    * Under **Image bit depth**, should 8 bit.
+    * Select **Grid active** to activate the grid and click on **save settings for GRID 0** to save the settings.
 
 28. Under **main controls**, click **start acquisition** **[38]***. 
 

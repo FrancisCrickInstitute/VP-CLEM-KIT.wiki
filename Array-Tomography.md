@@ -120,82 +120,87 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
 
-25. Under **Main controls** button, **tile grids**, click on the **dropdown arrow** and select **GRID 0** **[35]**.
-26. Click the **tiles settings** button **[36]**, a pop up box for **GRID 0 acquisition settings** will appear **[37]**. 
+25. Under **Main controls** button **[24]** **tile grids** **[25]** click on the **dropdown arrow** and select **GRID 0** **[26]**.
+26. Click the **tiles settings** button **[27]**, a pop up box for **GRID 0 acquisition settings** will appear **[28]**. 
 27. Perform the following steps;  
-    * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide.
-    * Under **Tile size (px)**, choose an appropriate tile size **960 x 600** provides enough resolution, **check which options are available**
-    * Under **Tile overlap**, the recommended is **at least 9%** but these needs to be tested for a **tile size**.
-    * Under **Pixel size** enter **200 nm**.
-    * Under **Dwell time**, should **1 us**. 
-    * Under **Image bit depth**, should 8 bit.
-    * Select **Grid active** to activate the grid and click on **save settings for GRID 0** to save the settings.
+    * Under **Size (rows/columns)** **[29]** increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[30]**.
+    * Under **Tile size (px)** choose an appropriate tile size **[31]** (e.g 960 x 600 provides enough resolution to visualise appropriate features).
+    * Under **Tile overlap**, the recommended overlap should be **atleast 9%** but these needs to be tested for a **tile size** **[32]**.                             *   * Under **Pixel size** enter **200 nm** **[33]**.
+    * Under **Dwell time**, choose an appropriate dwell time **[34]** (**2 us** provides enough resolution).
+    * Under **Image bit depth**, should 8 bit **[35]**
+    * Select **Grid active** **[356]** activate the grid, and click on **save settings for GRID 0** **[37]** to save the settings.
 
 28. Under **main controls**, click **start acquisition** **[38]***. 
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 
-24. For the sample being imaged, copy the corresponding overview RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in the user directory on the Phenom Pharos workstation.
-25. In SBEMimage, select the `Array` tab **(24)** and click the `file browser button` to the right of 'Array data file` **(25)**.
+29. For the sample being imaged, copy the corresponding overlaid RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in step 11.
+
+30. In SBEMimage, select the **Array** tab **(39)** and click the **file browser button** to the right of **Array data file** **(40)**.
 
 ![18_Open ArrayTab](https://github.com/user-attachments/assets/b20dda1c-6f1a-4551-9e66-c9181198cb63)
 
-26. Select the napari-mass json file and click open to import the file **(26)**.
+31. Select the **napari-mass json file** and click **open** to import the file **(41)**.
 
 <img width="945" height="587" alt="19_Upload json file" src="https://github.com/user-attachments/assets/a71c8eb1-b20e-43ca-b920-dba9bc67d111" />
 
-27. This will generate a template grid for each ROI, allowing grid settings to be customised for each ROI.
+32. This will generate a **template grid for each ROI**, allowing for settings for each **ROI** to be customisable **(42)**.
 
 ![20 ROIs template](https://github.com/user-attachments/assets/41833959-9a60-402a-90de-691914941813)
 
-28. Click the `file browser button` to the right of `Array image file` **(27)**. 
-29. A pop up window called `Import image` will appear. Perform the following;
-    * Click the `Folder` icon **(28)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
-    * Enter the `Name/description` **(29)**.
-    * Change the `Transparency` to 50.00 **(30)**. 
-    * Click `OK` **(31)**. 
+33. Click the **file browser button** to the right of **Array image file** **(43)**. 
+34. A pop up window called **Import image** will appear **(44)**. Perform the following;
+    * Click the **Folder** icon **(45)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
+    * Enter the **Name/description** **(46)**.
+    * Change the **Transparency** to 50.00 **(47)**. 
+    * Click **OK** **(48)**. 
+
+35. The RL/WF image will be imported and displayed in the main viewport window **(49)**.
 
 ![21 Import RL:WF image](https://github.com/user-attachments/assets/d448b0e0-fa01-431a-a83b-cdfadb2188a8)
 
-30. The RL/WF image will be imported and displayed in the main viewport window **(32)**.
-31. Rotate the RL/WF image until it is aligned to the EM image as follows:
-   * Right-click on the RL/WF image **(32)**, to open the `Modify images` pop up window **(check if this is correct)**.
-   * Select the image name **(33)** in the `Modify images` window.
-   * Click `Modify` **(34)**.
-   * In the `Import image` window, change the `Rotation` **(35)** and `Flip Y axis` if needed **(36)**.
-   * Click `OK` in the `Import image` window **[37]**. 
-   * If the imported image does not directly align to the EM, press `CTRL+ALT+left-click` to drag the imported image.  
+36. Rotate the RL/WF image until it is aligned to the EM image as follows:
+   * **Right-click on the RL/WF image**, this will open the **Modify images** pop up window **(50)**.
+   * Select the image name **(51)** in the **Modify images** window.
+   * Click on **Modify** **(52)**. Another pop up window **import image** will open **(53)** . 
+   * In the **Import image** window, change the **Rotation** **(54)** and ** check Flip Y axis** **(55)**.
+   * Click **OK** **[56]**. 
+   * It may be necessary to move the imported image until it aligns to the SEM image. To move imported image use **CTRL+ALT+left-click and drag**. 
+   * If the image still does not align, repeat the above steps until it aligns.
 
-Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)** in the toolbar under the main viewport window.
+**Note:** Keyboard shortcuts can be found by clicking on the **?** symbol **(57)** in the toolbar under the **main viewport window**.
 
 ![22 Modify imported image](https://github.com/user-attachments/assets/8d3c324c-bd4f-4942-a922-7dc6d7edf78a)
 
 ![23 Change rotation](https://github.com/user-attachments/assets/1fe475c5-c08c-44fe-8c69-636fbee6435b)
 
-**Note:** In the `Image import` window `Pixel size`, `Image centre` and `Rotation` are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
+**Note:** In the **Image import** window **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
 
-32. Once the RL/WF image is aligned to the stub overview EM image **(39)**, click `Create ROI grids` in the `Array` tab of SBEMimage **(40)**. 
+37. Once the RL/WF image is aligned to the stub overview SEM image/Grid 0 overview SEM image **(58)**, click **Create ROI grids** in the **Array** tab of SBEMimage **(59)**. 
 
 ![24 Aligned and createROI](https://github.com/user-attachments/assets/ea67fa98-0abe-4c99-81c0-ddf7f3c5ab6a)
 
-33. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the pixel size needed.
+38. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the pixel size needed **(60)**.
 
 ![25 CreatedROI](https://github.com/user-attachments/assets/7b249531-bc82-4719-9db1-26c2343e4466)
 
-## Imaging high resolution (10 nm pixel size)
+### Imaging high resolution (e.g. 10 nm pixel size)
 
-34. In the `Array` tab of SBEMimage, click on 'Select all' button **(41) ** and then 'Check' button (42) to activate the ROIs. Then, right click on the  'Set' button (43), a pop up box will appear. Perform the following;
-    * Change pixel size to 10 nm
-    * Under Tile size, choose 3840 x 2400
-    * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
-    * Under dwell time, choose 10 us. 
-    * Under bit depth, choose 16 bit.
-    * Click Select grid active and click on save settings for ROI#
-    * Right click and select update all ROIs **
+39. In the **Array** tab of SBEMimage, click on **Select all** button **(61) ** and then **Check** button **(62)** to **activate the ROIs**. Then, right click on the  **Set** button **(63)**, a pop up box will appear **(64)**.
+40. Perform the following;
+    * Change **Pixel size** to **10 nm** **(65)**.
+    * Under **Tile size**, choose **3840 x 2400** **(66)**.
+    * Under **Tile overlap**, the recommended is atleast 9% but these needs to be tested for a tile size  **(67)**
+    * Under **Dwell time**, choose **10 us**  **(68)** 
+    * Under **Image bit depth**, choose **16 bit** **(69)**
+    * Click **Select grid active**  **(70)** click on **save settings for ROI#**  **(71)**.
+    * Click **Close**  **(72)**.
 
 ![26 Highresimaging](https://github.com/user-attachments/assets/686ec4a4-fd8c-49d1-ba39-b837e82d2655)
 
-35. The above step in 34 can also be done as described below. 
+41. **Right click** and select **update all ROIs**  **(73)**.
+
+ The above step in 34 can also be done as described below. 
     * Right click on ROI tile box **(41)**, a pop up box will appear. Perform the following;
     * Change pixel size to 10 nm
     * Under Tile size, choose 3840 x 2400
@@ -207,15 +212,15 @@ Note: Keyboard shortcuts can be found by clicking on the **`?`** symbol **(38)**
 
 ![27 adjustedROIs](https://github.com/user-attachments/assets/00daefe3-ee6e-4948-8c05-04185caf1c5c)
 
-36. Find a cell to focus on near the ROI, zoom in high (40000 to 60000). Perform focus and correct astigmatism if needed.
-37. Under Focus tools button, select ROI#. 
-    * Make sure all the tiles in this ROI are selected (highlighted)
-    * Under ROI, choose tile 1 and click set.
-    * Repeat the above step for all the tiles in this set
+42. Find a cell to focus on near the ROI, zoom in high (20000 to 40000x). Perform **focus** and correct **astigmatism** if needed.
+43. Under **Focus tools** button, select **ROI#**. 
+    * Under ROI#, choose **tile 0** and click **set**. A pop up box will appear, select **get parameters**.
+    * Repeat the above step for all the tiles in this set.
 
-38. Under Main controls button, click start acquisition.
+44. Under Main controls button, click start acquisition.
 
-39. It is possible to acquire multiple ROI at a time. We recommend starting with 5 to 10 ROIs. To do this perform step 35 and 36 for all ROIs. Once done, perform step 37 and assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
+45. It is possible to acquire multiple ROI at a time. We recommend starting with maximum 5 ROIs. To do this perform step 42 and 43 for all ROIs. 
+46. Once done, assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES
 

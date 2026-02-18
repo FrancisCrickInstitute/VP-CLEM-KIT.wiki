@@ -21,7 +21,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
 
-2. Double-click on the **Phenom Pharos User Interface icon** on the desktop to **open Phenom Pharos software**.
+2. **Double-click** on the **Phenom Pharos User Interface icon** on the desktop to open Phenom Pharos software.
 
 <img width="75" height="92" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
 
@@ -31,13 +31,15 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="75" height="92" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
 
-5. The sample will be visible in the microscope optical camera (NavCAM) window.
+5. The sample will be visible in the **microscope optical camera (NavCAM)** window.
 
-![4 NAVCam](https://github.com/user-attachments/assets/0d43e8e7-56e1-4cba-b8e0-8edbf22508c8)
+![NAVCAM](https://github.com/user-attachments/assets/7e292afa-a002-449c-a33e-99c11f243108)
 
-6. **Focus on the sections** using the mouse scroll wheel. Shortcuts are available on the Phenon Pharos user documentation.
+6. **Focus on the sections** using the mouse scroll wheel. 
 
-7. Double-click on the **SBEMimage icon** on the desktop to **open SBEMimage software**.
+    * Shortcuts are available on the Phenom Pharos user documentation.
+
+7. Double-click on the **SBEMimage icon** on the desktop to open SBEMimage software.
 
 <img width="71" height="81" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
 
@@ -51,58 +53,66 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 10. Select configuration **tfs.ini** and press **OK**.
 
-<img width="265" height="370" alt="7 Choose configuration " src="https://github.com/user-attachments/assets/761979fa-b460-4a14-a01b-85bf4a3136f7" />                                                                                                               
+<img width="265" height="370" alt="tfs ini" src="https://github.com/user-attachments/assets/c1d1e3ec-d914-4816-8185-ba5cb78db237" />                                                                                                               
 
 ### Stub overview imaging with the NavCAM optical camera
 
-11. In SBEMimage, select the **Main Controls** tab **(1)**, and then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved.
+11. In **SBEMimage**, click on **Calibration** tab **, a pop up window **"Stage Calibration"** will appear. 
+    * Check that all the calibration values match the ones below. If yes, **click OK**.  
+    * If not, **manually change the values** and **click OK**.
 
-![8 Create a save image folder](https://github.com/user-attachments/assets/4c727049-e670-490a-b7a7-fe0b8700bb6e)
+![8 Stage calibration](https://github.com/user-attachments/assets/3252dd44-a8e9-4eb3-aa78-ad04162682f5)
 
-12. In the toolbar under the **main viewport window**, click the **Image stub** button **(4)**. 
+12. In **SBEMimage**, click on **Main controls** tab **(1)**, then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved.
 
-13. A pop up window, **Acquire Stub Overview** will appear **(5)**. Perform the following steps;  
+![9 Create a folder to save images](https://github.com/user-attachments/assets/f80e94d7-d244-4d4d-ace3-775352e81e1c)
+
+13. In the toolbar under **viewport** window, click the **Image stub** button **(4)**. 
+
+14. A pop up window, **"Acquire Stub Overview"** will appear **(5)**. Perform the following steps;  
     * Check the **LM mode** box. 
     * For **Centre** enter 0 for **X** and 0 for **Y**.
     * For **Grid size** enter 1 for **rows** and 1 for **cols**.
     * For **Magnification**, leave it at 42.    
     * Click **Image stub** to start imaging. 
 
-<img width="246" height="347" alt="9 Acquire Stub" src="https://github.com/user-attachments/assets/1b833ee6-5999-447f-992d-d3380049db3a" />
+<img width="265" height="370" alt="10 Acquire Stub" src="https://github.com/user-attachments/assets/09fa1be3-e98d-472b-992e-12322ca1095e" />
 
-14. The **NavCAM image** will appear in the viewport **(6)**. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
+15. The **NavCAM image** will appear in the viewport **(6)**. 
 
-![10 NavCAM image](https://github.com/user-attachments/assets/3a8e0fd9-4fa5-47bf-8c9c-eef2875018e6)
+16. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
 
-## Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
+![NavCAM image](https://github.com/user-attachments/assets/296e2f7d-d3de-4fea-bcd6-54f7254b3483)
 
-15. **Navigate to the Phenom Pharos Interface**, and click on the **+** symbol **(8)**. This will move the stage from the NavCAM to SEM mode.
+### Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
+
+17. **Navigate to the Phenom Pharos Interface**, and click on the **+** symbol **(8)**. This will move the stage from the NavCAM to SEM mode.
 
 ![11 Phenom Pharos Interface](https://github.com/user-attachments/assets/0f244fa2-1ae2-44c1-80f0-6267c8997d16)
 
-16. Once on the **SEM mode** **(9)**, click on the **down arrowhead** at the top of the Phenom User Interface **(10)**.
+18. Once on the **SEM mode** **(9)**, click on the **down arrowhead** at the top of the Phenom User Interface **(10)**.
 
 ![12 SEM mode](https://github.com/user-attachments/assets/69a7c6a6-1f1d-45ac-bd2b-ae9569e9aa6b)
 
-17. Click on the **Advanced tab** **(11)** and enter the password in order to change the detector settings.
+19. Click on the **Advanced tab** **(11)** and enter the password in order to change the detector settings.
 
 ![13  Advance tab](https://github.com/user-attachments/assets/13926c1c-e1a0-4f51-bc99-73b058274dbb)
 
-18. Under **Accelerated Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
+20. Under **Accelerated Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
 
-19. For the **Detector**, choose **BSD Full** **(14)** and for **Vacuum** chose **high (0.10Pa)** **(15)**. 
+21. For the **Detector**, choose **BSD Full** **(14)** and for **Vacuum** chose **high (0.10Pa)** **(15)**. 
 
 ![14 KV setting](https://github.com/user-attachments/assets/361fb11c-16c7-4a39-b169-9b636a7d5c1e)
 
 **Note:** Detector settings used will depend on the sample preparation protocol, the above settings have been tested for easyIRF samples.
 
-20.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification**(~2000x) **(16)**, adjust the **Focus** **(17)** and **Astigmatism** **(18)**. Then adjust the **Brightness and Contrast** **(19)**.
+22.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification**(~2000x) **(16)**, adjust the **Focus** **(17)** and **Astigmatism** **(18)**. Then adjust the **Brightness and Contrast** **(19)**.
 
 ![15 Setting menu bar](https://github.com/user-attachments/assets/3b6af78d-492e-4504-b505-479389cbf208)
 
-21. Toggle back to **SBEMimage**, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
+23. Toggle back to **SBEMimage**, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
 
-22. A pop up window, **Acquire Stub Overview** will appear **(21)**. Perform the following steps;  
+24. A pop up window, **Acquire Stub Overview** will appear **(21)**. Perform the following steps;  
     * For **Centre** enter 0 for **X** and 0 for **Y**. 
     * For **Grid size** increase the number of **rows** and **cols** to include all sections on the coverslip. A good starting point would be 20 rows x 10 cols, increase or decrease from here.
     * For **Magnification**, leave it at 450. 
@@ -110,11 +120,11 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="1034" height="965" alt="16 EM stub acquire" src="https://github.com/user-attachments/assets/57487785-ab26-4f6d-8317-1ca89032cc81" />
 
-23. **SEM images** will be displayed in the viewport **(22)**.
+25. **SEM images** will be displayed in the viewport **(22)**.
 
 <img width="1043" height="968" alt="17 EM overview image" src="https://github.com/user-attachments/assets/053fd84f-8dca-488c-8724-31172dc777eb" />
 
-24. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(23)**.
+26. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(23)**.
 
 ### Imaging at medium resolution - 200 pixel size (Optional)
 

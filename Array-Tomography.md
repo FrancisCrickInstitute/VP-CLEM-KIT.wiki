@@ -130,21 +130,25 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 28. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(23)**.
 
-### Imaging at medium resolution - 200 pixel size (Optional)
+### Imaging at medium resolution - 100/200 pixel size (Optional)
 
-After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate.
+After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 100/200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate. 
 
-25. Under **Main controls** button **[24]** **tile grids** **[25]** click on the **dropdown arrow** and select **GRID 0** **[26]**.
-26. Click the **tiles settings** button **[27]**, a pop up box for **GRID 0 acquisition settings** will appear **[28]**. 
+25. Under **Main controls** button **[24]**, **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
+26. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
 27. Perform the following steps;  
-    * Under **Size (rows/columns)** **[29]** increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[30]**.
-    * Under **Tile size (px)** choose an appropriate tile size **[31]** (e.g 960 x 600 provides enough resolution to visualise appropriate features).
-    * Under **Tile overlap**, the recommended overlap should be **atleast 9%** but these needs to be tested for a **tile size** **[32]**.                             *   * Under **Pixel size** enter **200 nm** **[33]**.
-    * Under **Dwell time**, choose an appropriate dwell time **[34]** (**2 us** provides enough resolution).
-    * Under **Image bit depth**, should 8 bit **[35]**
-    * Select **Grid active** **[356]** activate the grid, and click on **save settings for GRID 0** **[37]** to save the settings.
+    * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **29**.
+    * Under **Tile size (px)** choose an appropriate tile size. (e.g 1400 x 900 provides enough resolution to visualise appropriate features).
+    * Under **Tile overlap in pixels**, the recommended overlap is **at least 9%** but these needs to be tested for the tile size and pixel size and adjusted accordingly.
+    * Under **Pixel size (nm)** enter **200 nm**.
+    * Under **Dwell time (us)**, choose an appropriate dwell time. **1 us** at this pixel size provided good resolution.
+    * Under **Image bit depth**, leave at **8 bit.
+    * Select **Grid active** * to activate the grid.
+    * Click on **save settings for GRID0** to save the settings.
 
-28. Under **main controls**, click **start acquisition** **[38]***. 
+28. The created **grid** will appear. Make sure the tiles are all selected by
+
+Under **main controls**, click **start acquisition** **[38]***. 
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 

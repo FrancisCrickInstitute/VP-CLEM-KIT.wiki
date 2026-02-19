@@ -151,9 +151,9 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 28. A **grid0 tile** will be created **[30]**. 
 
-29. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear** [31]**, click on **select all tiles in Grid0**
+29. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear** [31]**, click on **select all tiles in Grid0**.
 
-30. Under **main controls**, click **start acquisition** **[32]***. 
+30. Under **main controls**, click **start acquisition** **[32]**. 
 
 ![20  Grid options](https://github.com/user-attachments/assets/e6fc05d4-a50d-4079-968a-cd3ba511be6b)
 
@@ -161,43 +161,51 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 
-32. For the sample being imaged, copy the corresponding overlaid RL/WF image (generated in step 7ii and 7iii of the VP-CLEM-Kit workflow) and the napari-mass json file (generated in step 11 of the VP-CLEM-Kit workflow) into the folder created in step 11.
+32. For the sample being imaged, copy the corresponding **overlaid RL/WF image** (generated in step 7ii and 7iii of the SMLM workflow) and the **napari-mass json file** (generated in step 11 of the Napari workflow) into the folder created in **step 12**.
 
-33. In SBEMimage, select the **Array** tab **(39)** and click the **file browser button** to the right of **Array data file** **(40)**.
+33. In SBEMimage, select the **Array** tab **[33]** and click the **file browser button** to the right of **Array data file** **[34]**.
 
-![18_Open ArrayTab](https://github.com/user-attachments/assets/b20dda1c-6f1a-4551-9e66-c9181198cb63)
+![21 Open ArrayTab](https://github.com/user-attachments/assets/0efe0af2-4832-4e29-b8b4-326235b19cd7)
 
-34. Select the **napari-mass json file** and click **open** to import the file **(41)**.
+34. A pop up window **"Select Array data file** will appear, select the **napari-mass json file** **[35]** and click **open** to import the file **[36]**.
 
-<img width="945" height="587" alt="19_Upload json file" src="https://github.com/user-attachments/assets/a71c8eb1-b20e-43ca-b920-dba9bc67d111" />
+![22 Upload json file](https://github.com/user-attachments/assets/aa70400e-f87a-44b6-ab81-419a5ff767ec)
 
-35. This will generate a **template grid for each ROI**, allowing for settings for each **ROI** to be customisable **(42)**.
+35. This will generate a **template grid for each ROI** corresponding to the **section number**, allowing for settings for each **ROI** to be customisable. It will also generate a **Set/ multiple Sets** (set O, Set 1 etc) corresponding to the number of **regions of interest**.
 
-![20 ROIs template](https://github.com/user-attachments/assets/41833959-9a60-402a-90de-691914941813)
+<img width="800" height="750" alt="23 ROIs template" src="https://github.com/user-attachments/assets/de823ca4-1cd4-475b-93d2-761d19d37b58" />
 
-36. Click the **file browser button** to the right of **Array image file** **(43)**. 
-37. A pop up window called **Import image** will appear **(44)**. Perform the following;
-    * Click the **Folder** icon **(45)** to select and import the RL/WF image file corresponding to the sample in the microscope. 
-    * Enter the **Name/description** **(46)**.
-    * Change the **Transparency** to 50.00 **(47)**. 
-    * Click **OK** **(48)**. 
+36. Click the **file browser button** to the right of **Array image file** **[37]**. 
 
-38. The RL/WF image will be imported and displayed in the main viewport window **(49)**.
+![24 Import LM image](https://github.com/user-attachments/assets/c9f24fe9-29e4-41e1-833c-63f64f799702)
 
-![21 Import RL:WF image](https://github.com/user-attachments/assets/d448b0e0-fa01-431a-a83b-cdfadb2188a8)
+37. A pop up window **"Import image"** will appear **[38]**. Perform the following;
+    * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image" file corresponding to the sample in the microscope. 
+    * The **Name/description** **[40]** should be imported with, if not, give it a name/description.
+    * Change the **Transparency** to 50.00 **[41]**. 
+    * Click **OK** **[42]**. 
 
-39. Rotate the RL/WF image until it is aligned to the EM image as follows:
-   * **Right-click on the RL/WF image**, this will open the **Modify images** pop up window **(50)**.
-   * Select the image name **(51)** in the **Modify images** window.
-   * Click on **Modify** **(52)**. Another pop up window **import image** will open **(53)** . 
-   * In the **Import image** window, change the **Rotation** **(54)** and ** check Flip Y axis** **(55)**.
-   * Click **OK** **[56]**. 
-   * It may be necessary to move the imported image until it aligns to the SEM image. To move imported image use **CTRL+ALT+left-click and drag**. 
-   * If the image still does not align, repeat the above steps until it aligns.
+38. The **Overlaid RL/WF image** will be imported and displayed in the main viewport window **[43]**.
 
-**Note:** Keyboard shortcuts can be found by clicking on the **?** symbol **(57)** in the toolbar under the **main viewport window**.
+![25 Imported image](https://github.com/user-attachments/assets/489969ad-d220-486d-b534-9c893f22a2e9)
 
-![22 Modify imported image](https://github.com/user-attachments/assets/8d3c324c-bd4f-4942-a922-7dc6d7edf78a)
+39. Align the **overlaid RL/WF image** to the **SEM stub image/grid0 as follows;
+
+   * **Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click **Modify imported images**.
+   * This will open a pop up window **"Modify images"** **[45]**.
+   * Select the **image** **[46]**.
+   * Click on **Modify** **[47]**. 
+   * Another pop up window **"Modify images"** will open **[48]**.
+   * Check **Flip Y axis** **[49]**.
+   * Click Apply **[50]**.
+   * Drag the **imported image** to align with the SEM image. To move imported image use **CTRL+ALT+left-click and drag**. 
+
+**Note:** Keyboard shortcuts can be found by clicking on the **?** symbol **(51)** in the toolbar under the **main viewport window**.
+
+40. If the images do not align, repeat the steps **[44] to [48]** to open up the **Modify image** window. Then change the **Rotation angle** **[52]** for finer alignment. 
+41. Click **Apply** when the images have aligned. 
+42. The **aligned image** will be displayed in the viewport.
+
 
 ![23 Change rotation](https://github.com/user-attachments/assets/1fe475c5-c08c-44fe-8c69-636fbee6435b)
 

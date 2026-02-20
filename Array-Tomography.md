@@ -183,6 +183,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 37. A pop up window **"Import image"** will appear **[38]**. Perform the following;
     * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image** file corresponding to the sample on the microscope. 
     * The **Name/description** **[40]** should already be imported. If not, give it a name/description.
+    * The **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, images should must be saved in a suitable format such as **ome.tif**.
     * Change the **Transparency** to 50.00 **[41]**. 
     * Click **OK** **[42]**. 
 
@@ -192,27 +193,32 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 39. Align the **overlaid RL/WF image** to the **SEM stub image/grid0** as follows;
 
-    * Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click on **Modify imported images**.
+    * Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click on **Modify imported images**. 
     * This will open a pop up window **"Modify images"** **[45]**.
     * Select the **image** **[46]**.
     * Click on **Modify** **[47]**. 
     * This will open a pop up window **"Modify image"** **[48]**.
     * Check **Flip Y axis** **[49]**.
     * Click Apply **[50]**. This will flip the **imported image**
-    * Drag the **imported image** to align with the SEM image. To move an imported image use **CTRL+ALT+left-click and drag**. 
+    * Move the **imported image** to align with the SEM image. To move an imported image use **CTRL+ALT+left-click and drag**. 
 
 **Note:** Keyboard shortcuts can be found by clicking on the **?** symbol **(51)** in the toolbar under the **main viewport window**.
 
-40. If the images do not align, repeat the steps **[44] to [48]** to open up the **Modify image** window. Then change the **Rotation angle** **[52]** for finer alignment. 
-41. Click **Apply** when the images have aligned. 
-42. The **aligned image** will be displayed in the viewport.
+![26 Modify imported image](https://github.com/user-attachments/assets/84451c0a-33b6-4783-9ffb-55513b1d7cba)
 
+![27 Modify tab](https://github.com/user-attachments/assets/fd70300b-c48f-4179-a135-179bbb31a0a3)
 
-![23 Change rotation](https://github.com/user-attachments/assets/1fe475c5-c08c-44fe-8c69-636fbee6435b)
+![28 Flip and rotate](https://github.com/user-attachments/assets/26adaa6a-bd46-4f87-b2ac-71a11fba5290)
 
-**Note:** In the **Image import** window **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, save images in a suitable format such as **ome.tif**.
+40. If the images do not align, it maybe necessary to rotate the imported image until it aligns. To do this, perform the following steps;
 
-40. Once the RL/WF image is aligned to the stub overview SEM image/Grid 0 overview SEM image **(58)**, click **Create ROI grids** in the **Array** tab of SBEMimage **(59)**. 
+    * Repeat steps **[39]**,  point 1 - 5 to open up the **Modify image** window. 
+    * Change the **Rotation angle** **[52]**, use smaller increments. 
+    * Click **Apply**. 
+    * Move the ** imported image** to align. 
+    * Repeat the steps above until the images align.
+
+42. Once the images are aligned **[53]**, click **Create ROI grids** in the **Array** tab of SBEMimage **(54)**. 
 
 ![24 Aligned and createROI](https://github.com/user-attachments/assets/ea67fa98-0abe-4c99-81c0-ddf7f3c5ab6a)
 

@@ -63,13 +63,13 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![8 Stage calibration](https://github.com/user-attachments/assets/3252dd44-a8e9-4eb3-aa78-ad04162682f5)
 
-12. In **SBEMimage**, click on **Main controls** tab **(1)**, then in the **Stack Acquisition** **(2)** click the **Settings** button **(3)** and create a folder where images will be saved.
+12. In **SBEMimage**, click on **Main controls** tab **[1]**, then in the **Stack Acquisition** **[2]** click the **Settings** button **[3]** and create a folder where images will be saved.
 
 ![9 Create a folder to save images](https://github.com/user-attachments/assets/f80e94d7-d244-4d4d-ace3-775352e81e1c)
 
-13. In the toolbar under **viewport** window, click the **Image stub** button **(4)**. 
+13. In the toolbar under **viewport** window, click the **Image stub** button **[4]**. 
 
-14. A pop up window, **"Acquire Stub Overview"** will appear **(5)**. Perform the following steps;  
+14. A pop up window, **"Acquire Stub Overview"** will appear **[5]**. Perform the following steps;  
     * Check the **LM mode** box. 
     * For **Centre** enter 0 for **X** and 0 for **Y**.
     * For **Grid size** enter 1 for **rows** and 1 for **cols**.
@@ -78,19 +78,19 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="265" height="370" alt="10 Acquire Stub" src="https://github.com/user-attachments/assets/09fa1be3-e98d-472b-992e-12322ca1095e" />
 
-15. The **NavCAM image** will appear in the viewport **(6)**. 
+15. The **NavCAM image** will appear in the viewport **[6]**. 
 
-16. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(7)**. 
+16. Click **OK** to acknowledge the message once the stub overview acquisition is complete **[7]**. 
 
 ![11  NavCAM image](https://github.com/user-attachments/assets/dc0787a6-4145-4687-b67a-845f6353957d)
 
 ### Stub overview imaging with the electron beam and the back scattered electron (BSE) detector
 
-17. Navigate back to the **Phenom Pharos Interface**, and click on the **+** symbol **(8)**. This will move the stage from the **NavCAM** to **SEM mode**.
+17. Navigate back to the **Phenom Pharos Interface**, and click on the **+** symbol **[8]**. This will move the stage from the **NavCAM** to **SEM mode**.
 
 ![12 Phenom Pharos interface](https://github.com/user-attachments/assets/a9f0b124-dbb3-4960-9744-e27a0dbd45db)
 
-18. Once on the **SEM mode** **(9)**, click on the **down arrowhead** at the top of the Phenom User Interface **(10)**.
+18. Once on the **SEM mode** **[9]**, click on the **down arrowhead** at the top of the Phenom User Interface **[10]**.
 
 ![13 SEM mode](https://github.com/user-attachments/assets/fd54eeec-06b8-4fc5-9474-7584b78747c1)
 
@@ -98,17 +98,17 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 <img width="800" height="750" alt="14  Advance tab" src="https://github.com/user-attachments/assets/381f72b6-94c6-41ea-9254-fb939e5f8ce1" />
 
-20. Click on the **Advanced tab** **(11)** and enter the password in order to change the detector settings.
+20. Click on the **Advanced tab** **[11]** and enter the password in order to change the detector settings.
 
 21. Under **Accelerated Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
 
-22. For the **Detector**, choose **BSD Full** **(14)** and for **Vacuum** chose **high (0.10Pa)** **(15)**. 
+22. For the **Detector**, choose **BSD Full** **[14]** and for **Vacuum** chose **high (0.10Pa)** **[15]**. 
 
 ![15 KV setting](https://github.com/user-attachments/assets/3ea737e4-7386-4fec-97c6-d6be89facb4d)
 
 **Note:** Detector settings used will depend on the sample preparation protocol, the above settings have been tested for easyIRF samples sectioned at 200 nm.
 
-23.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification**(~2000x) **(16)**, adjust the **Focus** **(17)** and **Astigmatism** **(18)**. Then adjust the **Brightness and Contrast** **(19)**. 
+23.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification**(~2000x) **[16]**, adjust the **Focus** **[17]** and **Astigmatism** **[18]**. Then adjust the **Brightness and Contrast** **[19]**. 
 
 24. Increase the **Magnification** to 20 000 to 40 000x, adjust the **Focus**, **Astigmatism** and **Brightness and Contrast**.
 
@@ -116,7 +116,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 25. Toggle back to **SBEMimage**, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
 
-26. A pop up window, **"Acquire Stub Overview"** will appear **(21)**. Perform the following steps;  
+26. A pop up window, **"Acquire Stub Overview"** will appear **[21]**. Perform the following steps;  
     * For **Centre** enter 0 for **X** and 0 for **Y**. 
     * For **Grid size** increase the number of **rows** and **cols** to include all sections on the coverslip. A good starting point would be **20 rows x 10 cols**, increase or decrease from here.
     * For **Magnification**, leave it at 450. 
@@ -124,11 +124,11 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![17 EM stub acquire](https://github.com/user-attachments/assets/4925c3b2-aaa3-4999-8c28-cba154b3b6ee)
 
-27. **SEM images** will be displayed in the viewport **(22)**.
+27. **SEM images** will be displayed in the viewport **[22]**.
 
 ![18 EM overview image](https://github.com/user-attachments/assets/a9f5f7bd-988c-4051-a7f5-2062aead8712)
 
-28. Click **OK** to acknowledge the message once the stub overview acquisition is complete **(23)**.
+28. Click **OK** to acknowledge the message once the stub overview acquisition is complete **[23]**.
 
 ### Imaging at medium resolution - 100/200 pixel size (Optional)
 
@@ -136,42 +136,43 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 25. Under **Main controls** button **[24]**, **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
 26. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
-27. Perform the steps below, the imaging parameters below worked well for a 200 nm pixel size. 
+27. Perform the steps below. The imaging parameters below worked well for a 200 nm pixel size. 
     * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[29]**.
     * Under **Tile size (px)** select **1400 x 900**.
-    * Under **Tile overlap in pixels**, choose **81 px**. 
-**Note:** The recommended overlap is **at least 9%** but this needs to be tested for the **tile size** and **pixel size** and adjusted accordingly. Although the pixel size does not play a role in determine the overlap, it will be important to test if the tile overlap used works well with the chosen pixel size. In this example 126px provided too much overlap, but 81 px worked fine.
+    * Under **Tile overlap in pixels**, choose **81 px**. See the note below for more information.
     * Under **Pixel size (nm)** enter **200 nm**.
     * Under **Dwell time (us)**, choose **1us**.
     * Under **Image bit depth**, leave at **8 bit**.
     * Select **Grid active** to activate the grid.
     * Click on **save settings for GRID0** to save the settings.
 
+**Note:** The recommended tile overlap is **at least 9%** but this needs to be tested for the **tile size** and **pixel size** and adjusted accordingly. Although the pixel size does not play a role in determine the overlap, it will be important to test if the tile overlap used works well with the chosen pixel size. In this example 126px provided too much overlap, but 81 px worked fine.
+
 ![19 Grid settings](https://github.com/user-attachments/assets/76b3a733-b973-45a0-a054-b75f3fa8da8a)
 
 28. A **grid0 tile** will be created **[30]**. 
 
-29. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear** [31]**, click on **select all tiles in Grid0**.
+29. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear **[31]**, click on **select all tiles in Grid0**.
 
 30. Under **main controls**, click **start acquisition** **[32]**. 
 
 ![20  Grid options](https://github.com/user-attachments/assets/e6fc05d4-a50d-4079-968a-cd3ba511be6b)
 
-31. Once completed, the **SEM images** will be displayed in the viewport.
+31. Once the acquisition is completed, **SEM images** will be displayed in the viewport.
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 
-32. For the sample being imaged, copy the corresponding **overlaid RL/WF image** (generated in step 7ii and 7iii of the SMLM workflow) and the **napari-mass json file** (generated in step 11 of the Napari workflow) into the folder created in **step 12**.
+32. For the sample being imaged, copy the corresponding **overlaid RL/WF image** (generated in **step 8iii** of the "lateral stitching and overlay of RF and WF images" in the tomoSTORM workflow) and the **data.mass.json** file (generated in **step 12** of the "annotating section positions and selecting ROIs using napari mass" in the Array tomography workflow) into the folder created in **step 12** of this workflow.
 
 33. In SBEMimage, select the **Array** tab **[33]** and click the **file browser button** to the right of **Array data file** **[34]**.
 
 ![21 Open ArrayTab](https://github.com/user-attachments/assets/0efe0af2-4832-4e29-b8b4-326235b19cd7)
 
-34. A pop up window **"Select Array data file** will appear, select the **napari-mass json file** **[35]** and click **open** to import the file **[36]**.
+34. A pop up window **"Select Array data file"** will appear. Select the **data.mass.json** file **[35]** and click **open** to import the file **[36]**.
 
 ![22 Upload json file](https://github.com/user-attachments/assets/aa70400e-f87a-44b6-ab81-419a5ff767ec)
 
-35. This will generate a **template grid for each ROI** corresponding to the **section number**, allowing for settings for each **ROI** to be customisable. It will also generate a **Set/ multiple Sets** (set O, Set 1 etc) corresponding to the number of **regions of interest**.
+35. This will generate a **template grid for each ROI** corresponding to the **section number**, allowing for imaging settings for each **ROI** to be customisable. It will also generate a **Set/ multiple Sets** (set O, Set 1 etc) corresponding to the number of **regions of interest**.
 
 <img width="800" height="750" alt="23 ROIs template" src="https://github.com/user-attachments/assets/de823ca4-1cd4-475b-93d2-761d19d37b58" />
 
@@ -180,8 +181,8 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 ![24 Import LM image](https://github.com/user-attachments/assets/c9f24fe9-29e4-41e1-833c-63f64f799702)
 
 37. A pop up window **"Import image"** will appear **[38]**. Perform the following;
-    * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image" file corresponding to the sample in the microscope. 
-    * The **Name/description** **[40]** should be imported with, if not, give it a name/description.
+    * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image** file corresponding to the sample on the microscope. 
+    * The **Name/description** **[40]** should already be imported. If not, give it a name/description.
     * Change the **Transparency** to 50.00 **[41]**. 
     * Click **OK** **[42]**. 
 
@@ -189,16 +190,16 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![25 Imported image](https://github.com/user-attachments/assets/489969ad-d220-486d-b534-9c893f22a2e9)
 
-39. Align the **overlaid RL/WF image** to the **SEM stub image/grid0 as follows;
+39. Align the **overlaid RL/WF image** to the **SEM stub image/grid0** as follows;
 
-   * **Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click **Modify imported images**.
-   * This will open a pop up window **"Modify images"** **[45]**.
-   * Select the **image** **[46]**.
-   * Click on **Modify** **[47]**. 
-   * Another pop up window **"Modify images"** will open **[48]**.
-   * Check **Flip Y axis** **[49]**.
-   * Click Apply **[50]**.
-   * Drag the **imported image** to align with the SEM image. To move imported image use **CTRL+ALT+left-click and drag**. 
+    * Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click on **Modify imported images**.
+    * This will open a pop up window **"Modify images"** **[45]**.
+    * Select the **image** **[46]**.
+    * Click on **Modify** **[47]**. 
+    * This will open a pop up window **"Modify image"** **[48]**.
+    * Check **Flip Y axis** **[49]**.
+    * Click Apply **[50]**. This will flip the **imported image**
+    * Drag the **imported image** to align with the SEM image. To move an imported image use **CTRL+ALT+left-click and drag**. 
 
 **Note:** Keyboard shortcuts can be found by clicking on the **?** symbol **(51)** in the toolbar under the **main viewport window**.
 

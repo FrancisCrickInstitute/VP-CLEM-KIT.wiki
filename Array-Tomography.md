@@ -243,7 +243,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
     * Under **Dwell time (us)**, select **0.2 us**.
     * Under **Image bit depth**, leave at **8 bit**.
     * **Grid active** should already be selected, if not **select it**. 
-    * Click on **Save settings for ROI#.
+    * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
 45.  Navigate to **ROI 0.0** **[61]**, and right click. If this is not possible (it is because ROI 0.0 is inside of ROI 1.1), therefore repeat **step 44** to change settings for  **R0I 1.1**. 
@@ -252,27 +252,34 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![32 Propagate settings](https://github.com/user-attachments/assets/d04ae068-4813-4b1c-a043-4eea8e79d22e)
 
-47. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** (in green) across all sections corresponding to region of interest 1 (in red) and 2 (in green) **[64]**. 
+47. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1 (in red) and 2 (in green)** **[64]**. 
 
 ![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
 
-48. SBEMimage does not adjust the number of tiles depending on the pixel size, there this has to be adjusted manually. To do this, perform the following steps;
+48. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism** if needed.
 
-    * First find a cell next to the ROI 0.0 to perform **focus and Astigmatism** if needed.
-    * Open imaging parameters for **ROI 0.0**.
-    * Increase the **number of tiles**, a good staring point would be **3 x 3**. 
-    * Change the bit depth to 8 bit
+49. SBEMimage does not adjust the number of tiles depending on the **pixel size**, therefore this needs to be adjusted manually. To do this, open imaging parameters for **ROI 0.0** and increase the **number of tiles**. A good starting point would be **3 x 3**. 
+  
+**Note:** The above steps adds tiles from the corner and not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
 
+50. Under **Focus tools** button, select **ROI 0.0** and perform the following;
 
-45. Find a cell to focus on near the ROI, zoom in high (20000 to 40000x). Perform **focus** and correct **astigmatism** if needed.
-46. Under **Focus tools** button, select **ROI#**. 
-    * Under ROI#, choose **tile 0** and click **set**. A pop up box will appear, select **get parameters**.
-    * Repeat the above step for all the tiles in this set.
+    * Under **ROI 0.0**, choose **tile 0** and click **set**. A pop up box will appear, select **get parameters**.
+    * Repeat the above step for all the **tiles in this set**.
 
-47. Under Main controls button, click start acquisition.
+51. Under **Main controls** button, click **start acquisition**.
 
-48. It is possible to acquire multiple ROI at a time. We recommend starting with maximum 5 ROIs. To do this perform step 42 and 43 for all ROIs. 
-46. Once done, assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
+52. Once the acquisition is completed, **acquired tile** will be displayed in the viewport.
+
+53. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the Phenom interface, make sure the region of interest is in the centre of the screen, then go back to **SBEMimage**, and use the **stage button** to move to the current location and re-acquire the ROI.
+
+54. Once the ROI is confirmed to be within the tile, change  the **Dwell time (us)** to **10 us** and **Image bit depth**, to **16 bit** and re-acquire the tile.
+
+55. Repeat step **48 to 54** until all the ROIs are acquired. 
+
+56. It is possible to **acquire multiple ROI** at a time. We recommend starting with maximum 5 ROIs. To do this perform step 48 to 54 for all ROIs. 
+
+57. Once done, assess if all the tiles were **acquired optimally**. If yes, you could increase the number of ROIs, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES
 

@@ -138,9 +138,9 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 26. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
 27. Perform the steps below. The imaging parameters below worked well for a 200 nm pixel size. 
     * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[29]**.
-    * Under **Tile size (px)** select **1400 x 900**.
+    * Under **Tile size (px)**, select **1400 x 900**.
     * Under **Tile overlap in pixels**, choose **81 px**. See the note below for more information.
-    * Under **Pixel size (nm)** enter **200 nm**.
+    * Under **Pixel size (nm)**, enter **200 nm**.
     * Under **Dwell time (us)**, choose **1us**.
     * Under **Image bit depth**, leave at **8 bit**.
     * Select **Grid active** to activate the grid.
@@ -183,7 +183,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 37. A pop up window **"Import image"** will appear **[38]**. Perform the following;
     * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image** file corresponding to the sample on the microscope. 
     * The **Name/description** **[40]** should already be imported. If not, give it a name/description.
-    * The **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, images should must be saved in a suitable format such as **ome.tif**.
+    * The **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, images must be saved in a suitable format such as **ome.tif**.
     * Change the **Transparency** to 50.00 **[41]**. 
     * Click **OK** **[42]**. 
 
@@ -210,58 +210,68 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![28 Flip and rotate](https://github.com/user-attachments/assets/26adaa6a-bd46-4f87-b2ac-71a11fba5290)
 
-40. If the images do not align, it maybe necessary to rotate the imported image until it aligns. To do this, perform the following steps;
+40. If the images do not align, it maybe necessary to **rotate the imported image** until it aligns. To do this, perform the following steps;
 
-    * Repeat steps **[39]**,  point 1 - 5 to open up the **Modify image** window. 
+    * Repeat steps **[39]**, point 1 - 5 to open up the **Modify image** window. 
     * Change the **Rotation angle** **[52]**, use smaller increments. 
     * Click **Apply**. 
-    * Move the ** imported image** to align. 
+    * Move the **imported image** to align. 
     * Repeat the steps above until the images align.
 
-42. Once the images are aligned **[53]**, click **Create ROI grids** in the **Array** tab of SBEMimage **(54)**. 
+42. Once the images are aligned **[53]**, click **Create ROI grids** **(54)** in the **Array** tab of SBEMimage. 
 
-![24 Aligned and createROI](https://github.com/user-attachments/assets/ea67fa98-0abe-4c99-81c0-ddf7f3c5ab6a)
+![29 Create ROIs](https://github.com/user-attachments/assets/f73b9095-6b7d-4127-ac46-ee74f99f8e84)
 
-41. This will define/create the ROIs that will be imaged in array tomography mode which can be adjusted depending on the pixel size needed **(60)**.
+41. This will **create ROIs** for **region of interest 1** (indicate in red) **[55]**, and  **region of interest 2** (indicate in green) **[56]** to be imaged in **array tomography mode**, which can be adjusted depending on the **pixel size** needed.
 
-![25 CreatedROI](https://github.com/user-attachments/assets/7b249531-bc82-4719-9db1-26c2343e4466)
+![30 Created ROIs](https://github.com/user-attachments/assets/dc21a8db-f4c5-458b-9a74-382001f0aab8)
 
 ### Imaging high resolution (e.g. 10 nm pixel size)
 
-39. In the **Array** tab of SBEMimage, click on **Select all** button **(61) ** and then **Check** button **(62)** to **activate the ROIs**. Then, right click on the  **Set** button **(63)**, a pop up box will appear **(64)**.
-40. Perform the following;
-    * Change **Pixel size** to **10 nm** **(65)**.
-    * Under **Tile size**, choose **3840 x 2400** **(66)**.
-    * Under **Tile overlap**, the recommended is atleast 9% but these needs to be tested for a tile size  **(67)**
-    * Under **Dwell time**, choose **10 us**  **(68)** 
-    * Under **Image bit depth**, choose **16 bit** **(69)**
-    * Click **Select grid active**  **(70)** click on **save settings for ROI#**  **(71)**.
-    * Click **Close**  **(72)**.
+42. In the **Array** tab of SBEMimage, click on **Select all** button **[57]**, and then click on **Check** button **[58]** to **activate the ROIs**. 
 
-![26 Highresimaging](https://github.com/user-attachments/assets/686ec4a4-fd8c-49d1-ba39-b837e82d2655)
+![31 ActivateROIs](https://github.com/user-attachments/assets/e9544350-21a8-4700-9c13-28833a49df83)
 
-41. **Right click** and select **update all ROIs**  **(73)**.
+43. Right click on the  **Set** button **[59]**, a pop up box will appear **[60]**.
 
- The above step in 34 can also be done as described below. 
-    * Right click on ROI tile box **(41)**, a pop up box will appear. Perform the following;
-    * Change pixel size to 10 nm
-    * Under Tile size, choose 3840 x 2400
-    * Under Tile overlap, the recommended is 12% but these needs to be tested for a pixel size
-    * Under dwell time, should 10 us. 
-    * Under bit depth, should 16 bit
-    * Click Select grid active and click on save settings for ROI #
-    * Right click and select update all ROIs (Propogate properties of ROI to all sections). This will adjust the tile box based on the pixel size.
+44. Perform the following;
+    * Under **ROI**, select **ROI 0.0**
+    * Under **Size (rows and columns)**, leave to the **default**.
+    * Under **Tile size (px)**, select **3840 x 2400**.
+    * Under **Tile overlap in pixels**, choose **216 px**. 
+    * Under **Pixel size (nm)**, enter **10 nm**.
+    * Under **Dwell time (us)**, select **0.2 us**.
+    * Under **Image bit depth**, leave at **8 bit**.
+    * **Grid active** should already be selected, if not **select it**. 
+    * Click on **Save settings for ROI#.
+    * Click **Close**.
 
-![27 adjustedROIs](https://github.com/user-attachments/assets/00daefe3-ee6e-4948-8c05-04185caf1c5c)
+45.  Navigate to **ROI 0.0** **[61]**, and right click. If this is not possible (it is because ROI 0.0 is inside of ROI 1.1), therefore repeat **step 44** to change settings for  **R0I 1.1**. 
 
-42. Find a cell to focus on near the ROI, zoom in high (20000 to 40000x). Perform **focus** and correct **astigmatism** if needed.
-43. Under **Focus tools** button, select **ROI#**. 
+46. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**. Repeat this step for **ROI 0.0**.
+
+![32 Propagate settings](https://github.com/user-attachments/assets/d04ae068-4813-4b1c-a043-4eea8e79d22e)
+
+47. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** (in green) across all sections corresponding to region of interest 1 (in red) and 2 (in green) **[64]**. 
+
+![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
+
+48. SBEMimage does not adjust the number of tiles depending on the pixel size, there this has to be adjusted manually. To do this, perform the following steps;
+
+    * First find a cell next to the ROI 0.0 to perform **focus and Astigmatism** if needed.
+    * Open imaging parameters for **ROI 0.0**.
+    * Increase the **number of tiles**, a good staring point would be **3 x 3**. 
+    * Change the bit depth to 8 bit
+
+
+45. Find a cell to focus on near the ROI, zoom in high (20000 to 40000x). Perform **focus** and correct **astigmatism** if needed.
+46. Under **Focus tools** button, select **ROI#**. 
     * Under ROI#, choose **tile 0** and click **set**. A pop up box will appear, select **get parameters**.
     * Repeat the above step for all the tiles in this set.
 
-44. Under Main controls button, click start acquisition.
+47. Under Main controls button, click start acquisition.
 
-45. It is possible to acquire multiple ROI at a time. We recommend starting with maximum 5 ROIs. To do this perform step 42 and 43 for all ROIs. 
+48. It is possible to acquire multiple ROI at a time. We recommend starting with maximum 5 ROIs. To do this perform step 42 and 43 for all ROIs. 
 46. Once done, assess if all the tiles were acquire optimally. If yes then you could increase the number, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES

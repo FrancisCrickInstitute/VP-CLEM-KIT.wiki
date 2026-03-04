@@ -277,7 +277,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 53. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the **region of interest** is in the **centre of the screen**, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will **indicate the position of the region of interest, drag the tile and place it in the centre in this position** and **re-acquire the ROI**.
 
-![36 Stage Tool](https://github.com/user-attachments/assets/702fa1ff-661a-4e82-baf8-07f932b625c9)
+<img width="800" height="700" alt="36 Stage Tool" src="https://github.com/user-attachments/assets/426b7a2e-524f-4dd9-8f5f-d1816b23f4e4" />
 
 54. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** **[60]** and **re-acquire the tile**.
 

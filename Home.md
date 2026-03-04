@@ -24,9 +24,7 @@ This section contains instructions for preserving fluorescent labels during resi
 
 03. **[The easyIRF protocol for cell monolayers](https://dx.doi.org/10.17504/protocols.io.3byl498x8go5/v1)**  
 
-04. **[The easyIRF protocol for tissue]()**  
-
-05. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
+04. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
 
 
 # TomoSTORM

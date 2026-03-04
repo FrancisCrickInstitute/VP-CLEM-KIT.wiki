@@ -256,28 +256,34 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
 
-48. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism** if needed.
+48. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism**, and brightness and contrast if needed.
 
 49. SBEMimage does not adjust the number of tiles depending on the **pixel size**, therefore this needs to be adjusted manually. To do this, open imaging parameters for **ROI 0.0** and increase the **number of tiles**. A good starting point would be **3 x 3**. 
   
-**Note:** The above steps adds tiles from the corner and not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
+**Note:** The above step adjust tiles from the corner, not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
 
-50. Under **Focus tools** button, select **ROI 0.0** and perform the following;
+50. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following;
 
-    * Under **ROI 0.0**, choose **tile 0** and click **set**. A pop up box will appear, select **get parameters**.
+    * Under **ROI 0.0**, choose **Tile 0** **[67]** and click **set** **[68]**. A pop up box **"Set Focus/Stigm"** will appear **[69]**. Select **Get current parameters for SEM** and click **OK**.
     * Repeat the above step for all the **tiles in this set**.
 
-51. Under **Main controls** button, click **start acquisition**.
+![34 Set WD](https://github.com/user-attachments/assets/5dc5fa34-7670-49af-9281-c48c3b1db788)
 
-52. Once the acquisition is completed, **acquired tile** will be displayed in the viewport.
+51. Under **Main controls** button **[70]**, click **start acquisition** **[71]**.
 
-53. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the Phenom interface, make sure the region of interest is in the centre of the screen, then go back to **SBEMimage**, and use the **stage button** to move to the current location and re-acquire the ROI.
+![35 Acquire](https://github.com/user-attachments/assets/65e55816-e481-48a7-984c-f2451dfe0916)
 
-54. Once the ROI is confirmed to be within the tile, change  the **Dwell time (us)** to **10 us** and **Image bit depth**, to **16 bit** and re-acquire the tile.
+52. Once the acquisition is completed, **acquired tile** will be displayed in the viewport **[72]**.
 
-55. Repeat step **48 to 54** until all the ROIs are acquired. 
+53. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the **region of interest** is in the **centre of the screen**, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will **indicate the position of the region of interest, drag the tile and place it in the centre in this position** and **re-acquire the ROI**.
 
-56. It is possible to **acquire multiple ROI** at a time. We recommend starting with maximum 5 ROIs. To do this perform step 48 to 54 for all ROIs. 
+![36 Stage Tool](https://github.com/user-attachments/assets/702fa1ff-661a-4e82-baf8-07f932b625c9)
+
+54. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** and **re-acquire the tile**.
+
+55. Repeat step **48 to 54** until **all the ROIs are acquired**. 
+
+56. It is possible to **acquire multiple ROIs** at a time. We recommend starting with **maximum of 5 ROIs**. To do this **perform step 48 to 54 for all ROIs**. 
 
 57. Once done, assess if all the tiles were **acquired optimally**. If yes, you could increase the number of ROIs, if no then we advise acquiring ROIs one at a time.
 
@@ -287,13 +293,31 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 The imported array image can be manipulated like regular imported images and moved, rotated and scaled as desired.
 
-_Alternatively_, a landmark calibration can be performed by selecting the 'Image calibration' button. This requires landmarks defined in the array data file, and in the dialog that opens setting corresponding positions using the device stage movement for each corresponding landmark.
-ROI settings can be adjusted for each ROI by selecting the 'Set' button **[35]** each corresponding column
+_Alternatively_, a landmark calibration can be performed by selecting the **Image calibration** button. This requires landmarks defined in the array data file, and in the dialog that opens setting corresponding positions using the device stage movement for each corresponding landmark.
+ROI settings can be adjusted for each ROI by selecting the **Set** button **[59]** in each corresponding column.
 
 ### Activating ROI tiles
 
-ROI grid tiles can be activated by selecting the desired Section/ROIs in the table or using the 'Select all' button. The selected ROIs grid tiles can then be activated with the 'Check' button.
+ROI grid tiles can be activated by selecting the desired Section/ROIs in the table or using the **Select all** button. The selected ROIs grid tiles can then be activated with the **Check** button.
 
 ###  Imaging
 
-All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting Acquire Grid or Acquire Tile.
+All active ROI grid tiles can be imaged by starting acquisition normally, or alternatively a single grid or tile can be imaged by right-clicking these and selecting **Acquire Grid** or **Acquire Tile**.
+
+### Troubleshooting
+
+**How to calculate percentage overlap in pixels:**
+
+Example: 9% overlap for a tile size of 3840 x 2400
+
+Step 1: Calculate width overlap:
+3840 px x 0.09 = 345.6 px
+
+Step 2: Calculate height overlap:
+2400 px x 0.09 = 216 px
+
+Because only one value can be entered, here we used 216 px because 345.6 px provided too much overlap for the 10 nm pixel size. 
+
+**Image acquisition:**
+When imaging, if the acquisition stops half-way or does not acquire at all, you may need to click **reset** under the **main controls**, and select **yes** on the pop up box to **confirm the reset**. Another pop up box will appear to **clear all acquired images**, select **no** here as this will clear everything on the view port including the stub images and imported images. If the acquisition issues persists, find the folder where the images are saved and delete the folder generated for the ROI you are trying to acquire and click acquire again.
+ 

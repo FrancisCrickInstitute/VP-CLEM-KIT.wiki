@@ -279,7 +279,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![36 Stage Tool](https://github.com/user-attachments/assets/702fa1ff-661a-4e82-baf8-07f932b625c9)
 
-54. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** and **re-acquire the tile**.
+54. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** **[60]** and **re-acquire the tile**.
 
 55. Repeat step **48 to 54** until **all the ROIs are acquired**. 
 
@@ -310,14 +310,13 @@ All active ROI grid tiles can be imaged by starting acquisition normally, or alt
 
 Example: 9% overlap for a tile size of 3840 x 2400
 
-Step 1: Calculate width overlap:
-3840 px x 0.09 = 345.6 px
+     * Step 1: Calculate width overlap: 3840 px x 0.09 = 345.6 px
 
-Step 2: Calculate height overlap:
-2400 px x 0.09 = 216 px
+     * Step 2: Calculate height overlap: 2400 px x 0.09 = 216 px
 
 Because only one value can be entered, here we used 216 px because 345.6 px provided too much overlap for the 10 nm pixel size. 
 
 **Image acquisition:**
+
 When imaging, if the acquisition stops half-way or does not acquire at all, you may need to click **reset** under the **main controls**, and select **yes** on the pop up box to **confirm the reset**. Another pop up box will appear to **clear all acquired images**, select **no** here as this will clear everything on the view port including the stub images and imported images. If the acquisition issues persists, find the folder where the images are saved and delete the folder generated for the ROI you are trying to acquire and click acquire again.
  

@@ -19,7 +19,7 @@ stress, personal injuries due to increased flammability and explosion hazards. E
 * Superglue
 * Blu Tack
 * Parafilm
-* 13 mm square Indium Tin Oxide (ITO)-coated coverslips
+* 14 mm square Indium Tin Oxide (ITO)-coated coverslips
 * Paperclips
 * 90 degree diamond trimming knife (Diatome)
 * 45 degree Ultra-Histo Jumbo Knife (Diatome)

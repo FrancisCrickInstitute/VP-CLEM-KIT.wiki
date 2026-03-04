@@ -3,9 +3,9 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Materials
 * SEM stub gripper tweezers
 * Gloves
-* 13x13 mm ITO-coated coverslip containing post-stained easyIRF sections prepared as described in this wiki.
+* 14x14 mm ITO-coated coverslip containing post-stained easyIRF sections prepared as described in this wiki.
 
-**Note:** If you are using a 22x22 mm ITO, this will need to be cut smaller as the stage movement of the Phenom Pharos is limited. Therefore we advise using the 13x13 mm or cutting the 22x22 mm ITO before picking up sections to avoid breaking the ITO where the sections are. 
+**Note:** If you are using a 22x22 mm ITO, this will need to be cut smaller as the stage movement of the Phenom Pharos is limited. Therefore we advise using the 14x14 mm or cutting the 22x22 mm ITO before picking up sections to avoid breaking the ITO where the sections are. 
  
 ## Equipment
 * Phenom Pharos desktop scanning electron microscope  

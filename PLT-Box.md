@@ -27,7 +27,7 @@ A first version of the board was designed for testing the premises (light intens
 
 The PLT Box Control System is a purpose-built electronics platform designed for controlled UV illumination in cryogenic microscopy workflows. Built around the ESP32 microcontroller, this system integrates precision LED control, multi-point temperature monitoring, safety interlocks, and comprehensive data logging into a compact, research-ready package.
 
-Developed by the Viral Pathogens CLEM-KIT team, this system enables reproducible UV treatment protocols with full environmental monitoring and traceability.
+Developed by the VP-CLEM-KIT team, this system enables reproducible UV treatment protocols with full environmental monitoring and traceability.
 
 ---
 

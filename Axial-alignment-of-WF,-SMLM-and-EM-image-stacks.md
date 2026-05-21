@@ -85,7 +85,7 @@ For sections requiring manual adjustments:
 2. **Transform the section**  
    - Click on Layers.
    - Right-click the image and press `T` (or select **Transform**).  
-   - Drag the image to align to one another. It may be necessary to rotate the image rotate for it to align (using the rotation tool, circle with two arms). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
+   - Drag the image to align to one another. It may be necessary to rotate the image rotate for it to align (using the rotation tool, circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
    - Press `Enter` or **Apply Transform** to save changes.  
 <img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 

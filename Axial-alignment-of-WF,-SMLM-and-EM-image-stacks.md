@@ -78,14 +78,15 @@ TrakEM2 also allows automatic alignment, which can be helpful before manual adju
 For sections requiring manual adjustments:  
 
 1. **Adjust individual sections**  
-   - Scroll to the image you want to transform.  
+   - Scroll to the image you want to transform (e.g section 2).  
    - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
 <img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
 2. **Transform the section**  
    - Click on Layers.
+   - Right click on the section above it (e.g section1)and set channel as green.
    - Right-click the image and press `T` (or select **Transform**).  
-   - Drag the image to align to one another. It may be necessary to rotate the image rotate for it to align (using the rotation tool, circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
+   - Drag the red channel to align to the green channel. It may be necessary to rotate the image to align it using the rotation tool (circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
    - Press `Enter` or **Apply Transform** to save changes.  
 <img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 

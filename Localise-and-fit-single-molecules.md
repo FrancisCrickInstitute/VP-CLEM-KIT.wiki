@@ -38,7 +38,7 @@ This will open a window.
 
 5. **Set Localization Parameters**: Go to `Analyze > Parameters`. Use the "Preview" feature to see how the parameters affect the image.
 
-<img width="300" alt="picasso_params" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/51c80659-9882-48ec-b7b7-a30a0c956be1">
+<img width="300" alt="picasso_parameters" src="https://github.com/user-attachments/assets/d0ca3ea9-7d9f-44de-a169-684a6dc13723" />
 
 6. Once the correct parameters are set, click on `Analize > Localize`. After the analysis is finished, save the results in `File > Save localizations`.
 

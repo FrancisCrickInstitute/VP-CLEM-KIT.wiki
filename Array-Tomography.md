@@ -262,10 +262,12 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
   
 **Note:** The above step adjust tiles from the corner, not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
 
-50. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following;
+50. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following to set the working distance (WD);
 
     * Under **ROI 0.0**, choose **Tile 0** **[67]** and click **set** **[68]**. A pop up box **"Set Focus/Stigm"** will appear **[69]**. Select **Get current parameters for SEM** and click **OK**.
     * Repeat the above step for all the **tiles in this set**.
+
+Note: On the latest SBEMimage version, it is possible to get the WD of all tiles at once by selecting for example ROI 0.0 and click set. A pop up box **"Set Focus/Stigm"** will appear, select **Get current parameters for SEM** and click **OK**. This will get the WD for all the tiles in this ROI. Repeat this step for all the ROIs.
 
 ![34 Set WD](https://github.com/user-attachments/assets/5dc5fa34-7670-49af-9281-c48c3b1db788)
 

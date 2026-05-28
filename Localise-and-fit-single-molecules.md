@@ -109,17 +109,17 @@ The examples provided here are based on the documentation provided in https://pi
 To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters should be written in the form `-parameter_name parameter_value`.  Picasso will analyse the folder and process all `*.ome.tif` files in the folder. If the files have consecutive names (e.g., `File.ome.tif`, `File_1.ome.tif`, `File_2.ome.tif`), they will be treated as one. For instance, the following command will analyse all the Files within the folder `/path-to-folder/storm_1/` with the following selected example parameters (the unmentioned parameters are set to default values): 
 
 - Method "integrated gaussian" (mle)
-- Gradient 1000
-- Baseline 100
-- Sensitivity 0.458
-- Quantum Efficiency 0.82
-- Box length 27 pixels
-- Pixel Size 65nm
+- Gradient 2000
+- Baseline 32
+- Sensitivity 0.546
+- Quantum Efficiency 0.85
+- Box length 11 pixels
+- Pixel Size 145nm 
 
 Example command:
 
 ```
-python -m picasso localize /path-to-folder/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+python -m picasso localize /path-to-folder/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 ```
 
 This command will analyse the files in the folder and save the localisation files with and without drift correction.
@@ -137,9 +137,9 @@ To run several folders in a row, one option is to create a bash script.
 ```
 conda activate localize_render
 
-python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 
-python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 ```
 
 3. In the folder of the file, set the file as executable by running
@@ -163,9 +163,9 @@ To run several folders in a row, one option is to create a bash script.
 ```
 conda activate localize_render
 
-python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+python -m picasso localize /path-to-folder1/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 
-python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 1000 -bl 100 -s 0.458 -qe 0.82 -b 27 --pixelsize 65 --suffix _mle
+python -m picasso localize /path-to-folder2/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 ```
 
 3. Open Windows PowerShell (https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows)

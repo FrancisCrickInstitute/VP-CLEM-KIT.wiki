@@ -51,8 +51,8 @@ BigWarp need all the functionalities of the mouse, therefore it is convenient to
 2. Press **Space** to enter landmark mode.
 3. Click the feature in the SR image to create a landmark.
 4. Exit landmark mode pressing **Space** and find the same feature in the EM image.
-5. Repeat until 4 or more landmarks are set.
-6. Press **T** and **F** to transform and overlay the images.
+5. Repeat until 4 or more landmarks are set. If you are working with 3D data, add 4 landmarks on each section throughout the 3D stack.
+6. Press **T** and **F** to transform and overlay the images. An affine transformations has been tested and works better for this array sections.
 
 <img width="1506" alt="Screenshot 2024-06-17 at 17 36 18" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e036b1d2-441e-44c1-8dd9-b5393bf69dda">
 

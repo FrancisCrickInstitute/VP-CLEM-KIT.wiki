@@ -1,33 +1,34 @@
-The UV CryoCooler consists of an of the shelf compressor based portable cooler boxes, modified with custom electronics. The electronics are design to be manufactured as a single board but can be snapped into two boards; the controller PCB and the LED panel PCB. The two panels can then be connected together with an A to A, 60 pin,  FPC cable thus keeping as much of the heat producing electronics on the outside of cooler box. 
+Progressive Lowering of Temperature (PLT) is a method for low temperature dehydration of biological cells and tissues using solvents such as ethanol or acetone. Dehydration of the sample as the temperature drops from 4°C to -20°C is followed by infiltration with a methacrylate resin such as LR White at -20°C, and then by UV polymerisation of the resin at -20°C, before returning the sample to room temperature for sectioning and imaging. PLT is used as part of the EasyIRF protocol to preserve fluorescence into resin for post-embedding correlative light and electron microscopy. The PLT Box replaces the automated freeze substitution unit and liquid nitrogen normally used for In Resin Fluorescence protocols, making the EasyIRF protocol cheaper and more accessible for light microscopy facilities and low resource situations. 
+
+The PLT Box consists of an off-the-shelf compressor-based portable cooler box, modified with custom electronics. The electronics are designed to be manufactured as a single board, which can then be snapped into two boards: the controller Printed Circuit Board (PCB) and the LED panel PCB. The two panels can then be connected together with an A to A, 60 pin, FPC cable thus keeping as much of the heat producing electronics on the outside of cooler box.  
+
 
 <img width="302" height="198" alt="alpicool" src="https://github.com/user-attachments/assets/6e3f12ad-046c-4f68-bed9-fefb0f60b56e" />
-<img width="244" height="198" alt="philips" src="https://github.com/user-attachments/assets/84e4977b-7ff2-4d1e-a739-caadaf1861b1" />
+<img width="244" height="198" alt="philips" src="https://github.com/user-attachments/assets/84e4977b-7ff2-4d1e-a739-caadaf1861b1" /> 
 
 
-Two cooler boxes have been tested; An Alpicool C9 and a Philips TB5301. They both performed similarly with the Philips reaching -20 faster. The cooler boxes need to be slightly modified to allow for the mounting of the LED panel.  
+Two cooler boxes have been tested: An Alpicool C9 and a Philips TB5301. They both performed similarly with the Philips reaching -20 °C faster. The cooler boxes need to be slightly modified to allow for the mounting of the LED panel.  
 
-The Printed Circuit Board (PCB) design files can be found in [documentation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics)
+The PCB design files can be found in [documentation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics).
 
-A first version of the board was designed for testing the premises (light intensity, temperatures, curing times) while a second version was designed to address findings from the first. In particular it addresses:
-* on board modulation of the LED intensity
-* smaller (in dimensions) LED panel with more a dense LED pattern
-* on board 3 point temperature monitoring
-* Safety features: Thermal fuses, UV interlock an smart control
+A first version of the board was designed for testing the premises (light intensity, temperatures, curing times) while a second version was designed to address findings from the first, specifically:
+* On board modulation of the LED intensity
+* Smaller (in dimensions) LED panel with a denser LED pattern
+* On board 3-point temperature monitoring
+* Safety features: Thermal fuses, UV interlock and smart control
 <img width="597" height="374" alt="v1" src="https://github.com/user-attachments/assets/c134c37c-9260-4754-9f62-9d3e742b1845" />
 <img width="229" height="438" alt="v2" src="https://github.com/user-attachments/assets/b7ec7990-14fa-4593-9904-1b599c72e5a7" />
 
 
 # PLT Box Control System
 
-**Precision UV Illumination for Cryogenic Sample Preparation**
+**Precision UV illumination for progressive lowering of temperature sample preparation**
 
 ---
 
 ## Overview
 
-The PLT Box Control System is a purpose-built electronics platform designed for controlled UV illumination in cryogenic microscopy workflows. Built around the ESP32 microcontroller, this system integrates precision LED control, multi-point temperature monitoring, safety interlocks, and comprehensive data logging into a compact, research-ready package.
-
-Developed by the VP-CLEM-KIT team, this system enables reproducible UV treatment protocols with full environmental monitoring and traceability.
+The PLT Box Control System is a purpose-built electronics platform designed for controlled UV illumination in PLT workflows. Built around the ESP32 microcontroller, this system integrates precision LED control, multi-point temperature monitoring, safety interlocks, and comprehensive data logging into a compact, research-ready package. Developed by the VP-CLEM-KIT team, this system enables reproducible sample preparation protocols to be run with full environmental monitoring and traceability.
 
 ---
 
@@ -43,17 +44,17 @@ Developed by the VP-CLEM-KIT team, this system enables reproducible UV treatment
 
 ## Ordering the Assembled PCBs
 
-To order the assembled circuit boards download the Manufacturing Files from the link above and follow this [guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards)
+To order the assembled circuit boards download the Manufacturing Files from the link above and follow this [guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards).
 
 ---
 ## Other Components to Order
 
 ### Power supply
 The contoller board is meant to be used with a [Mean Well GST220A24-R7B
-](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) power supply. The powersupply can also power the freezer (most compressor automotive freezers accept 12 to 24V) via dedicated screw terminals.
+](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) power supply. The power supply can also power the freezer (most compressor automotive freezers accept 12 to 24V) via dedicated screw terminals.
 
-### Stand-offs
-It's is highly recommended to mount the light panel to the lid of the freezer using [stand-offs](https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0225/25558529) in order to provide enough convection cooling though the back of the panel board. 
+### Stand-offs for LED panel mounting
+It is highly recommended to mount the lED panel to the lid of the freezer using [stand-offs](https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0225/25558529) in order to provide enough convection cooling though the back of the panel board. 
 
 ---
 ## Key Features
@@ -289,11 +290,10 @@ For PCB fabrication, see [Gerber Files](https://github.com/FrancisCrickInstitute
 
 ## Applications
 
-- Cryogenic sample vitrification UV treatment
-- Photoactivation protocols at low temperature
-- UV sterilization with temperature monitoring
-- Controlled photopolymerization
-- Research UV exposure with full data logging
+- Controlled temperature drop from 4°C to -20°C for PLT protocols
+- Hold at -20°C during resin infiltration
+- UV polymerisation of resins at -20°C
+- Full data logging
 
 ---
 

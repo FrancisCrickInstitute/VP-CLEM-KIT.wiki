@@ -102,7 +102,7 @@ Note: We advise to draw sections annotation from the first section to the last o
 
 Note: If the sections annotation were not drawn in order, from section 1 to the end, it is possible to modify the sections order using the instructions in step 19, otherwise proceed to step 24 to define the regions of interest. 
 
-19. To re-order sections, elect one of the shape modification modes **(R)**.
+19. To re-order sections, select one of the shape modification modes **(R)**.
 20. In the napari-mass plugin controls layer window, select the sample tab **(S)** then check the order mode checkbox **(T)** to activate    it.
 21. The current position of a section in the overall order will be shown by a numeric label in the centre of each section **(U)**.
 

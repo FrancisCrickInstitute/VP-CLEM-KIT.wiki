@@ -161,7 +161,7 @@ To reconstruct the stitched image, use the following ImageJ macro inside the FIJ
    Click OK
    On the pop-up window, choose uncompressed for the compression type.
    Click OK. 
-9. The image will be saved as .ome.tif, which will be used for downstream analysis in Napari and SBEMimage.
+9. The image will be saved as .ome.tif, which will be used for downstream analysis in napari and SBEMimage.
 
 ![image](https://github.com/user-attachments/assets/a603aaa5-fd1c-4ebc-926f-49d9dd0c6e65)
 

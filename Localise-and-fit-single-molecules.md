@@ -106,7 +106,7 @@ Watch this video to get started with the various steps of the process explained 
 
 The examples provided here are based on the documentation provided in https://picassosr.readthedocs.io/en/latest/cmd.html, which should be consulted in case of doubt or to do a different approach.
 
-To batch process a folder simply type the folder name (or drag in drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters should be written in the form `-parameter_name parameter_value`.  Picasso will analyse the folder and process all `*.ome.tif` files in the folder. If the files have consecutive names (e.g., `File.ome.tif`, `File_1.ome.tif`, `File_2.ome.tif`), they will be treated as one. For instance, the following command will analyse all the Files within the folder `/path-to-folder/storm_1/` with the following selected example parameters (the unmentioned parameters are set to default values): 
+To batch process a folder simply type the folder name (or drag and drop into the console), e.g. `python -m picasso localize foldername parameters`. Parameters should be written in the form `-parameter_name parameter_value`.  Picasso will analyse the folder and process all `*.ome.tif` files in the folder. If the files have consecutive names (e.g., `File.ome.tif`, `File_1.ome.tif`, `File_2.ome.tif`), they will be treated as one. For instance, the following command will analyse all the Files within the folder `/path-to-folder/storm_1/` with the following selected example parameters (the unmentioned parameters are set to default values): 
 
 - Method "integrated gaussian" (mle)
 - Gradient 2000
@@ -127,7 +127,7 @@ This command will analyse the files in the folder and save the localisation file
 For a step by step workflow for batch processing a folder, please follow the steps below.
 
 1. Drag and drop the folder with the images to be analysed in the console.
-2. Perform step 1 - 5 under the **Process the blinking image** above.
+2. Perform step 1 - 5 under **Process the blinking image** above.
 3. Open TextEdit document and copy the command below.
 
 ```

@@ -78,7 +78,7 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
     1. **Install Python**  
    Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.  
     2. **Localise and fit single molecules**  
-   Follow this guide to [Localise and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#1-spot-localization)  
+   Follow this guide to [Localise and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules)  
     3. **Filter localisations and render the image**  
     Use this [Jupyter notebook](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/LM/filter_render.ipynb) to filter localisations, perform analysis, and save rendered images at different magnifications.
     For an explanation of these steps, refer to the [filtering and rendering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#2-filter-localisations-and-render-images)

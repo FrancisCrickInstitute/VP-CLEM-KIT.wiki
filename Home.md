@@ -55,19 +55,19 @@ Once the individual components are assembled, configure the system for imaging b
     2. **Imaging serial easyIRF sections at low magnification in Reflected Light (RL) and Widefield Fluorescence (WF) modes**  
 Tiled low-magnification (10x) images provide an overview of the serial section positions and enable the user to select regions of interest (ROIs) containing fluorescent labels. Learn how to use &mu;Manager’s MicroMagellan plugin for tiling and image acquisition: [Imaging serial easyIRF sections at low magnification in RL and WF modes](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#imaging-serial-easyirf-sections-at-low-magnification-in-reflected-light-rl-and-widefield-fluorescence-wf-modes)
 
-    2. **Lateral stitching and overlay of RL and WF images**  
+    3. **Lateral stitching and overlay of RL and WF images**  
 Stitching of individual low-magnification (10x) tiles generates RL and WF overview images, which are then overlaid to assist with location of ROIs and navigation of the sample in light and electron microscopes. [Lateral stitching and overlay of RL and WF images](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#lateral-stitching-and-overlay-of-rl-and-wf-images)
 
-    3. **Power titration for imaging in single molecule localisation microscopy (SMLM) mode**  
+    4. **Power titration for imaging in single molecule localisation microscopy (SMLM) mode**  
 Fluorescent proteins and Alexa dyes blink when embedded in resin, so super resolution can be achieved using SMLM. In order to determine the optimal power density for SMLM acquisitions, a power titration should be conducted for each sample type: [Power titration for imaging in SMLM mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#power-titration-for-imaging-in-single-molecule-localisation-microscopy-smlm-mode)
 
-    4. **Imaging an ROI at high magnification in WF mode**  
+    5. **Imaging an ROI at high magnification in WF mode**  
 Each ROI is imaged using WF at high magnification (100x) before acquiring SMLM data. The 100x WF images can be aligned to EM images for 'standard resolution' volume CLEM and also used as a guide for the overlay of SMLM images onto EM images for super resolution volume CLEM: [Imaging an ROI at high magnification in WF mode](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#imaging-an-roi-at-high-magnification-in-wf-mode)
 
-    5. **Imaging the same ROI using SMLM acquisition**  
+    6. **Imaging the same ROI using SMLM acquisition**  
 After imaging an ROI on a section, the ROI can be imaged using SMLM to achieve super resolution: [Imaging the same ROI using SMLM acquisition](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#imaging-the-same-roi-using-smlm-acquisition) 
   
-    6. **Repeat steps 11 and 12 for each section containing the ROI**  
+    7. **Repeat steps v and vi for each section containing the ROI**  
 The process of imaging the ROI at 100x in WF mode and then in SMLM mode is repeated for each section that contains the ROI to build up a series of images through the ROI volume.
 
 08. **SMLM reconstruction**  

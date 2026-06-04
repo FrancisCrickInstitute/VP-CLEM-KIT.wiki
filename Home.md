@@ -16,7 +16,7 @@ The wiki provides a step-by-step guide to setting up and performing experiments 
 
 Whether you’re new to CLEM or an expert in the field, this resource covers everything you need to get you started.
 
-# Sample preparation
+# A. Sample preparation
 
 This section contains instructions for preserving fluorescent labels during resin embedding using the easy In Resin Fluorescence (easyIRF) protocol, and for cutting the resulting easyIRF blocks into ultrathin serial sections for downstream imaging with light and electron microscopes.
 
@@ -29,7 +29,7 @@ This section contains instructions for preserving fluorescent labels during resi
 04. **[Protocol for serial sectioning easyIRF blocks](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Serial-sectioning-of-easyIRF-blocks)**  
 
 
-# TomoSTORM
+# B. TomoSTORM
 
 TomoSTORM is an open-source microscope based on the _openFrame_ modular microscope system, customised for imaging serial easyIRF sections in reflected light (RL), widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities in array tomography format.
 
@@ -98,7 +98,7 @@ This step aligns serial images into an image stack that represents the volume of
        For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#manual-alignment-with-trakem2) 
 
 
-# Array tomography 
+# C. Array tomography 
 Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari, the [**napari-microscopy array section setup (napari-mass)** plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#napari-mass-plugin), to enable the user to select sections and fluorescent ROIs in the reflected light (RL) and widefield fluorescence (WF) images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
 
 10. **Installing napari and the napari-mass plugin**  
@@ -122,7 +122,7 @@ To image large ROIs with sufficient resolution to see intracellular structures, 
 16. **EM Image processing: Manual axial alignment of EM image stacks**  
 To create an aligned stack from the serial EM images, use the TrakEM2 plugin in FIJI. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#manual-alignment-with-trakem2)
 
-# Correlative image processing: Overlay of LM and EM images  
+# D. Correlative image processing: Overlay of LM and EM images  
 
 The previous steps will have generated aligned image stacks from WF, SMLM and EM imaging modes. The final step in the workflow is to align the WF images to the EM images to create a volume CLEM dataset, and the SMLM images to the EM images to create a super resolution volume CLEM dataset.
 

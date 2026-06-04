@@ -1,8 +1,8 @@
-The basic requirement for this pipeline is to have Python installed on the computer. One option is to install a package manager that will install python for us. Currently, the best and fastest package managers are Conda (https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) and Mamba (https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). Nevertheless. other ways to install Python can be used if desired.
+The basic requirement for this pipeline is to have Python installed on the computer. One option is to install a package manager that will install Python for us. Currently, the best and fastest package managers are Conda (https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) and Mamba (https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). Nevertheless, other ways to install Python can be used if desired.
 
 ### Using Mamba
 
-To install python from scratch, read the section on "How to install Mamba" in the Mamba documentation, or follow the instructions at https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer. 
+To install Python from scratch, read the section on "How to install Mamba" in the Mamba documentation, or follow the instructions at https://github.com/conda-forge/miniforge. Download the installer for Miniforge3 for the specific architecture of the computer. 
 
 Once installed, the command prompt will display the word (base) in front of every prompt, indicating that the environment by default is the base environment, containing the basic libraries to work with Python and is not meant for coding. Python and Mamba allow creation of environments, which are isolated "coding" spaces that enable the installation of more advanced libraries. These environments allow you to start afresh without affecting fundamental components if something goes wrong.
 

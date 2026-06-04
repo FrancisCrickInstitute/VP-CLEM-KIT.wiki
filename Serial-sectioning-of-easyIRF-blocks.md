@@ -56,9 +56,9 @@ Watch this [video](https://www.volumeem.org/trainings-and-tutorials.html) for a 
 ### Mounting the resin block for sectioning
 5. Use a small piece of Blu Tack (or similar) **(A, indicated by arrow)** to attach the resin block **(A, indicated by green square)** to the top of the sample chuck in the ultramicrotome **(A, indicated by asterisk)**, and use the binoculars to check that the cell monolayer is facing upwards **(B)**. It may be necessary to move the block with respect to the light source to see the cells. 
 6. **SAFETY CRITICAL** Once it has been confirmed that the surface with the cells is facing upwards, place the block on a parafilm and on a flat surface and cut out a small piece of the block (~ 2 mm x 2 mm) using a razor blade **(C)**.
-7. **SAFETY CRITICAL** Select a blank resin block and use sandpaper to roughen the top surface on which the sample will be mounted to aid attachment **(D)**. Fine dust from resin is toxic, follow local safety rules.
-8. **SAFETY CRITICAL** Secure the blank resin block into sample holder chuck of the ultramicrotome, and attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue **(E)**.
-9. Leave to set
+7. **SAFETY CRITICAL** Select a blank resin block and use sandpaper to roughen the top surface on which the sample will be mounted to aid attachment **(D)**. Fine dust from resin is toxic, wear appropriate PPE and follow local safety rules.
+8. **SAFETY CRITICAL** Secure the blank resin block into the sample holder chuck of the ultramicrotome, and attach the piece of resin block cell-side-up onto the rough top surface of the blank resin block using superglue **(E)**.
+9. Leave to set.
 
 <img width="670" height="523" alt="prepare block for trimming" src="https://github.com/user-attachments/assets/bfbfe576-14fa-46ca-8c06-5a387cc9a40b" />
 
@@ -91,7 +91,7 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 <img width="465" height="326" alt="glow discharge" src="https://github.com/user-attachments/assets/58169e68-ab31-4628-a154-88f734d855b3" />
 <img width="644" height="217" alt="5bii" src="https://github.com/user-attachments/assets/8191181d-782a-4beb-a27c-69136f92ae2c" />
 
-19. Rinse the ITO-coated coverslip with water using a pressurised syringe to remove any dust.
+19. Rinse the ITO-coated coverslip with water using a syringe to remove any dust.
 20. Place the ITO-coated coverslip into the boat with the coated glow-discharged side facing up and fill the boat with water.  
 
 <img width="343" height="324" alt="insert ITO and fill water" src="https://github.com/user-attachments/assets/c2531980-55c1-4d90-9bf6-8f22bf74b46e" />
@@ -100,7 +100,7 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 
 <img width="288" height="388" alt="Draft cover" src="https://github.com/user-attachments/assets/61db548a-aa91-4532-bc49-5cd116ecb64a" />
 
-22. Cut section ribbons at 200 nm section thickness at a cutting speed of 0.8 mm/sec.
+22. Cut section ribbons at e.g. 200 nm section thickness at a cutting speed of 0.8 mm/sec.
 23. Once complete, stop the cutting and remove the draft cover. 
 24. Using an eyelash; 
     * Loosen any sections attached on the diamond knife by running the eyelash at the back of diamond knife. 
@@ -110,11 +110,11 @@ For detailed instructions on cutting ultrathin serial sections for array tomogra
 <img width="380" height="381" alt="10_move sections_" src="https://github.com/user-attachments/assets/4f9ffab9-52a6-425c-a1d4-9d305922f669" />
 
 
-25. Once the sections are secure to the back of the ITO, slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
+25. Once the sections are secured to the back of the ITO, slowly remove the water from the knife boat using a syringe. The section ribbons should land on the ITO-coated coverslip. If they move, use the eyelash to keep the section ribbons in place.  
 26. Carefully remove the ITO-coated coverslip using tweezers. 
 
 <img width="271" height="390" alt="11_Pickup ITO" src="https://github.com/user-attachments/assets/4da2e098-30f4-4449-982d-8276a40a1eba" />
 
-27. Leave the coverslip to air dry in the dark. Then, place the coverslip in the petri dish lined with parafilm and store in the dark at 4°C.  
+27. Leave the coverslip to air dry in the dark. Then, place the coverslip in a petri dish lined with Parafilm and store in the dark at 4°C.  
 
 Note: Sections can be stored and imaged for at least 2 weeks after cutting (possibly longer). However, we advise to image them within 48 h as the fluorescence signal may decline over time. This is especially important if performing single molecule localisation microscopy.

@@ -6,12 +6,12 @@ There are various ways to install SBEMimage, mainly using the Windows installer,
 ### Windows installer
 
 Following the Windows installer instructions provided above will install the main release version of SBEMimage.
-Phenom Pharos support will be included in the main Windows installer version NEWER THEN 2020.12.
+Phenom Pharos support will be included in the main Windows installer version NEWER THAN 2020.12.
 
 ### Git clone
 
 This involves using git clone as also described in the above installation instructions.
-The ['main'](https://github.com/SBEMimage/SBEMimage) branch of SBEMimage will only support Phenom Pharos in the release LATER THEN 2020.12.
+The ['main'](https://github.com/SBEMimage/SBEMimage) branch of SBEMimage will only support Phenom Pharos in the release LATER THAN 2020.12.
 Alternatively, the ['dev'](https://github.com/SBEMimage/SBEMimage/tree/dev) branch should be used to clone for Phenom Pharos support.
 
 For reference

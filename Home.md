@@ -70,6 +70,7 @@ After imaging an ROI on a section, the ROI can be imaged using SMLM to achieve s
     7. **Repeat steps v and vi for each section containing the ROI**  
 The process of imaging the ROI at 100x in WF mode and then in SMLM mode is repeated for each section that contains the ROI to build up a series of images through the ROI volume.
 
+<a name="Section8SMLM"></a>
 08. **SMLM reconstruction**  
 After SMLM acquisition, the data must be reconstructed to generate localisations.
     

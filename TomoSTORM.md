@@ -92,7 +92,7 @@ To install and operate OpenAF, follow the instructions in the [OpenAF GitHub rep
 
 TomoSTORM is a microscopy approach that combines a single molecule localisation microscopy (SMLM) technique called Stochastic Optical Reconstruction Microscopy (STORM) with array tomography. TomoSTORM is possible because fluorescent proteins and dyes blink in resin when samples are embedded using the easyIRF sample preparation protocol. 
 
-in the 'Sample Preparation' section of this wiki, we described how easyIRF blocks are cut into serial section ribbons, with each section having a thickness of ~50-200 nm. These sections are collected onto a conductive indium tin oxide (ITO)-coated coverslip. 
+In the 'Sample Preparation' section of this wiki, we described how easyIRF blocks are cut into serial section ribbons, with each section having a thickness of ~50-200 nm. These sections are collected onto a conductive indium tin oxide (ITO)-coated coverslip. 
 
 For imaging on the tomoSTORM microscope, the ITO-coated coverslip is attached to a custom metal microscope slide holder using no-residue tape. The custom metal microscope slide holder is a piece of metal with the same height, width and length dimensions as a standard microscope slide, but with a central rectangle removed. The width of this hole needs to be a few mm smaller than the width of the coverslip. The ITO coverslip should be orientated so that the sections, located on one side of the ITO, are positioned inside the central cavity (shown below). The slide holder is then placed onto the xy stage slide-holder insert, with the sections facing downwards towards the objective. 
 

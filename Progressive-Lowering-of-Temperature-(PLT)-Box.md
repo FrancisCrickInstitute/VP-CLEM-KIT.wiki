@@ -305,7 +305,7 @@ For PCB fabrication, see [Gerber Files](https://github.com/FrancisCrickInstitute
 | Hardware Version | V2 |
 | Firmware Version | V5.20 |
 | Document Date | January 2025 |
-| Team | CLEM-KIT |
+| Team | VP-CLEM-Kit |
 
 ---
 

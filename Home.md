@@ -6,6 +6,8 @@ The VP-CLEM-Kit (Visual Proteomics Correlative Light and Electron Microscopy Kit
 
 The VP-CLEM-Kit can thus reveal the location of proteins in cells and tissues, which can give information about their function in health and disease, and also aid in location of rare biological events for ultrastructural analysis. In the accompanying paper, we demonstrate the utility of the VP-CLEM-Kit by imaging subcellular organelles in HeLa cells, the alpha-synuclein protein aggregates that cause Parkinson's Disease in cortical neurons, and the endothelial cells of blood vessels in biopsies from patients affected by kidney transplant rejection.
 
+Preprint: https://www.biorxiv.org/content/10.1101/2025.04.08.647770v1
+
 CLEM workflows are normally conducted by expert electron microscopists due to the complexities of sample preparation and the requirement for special rooms to house sensitive electron microscopes. The VP-CLEM-Kit is designed to increase access to CLEM since it can used in light microscopy facilities and lower resource settings. The VP-CLEM-Kit also adds technical advances in resolution and volume for CLEM, making it a useful addition to electron microscopy facilities, whether new to CLEM or existing experts.
 
 This wiki contains information about the various steps of the workflow, with links provided in the menu to the right of this page.

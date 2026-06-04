@@ -1,4 +1,4 @@
-This guide explains how to align stacks of images acquired from widefield fluorescence (WF), single molecule localisation microscopy (SMLM), and electron microscopy (EM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**.
+This guide explains how to align stacks of images acquired from widefield fluorescence (WF), single molecule localisation microscopy (SMLM), and electron microscopy (EM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**. Stacks can be aligned automatically or manually and sometimes the combination of both. First try to align the stacks automatically using either **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**, if the results are unsatisfactory try manual alignment with TrakEM2.
 
 ## Requirements
 
@@ -10,9 +10,9 @@ Make sure you have the following software and plugins installed:
 
 This guide provides a step-by-step example using WF images, but the same process applies to SMLM and EM images. For more challenging cases, consult the plugin documentation.
 
-# Automatic alignment with StackReg or Linear Stack Alignment with SIFT
+# Automatic alignment with StackReg, Linear Stack Alignment with SIFT and TrakEM2
 
-## Steps for automatic alignment
+## Steps for automatic alignment with StackReg and Linear Stack Alignment with SIFT
 
 1. **Prepare images**  
    Organise the images into a single folder. The file names should include numbers indicating the order of the sections.  
@@ -38,13 +38,9 @@ This guide provides a step-by-step example using WF images, but the same process
 2. Keep the default parameters and choose **Rigid** as the expected transformation.  
 3. Check the alignment results. If unsatisfactory, tweak the parameters and re-run.
 
----
+## Aligning with TrakEM2
 
-# Manual Alignment with TrakEM2
-
-If automatic alignment doesn't provide satisfactory results, you can manually align images using TrakEM2.  
-
-## Preparation
+### Preparation
 
 1. **Organize the stack**  
    - Create a new folder containing the image stack.  
@@ -61,23 +57,29 @@ If automatic alignment doesn't provide satisfactory results, you can manually al
    - Right-click in the workspace and choose **Import > Import Stack**.  
 
 <img width="500" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
+  
+5. After importing the stack, right-click on the workspace and select **Align > Least Squares > Align Layers**. 
+6. Choose the range of slices to process (first and last). It is important to choose a good reference slice for alignment. 
+7. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation.
+---
 
+# Manual Alignment with TrakEM2
 
-5. **Unlink sections**  
+If automatic alignment doesn't provide satisfactory results, you can manually align images using TrakEM2 using landmarks or moving sections on top of one another. It is also possible to combine results obtained with automatic alignment with TrakEM2 with manual steps for finer adjustments.  
+
+8.  After importing stacks in step 4,  **Unlink sections**  
    - To independently transform sections, right-click on the image and select **Link > Unlink All**.
 
-## Automatic alignment in TrakEM2
-
-TrakEM2 also allows automatic alignment, which can be helpful before manual adjustments:  
-1. After importing the stack, right-click on the workspace and select **Align > Least Squares > Align Layers**.  
-2. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters.  
-3. Choose a good reference slice for alignment.  
-
-## Manual alignment in TrakEM2
+In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
 
 For sections requiring manual adjustments:  
 
-1. **Adjust individual sections**  
+9. **Adjust individual sections with landmarks** 
+  - Right-click on the workspace and select **Align > Align Layers with landmarks**. 
+  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks in per section.
+
+
+10. Another way to **Adjust individual sections**  
    - Scroll to the image you want to transform (e.g section 2).  
    - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
 <img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">

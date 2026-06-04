@@ -77,7 +77,6 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
     
     1. **Install Python**  
    Follow [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Installing-Python) to install Python and set up the required environment.  
-
     2. **Localise and fit single molecules**  
    Follow this guide to [Localise and fit single molecules](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#1-spot-localization)  
     3. **Filter localisations and render the image**  

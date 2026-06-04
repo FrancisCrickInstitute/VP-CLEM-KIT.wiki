@@ -176,7 +176,7 @@ Procedure:
 3. Measure the area illuminated at the sample. This can be done using the camera, which has been pixel calibrated.
 4. Keep the number of frames and exposure time constant across all sections. (Typical exposure time: ~30 ms; may vary with fluorophore.)
 5. Vary the Excitation Power by adjusting the laser power incrementally across sections, covering the full dynamic range. Slower increments may be used at higher power levels. Approximately 10 levels could be chosen. Calculate power density as laser power divided by the illuminated area (e.g., W/cm²).
-6. Process each acquisition using the standard localisation pipeline (see [https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki#tomostorm](#Section8SMLM). The quantities to assess are: 
+6. Process each acquisition using the standard localisation pipeline (see Home page Section 8: SMLM reconstruction). The quantities to assess are: 
     - Average signal intensity.
     - Frame-by-frame blinking behaviour.
     - Background fluorescence.
@@ -208,7 +208,7 @@ After optimising the power density for SMLM acquisition and acquiring a 100x WF 
 3. The power density should be set and exposure on the camera. Ensure the autofocus is on and continuously correcting for drift during the acquisition.
 4. With the power density set and laser on, wait until enough of the fluorophores have entered into the dark state, such that the structure being imaged is disappearing and fluorophores do not overlap. This can take from tens of seconds to a few minutes, depending on the sample and the power settings used.
 5. Once the required blinking level has been reached, the acquisition can be started.
-6. In general, at least 10000 frames are needed to achieve a reasonable SMLM reconstruction. A larger number of frames can increase the amount of photons reaching the sensor and potentially increase the resolution, but this comes at the cost of increasing data size, so a compromise needs to be chosen. Also, the fluorescence can photobleach over time, so there may be less information in later frames.
+6. In general, at least 10,000 frames are needed to achieve a reasonable SMLM reconstruction. A larger number of frames can increase the amount of photons reaching the sensor and potentially increase the resolution, but this comes at the cost of increasing data size, so a compromise needs to be chosen. Also, the fluorescence can photobleach over time, so there may be less information in later frames.
 7. Once the acquisition is complete, the laser can be turned off.  
 
 The process of acquiring a 100x WF image and an SMLM acquisition can be repeated across all sequential serial sections that contain the ROI, to generate a full fluorescence image volume for the structure at high resolution and super resolution. 

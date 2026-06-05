@@ -10,7 +10,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Equipment
 * Phenom Pharos desktop scanning electron microscope  
 
-## Serial easyIRF sections on the Phenom Pharos desktop SEM
+## Imaging serial easyIRF sections on the Phenom Pharos desktop SEM
 **Note:** To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
 
 ## Procedure:

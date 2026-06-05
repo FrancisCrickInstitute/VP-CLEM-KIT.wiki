@@ -4,27 +4,24 @@ Make sure you have the following software and plugins installed:
 - [FIJI](https://imagej.net/software/fiji/)
 - [BigWarp plugin](https://imagej.net/plugins/bigwarp) 
 
-This manual is orientative and shows a limited example. For further information or for different cases, we recommend looking the previuous documentation.
-
 In this case we will apply the method to the overlay between super-resolution and electron microscopy images, but the same steps can be applied to any other pair of images.
 
 # Prepare SR images
 
 1. **Adjust Contrast and Bit Depth**:
 
-To have enough contrast in the overlayed images, we need comparable contrast in the images to overlay. For that reason, we first set the bit depth and contrast of the SR image.
+To have enough contrast in the overlaid images, we need comparable contrast in the images to overlay. For that reason, we first set the bit depth and contrast of the SR image.
 
   - Open the folder as a virtual stack (see Z-alignment guide).
-  - Navigate to Image > Adjust > Brightness/Contrast and adjust the contrast (e.g., set the maximum to 0.5). Ensure the brightest pixel of interest is not saturated (i.e. is bellow the maximum value)
+  - Navigate to Image > Adjust > Brightness/Contrast and adjust the contrast (e.g., set the maximum to 0.5). Ensure the brightest pixel of interest is not saturated (i.e. is below the maximum value).
 
 <img width="400" alt="fiji_maxvalue" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/c6a98624-7821-4590-b5a1-a31ac09c60b8">
 
-3.	Convert the image to 8-bit via **Image > Type > 8-bit**. If higher bit depth is needed, select 16-bit. We usually keep the WF image at 16 bits to refine the contrast better and because it has a smaller number of pixels and is therefore lighter.
-4.	Duplicate and create new stack
-5.	Work with this stack
+2.	Convert the image to 8-bit via **Image > Type > 8-bit**. If higher bit depth is needed, select 16-bit. We usually keep the WF image at 16 bits to refine the contrast better and because it has a smaller number of pixels and is therefore lighter.
+3.	Duplicate and create new stack, from now on work with this stack
 
-2. **Optional: Filter Background**:
-At this point, we can we can improve the SR image with a simple background substraction. 
+4. **Optional: Filter Background**:
+At this point, we can we can improve the SR image with a simple background subtraction. 
 
 * Measure the mean intensity of background features (e.g., dust artifacts).
 * Select ROI and navigate to **Analyze > Measure** to store the mean value.
@@ -45,14 +42,14 @@ Once the contrast is set in both images, we can transform them.
 
 ## BigWarp Process
 
-BigWarp need all the functionalities of the mouse, therefore it is convenient to use a mouse instead of a trackpad for this process. You can find all the needed controls and shortcuts [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).
+BigWarp needs all the functionalities of a mouse, therefore it is convenient to use a mouse instead of a trackpad for this process. You can find the controls and shortcuts [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls).
 
 1. Identify a feature recognizable in both images.
 2. Press **Space** to enter landmark mode.
 3. Click the feature in the SR image to create a landmark.
 4. Exit landmark mode pressing **Space** and find the same feature in the EM image.
 5. Repeat until 4 or more landmarks are set. If you are working with 3D data, add 4 landmarks on each section throughout the 3D stack.
-6. Press **T** and **F** to transform and overlay the images. An affine transformations has been tested and works better for this array sections.
+6. Press **T** and **F** to transform and overlay the images. An affine transformation has been tested and works better for arrays of sections.
 
 <img width="1506" alt="Screenshot 2024-06-17 at 17 36 18" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e036b1d2-441e-44c1-8dd9-b5393bf69dda">
 
@@ -62,12 +59,12 @@ BigWarp need all the functionalities of the mouse, therefore it is convenient to
 
 ### Notes:
 
-- Landmarks can be adjusted by dragging in landmark mode or deleted via right-click.
+- Landmarks can be adjusted by dragging in landmark mode or deleted via right-click on the mouse.
 - Typically, 4–5 landmarks suffice; excessive landmarks may introduce artifacts.
 
-### Apply landmarks for several images
+### Apply landmarks to several images
 
-When overlaying two stacks that are already aligned, the landmarks for the transformation of two images can be stored and applied sequentially to all the sections of the stack.
+When overlaying two stacks that are already aligned, the landmarks for the transformation of two images can be stored and applied sequentially to all sections of the stack.
 
 1. Save landmarks after aligning one section via **File > Export Landmarks**.
 2. For other sections, import landmarks via **File > Import Landmarks** after the images are opened with BigWarp.
@@ -101,9 +98,9 @@ Once the images are transformed, we are ready to overlay them.
 
 ## Overlay order 
 
-Normally we want to align the highest resolution measurement in first place (for instance, if we want to align EM and WF, the highest resolution is EM). Then we use BigWarp to transform the lower resolution sections (in this case, the WF) to overlap with the higher resolution (EM).
+Normally we want to align the highest resolution measurement in the first step (for instance, if we want to align EM and WF, the highest resolution is EM). Then we use BigWarp to transform the lower resolution sections (in this case, the WF) to overlap with the higher resolution (EM).
 
-Then, when they are overlayed, as the EM is aligned, and the WF is overlayed to the EM, it will be overlayed too.
+Then, when they are overlaid, as the EM is aligned, and the WF is overlaid to the EM, it will be overlaid too.
 
 ## Scaling Lower Resolution Images
 

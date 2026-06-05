@@ -105,6 +105,8 @@ Array tomography is a technique for slicing a sample into serial ultrathin secti
 10. **Installing napari and the napari-mass plugin**  
 The user should first download and install napari, and then install the napari-mass plugin following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#napari-and-napari-mass-installation)  
 
+<a name="Annotate"></a>
+
 11. **Annotating section positions and selecting fluorescent ROIs using napari-mass**  
 The RL and WF images from the tomoSTORM microscope are loaded into napari-mass, allowing the user to outline the sections and select fluorescent ROIs. This results in positional information that can be loaded into the EM software to target ROIs for array tomography. Follow [this protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#create-a-napari-mass-project) to create a napari-mass project, annotate sections and select fluorescent ROI in napari-mass for array tomography. 
 

@@ -130,23 +130,23 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 28. Click **OK** to acknowledge the message once the stub overview acquisition is complete **[23]**.
 
-### Imaging at medium resolution - 100/200 pixel size (Optional)
+### Optional: Imaging at medium resolution (100 nm to 200 nm pixel size) 
 
-After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 100/200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate. 
+After ribbon mapping and before imaging regions of interest (ROIs) at higher resolution, it might be necessary to map sections at higher resolution (e.g. 100 nm to 200 nm pixel size) to visualise required features and to make sure that the ROI placement is accurate. 
 
-29. Under **Main controls** button **[24]**, **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
+29. Under the **Main controls** button **[24]**, in **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
 30. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
 31. Perform the steps below. The imaging parameters below worked well for a 200 nm pixel size. 
-    * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[29]**.
+    * Under **Size (rows/columns)**, increase the number of **rows and columns** to include all the section ribbons, using the **SEM stub image** as a guide **[29]**.
     * Under **Tile size (px)**, select **1400 x 900**.
     * Under **Tile overlap in pixels**, choose **81 px**. See the note below for more information.
     * Under **Pixel size (nm)**, enter **200 nm**.
-    * Under **Dwell time (us)**, choose **1us**.
+    * Under **Dwell time (us)**, choose **1 us**.
     * Under **Image bit depth**, leave at **8 bit**.
     * Select **Grid active** to activate the grid.
     * Click on **save settings for GRID0** to save the settings.
 
-**Note:** The recommended tile overlap is **at least 9%** but this needs to be tested for the **tile size** and **pixel size** and adjusted accordingly. Although the pixel size does not play a role in determine the overlap, it will be important to test if the tile overlap used works well with the chosen pixel size. In this example 126px provided too much overlap, but 81 px worked fine.
+**Note:** The recommended tile overlap is **at least 9%** but this needs to be tested for the **tile size** and **pixel size** and adjusted accordingly. Although the pixel size does not play a role in determining the overlap, it will be important to test if the selected tile overlap works well with the chosen pixel size. In this example 126 px provided too much overlap, but 81 px worked fine.
 
 ![19 Grid settings](https://github.com/user-attachments/assets/76b3a733-b973-45a0-a054-b75f3fa8da8a)
 

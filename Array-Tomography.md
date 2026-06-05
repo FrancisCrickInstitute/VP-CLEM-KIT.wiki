@@ -218,15 +218,15 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Move the **imported image** to align. 
     * Repeat the steps above until the images align.
 
-45. Once the images are aligned **[53]**, click **Create ROI grids** **(54)** in the **Array** tab of SBEMimage. 
+45. Once the images are aligned **[53]**, click **Create ROI grids** **[54]** in the **Array** tab of SBEMimage. 
 
 ![29 Create ROIs](https://github.com/user-attachments/assets/f73b9095-6b7d-4127-ac46-ee74f99f8e84)
 
-46. This will **create ROIs** for **region of interest 1** (indicate in red) **[55]**, and  **region of interest 2** (indicate in green) **[56]** to be imaged in **array tomography mode**, which can be adjusted depending on the **pixel size** needed.
+46. This will **create ROIs** for **region of interest 1** (indicated in green) **[55]**, and  **region of interest 2** (indicated in red) **[56]** to be imaged in **array tomography mode**, which can be adjusted depending on the **pixel size** needed.
 
 ![30 Created ROIs](https://github.com/user-attachments/assets/dc21a8db-f4c5-458b-9a74-382001f0aab8)
 
-### Imaging high resolution (e.g. 10 nm pixel size)
+### Imaging at high resolution (e.g. 10 nm pixel size)
 
 47. In the **Array** tab of SBEMimage, click on **Select all** button **[57]**, and then click on **Check** button **[58]** to **activate the ROIs**. 
 
@@ -234,7 +234,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
 
 48. Right click on the  **Set** button **[59]**, a pop up box will appear **[60]**.
 
-49. Perform the following;
+49. Perform the following:
     * Under **ROI**, select **ROI 0.0**
     * Under **Size (rows and columns)**, leave to the **default**.
     * Under **Tile size (px)**, select **3840 x 2400**.
@@ -246,44 +246,44 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
-50.  Navigate to **ROI 0.0** **[61]**, and right click. If this is not possible (it is because ROI 0.0 is inside of ROI 1.1), therefore repeat **step 44** to change settings for  **R0I 1.1**. 
+50.  Navigate to **ROI 0.0** **[61]** and right click. If this is not possible because ROI 0.0 is inside ROI 1.1, repeat **step 45** to change settings for **R0I 1.1**. 
 
 51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**. Repeat this step for **ROI 0.0**.
 
 ![32 Propagate settings](https://github.com/user-attachments/assets/d04ae068-4813-4b1c-a043-4eea8e79d22e)
 
-52. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1 (in red) and 2 (in green)** **[64]**. 
+52. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1** and **region of interest 2 [64]**. 
 
 ![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
 
-53. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism**, and brightness and contrast if needed.
+53. Find a cell to **focus on** near **ROI 0.0**, zoom in to high magnification (e.g. 20,000x to 40,000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism**, and adjust **brightness and contrast** if needed.
 
 54. SBEMimage does not adjust the number of tiles depending on the **pixel size**, therefore this needs to be adjusted manually. To do this, open imaging parameters for **ROI 0.0** and increase the **number of tiles**. A good starting point would be **3 x 3**. 
   
-**Note:** The above step adjust tiles from the corner, not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
+**Note:** The above step adjusts tiles from the corner, not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at longer dwell time.  
 
-55. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following to set the working distance (WD);
+55. Under the **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following to set the working distance (WD):
 
     * Under **ROI 0.0**, choose **Tile 0** **[67]** and click **set** **[68]**. A pop up box **"Set Focus/Stigm"** will appear **[69]**. Select **Get current parameters for SEM** and click **OK**.
     * Repeat the above step for all the **tiles in this set**.
 
-Note: On the latest SBEMimage version, it is possible to get the WD of all tiles at once by selecting for example ROI 0.0 and click set. A pop up box **"Set Focus/Stigm"** will appear, select **Get current parameters for SEM** and click **OK**. This will get the WD for all the tiles in this ROI. Repeat this step for all the ROIs.
+Note: On the latest SBEMimage version, it is possible to get the WD of all tiles at once by selecting e.g. ROI 0.0 and clicking **set**. A pop up box **"Set Focus/Stigm"** will appear, select **Get current parameters for SEM** and click **OK**. This will get the WD for all the tiles in this ROI. Repeat this step for all ROIs.
 
 ![34 Set WD](https://github.com/user-attachments/assets/5dc5fa34-7670-49af-9281-c48c3b1db788)
 
-56. Under **Main controls** button **[70]**, click **start acquisition** **[71]**.
+56. Under the **Main controls** button **[70]**, click **start acquisition** **[71]**.
 
 ![35 Acquire](https://github.com/user-attachments/assets/65e55816-e481-48a7-984c-f2451dfe0916)
 
-57. Once the acquisition is completed, **acquired tile** will be displayed in the viewport **[72]**.
+57. Once the acquisition is complete, the acquired tile will be displayed in the viewport **[72]**.
 
-58. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the **region of interest** is in the **centre of the screen**, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will **indicate the position of the region of interest, drag the tile and place it in the centre in this position** and **re-acquire the ROI**.
+58. Check that the required ROI is within the tile. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the region of interest is in the centre of the screen, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will indicate the position of the region of interest. Drag the tile and place it in the centre in this position and **re-acquire the ROI**.
 
 <img width="800" height="700" alt="36 Stage Tool" src="https://github.com/user-attachments/assets/426b7a2e-524f-4dd9-8f5f-d1816b23f4e4" />
 
 59. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** **[60]** and **re-acquire the tile**.
 
-60. Repeat step **53 to 59** until **all the ROIs are acquired**. 
+60. Repeat step **53 to 59** until all the ROIs are acquired. 
 
 61. It is possible to **acquire multiple ROIs** at a time. We recommend starting with **maximum of 5 ROIs**. To do this **perform step 53 to 59 for all ROIs**. 
 
@@ -320,5 +320,5 @@ Because only one value can be entered, here we used 216 px because 345.6 px prov
 
 **Image acquisition:**
 
-When imaging, if the acquisition stops half-way or does not acquire at all, you may need to click **reset** under the **main controls**, and select **yes** on the pop up box to **confirm the reset**. Another pop up box will appear to **clear all acquired images**, select **no** here as this will clear everything on the view port including the stub images and imported images. If the acquisition issues persists, find the folder where the images are saved and delete the folder generated for the ROI you are trying to acquire and click acquire again.
+When imaging, if the acquisition stops half-way or does not acquire at all, you may need to click **reset** under the **main controls**, and select **yes** on the pop up box to **confirm the reset**. Another pop up box will appear to **clear all acquired images**, select **no** here as this will clear everything on the view port including the stub images and imported images. If the acquisition issues persist, find the folder where the images are saved and delete the folder generated for the ROI you are trying to acquire and click acquire again.
  

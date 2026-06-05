@@ -68,25 +68,22 @@ This guide provides a step-by-step example using WF images, but the same process
 If automatic alignment doesn't provide satisfactory results, you can manually align images using TrakEM2 using landmarks or moving sections on top of one another. It is also possible to combine results obtained with automatic alignment with TrakEM2 with manual steps for finer adjustments.  
 
 8.  After importing stacks in step 4,  **Unlink sections**  
-   - To independently transform sections, right-click on the image and select **Link > Unlink All**.
-
-In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
+   - To independently transform sections, in the **Patches** mode, unlink sections by unchecking the chain symbol below the thumbnail on the left hand side or right-click and select **Link > Unlink All**.
 
 For sections requiring manual adjustments:  
 
-9. **Adjust individual sections with landmarks** 
+9. **Align individual sections with landmarks** 
   - Right-click on the workspace and select **Align > Align Layers with landmarks**. 
-  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks per section.
+  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks in per section.
 
-
-10. Another way to **Adjust individual sections**  
-   - Scroll to the image you want to transform (e.g section 2).  
-   - In **Patches** mode, unlink the section by unchecking the chain icon or selecting **Link > Unlink All**, and click on the chain symbol below the thumbnail on the left hand side.
+10. Or **Adjust individual sections by moving sections**  
+   - Scroll to the image you want to transform/align (e.g section 2).  
+  
 <img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
 
 2. **Transform the section**  
    - Click on Layers.
-   - Right click on the section above it (e.g section 1) and set channel as green.
+   - Right click on the section above it (e.g section1)and set channel as green.
    - Right-click the image and press `T` (or select **Transform**).  
    - Drag the red channel to align to the green channel. It may be necessary to rotate the image to align it using the rotation tool (circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
    - Press `Enter` or **Apply Transform** to save changes.  

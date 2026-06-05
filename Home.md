@@ -90,7 +90,7 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
    Note: For more information on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#about-magnification-in-smlm)
 
 09. **Axial alignment of WF, SMLM and EM image stacks**  
-This step aligns serial images into an image stack that represents the volume of the sample. There are several approaches that can be used. Ensure you have downloaded the [required plugins](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#requirements).  
+This step [aligns serial images](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks) into an image stack that represents the volume of the sample. There are several approaches that can be used. Ensure you have downloaded the [required plugins](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#requirements).  
  
     1. **Automatic alignment using FIJI plugins**  
        Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#automatic-alignment-with-stackreg-or-linear-stack-alignment-with-sift)

@@ -13,7 +13,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 ## Imaging serial easyIRF sections on the Phenom Pharos desktop SEM
 **Note:** To our knowledge, at the time of upload of the VP-CLEM-Kit paper to BioRxiv in 2025, the Phenom Pharos was the only desktop SEM with a field emission gun, making it suitable for imaging subcellular structure in low contrast ultrathin easyIRF sections. The Phenom Pharos is user friendly and suitable for deployment in a standard lab space, making it accessible to light microscopy facilities and low resource settings. However, for electron microscopists using the VP-CLEM-Kit workflow to perform super-resolution volume CLEM in a well resourced EM facility, any floor-standing field emission gun SEM with a suitable backscattered electron detector can be used for imaging, using either a manual procedure for imaging serial sections, or commercial software for array tomography if available on the system, or by controlling array tomography acquisition with SBEMimage through the application programming interface if available.
 
-## Procedure:
+## Procedure
 
 ### Loading the sample
 
@@ -57,7 +57,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ### Stub overview imaging with the NavCAM optical camera
 
-11. In **SBEMimage**, click on **Calibration** tab **, a pop up window **"Stage Calibration"** will appear. 
+11. In **SBEMimage**, click on **Calibration** tab, a pop up window **"Stage Calibration"** will appear. 
     * Check that all the calibration values match the ones below. If yes, **click OK**.  
     * If not, **manually change the values** and **click OK**.
 
@@ -67,7 +67,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![9 Create a folder to save images](https://github.com/user-attachments/assets/f80e94d7-d244-4d4d-ace3-775352e81e1c)
 
-13. In the toolbar under **viewport** window, click the **Image stub** button **[4]**. 
+13. In the toolbar under the **viewport** window, click the **Image stub** button **[4]**. 
 
 14. A pop up window, **"Acquire Stub Overview"** will appear **[5]**. Perform the following steps;  
     * Check the **LM mode** box. 
@@ -90,7 +90,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 ![12 Phenom Pharos interface](https://github.com/user-attachments/assets/a9f0b124-dbb3-4960-9744-e27a0dbd45db)
 
-18. Once on the **SEM mode** **[9]**, click on the **down arrowhead** at the top of the Phenom User Interface **[10]**.
+18. Once in the **SEM mode** **[9]**, click on the **down arrowhead** at the top of the Phenom User Interface **[10]**.
 
 ![13 SEM mode](https://github.com/user-attachments/assets/fd54eeec-06b8-4fc5-9474-7584b78747c1)
 
@@ -100,7 +100,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 20. Click on the **Advanced tab** **[11]** and enter the password in order to change the detector settings.
 
-21. Under **Accelerated Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
+21. Under **Acc. Voltage**, click on **custom** and enter **3.0 kV** **(12)**, under **Beam Intensity**, click on **custom** and enter **3.9** **(13)**. 
 
 22. For the **Detector**, choose **BSD Full** **[14]** and for **Vacuum** chose **high (0.10Pa)** **[15]**. 
 
@@ -108,18 +108,18 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 **Note:** Detector settings used will depend on the sample preparation protocol, the above settings have been tested for easyIRF samples sectioned at 200 nm.
 
-23.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification**(~2000x) **[16]**, adjust the **Focus** **[17]** and **Astigmatism** **[18]**. Then adjust the **Brightness and Contrast** **[19]**. 
+23.  Use the buttons in the menu at the bottom lefthand side of the screen to adjust the **Magnification** (~2,000x) **[16]**, adjust the **Focus** **[17]** and **Astigmatism** **[18]**. Then adjust the **Brightness and Contrast** **[19]**. 
 
-24. Increase the **Magnification** to 20 000 to 40 000x, adjust the **Focus**, **Astigmatism** and **Brightness and Contrast**.
+24. Increase the **Magnification** to 20,000x to 40,000x, adjust the **Focus**, **Astigmatism** and **Brightness and Contrast**.
 
 ![16 Setting menu bar](https://github.com/user-attachments/assets/eb83377d-ec57-4f66-b3c8-98ede58d35a5)
 
 25. Toggle back to **SBEMimage**, and click the **Image stub** button in the toolbar under the main viewport window **[20]**. 
 
-26. A pop up window, **"Acquire Stub Overview"** will appear **[21]**. Perform the following steps;  
+26. A pop up window, **"Acquire Stub Overview"** will appear **[21]**. Perform the following steps:  
     * For **Centre** enter 0 for **X** and 0 for **Y**. 
     * For **Grid size** increase the number of **rows** and **cols** to include all sections on the coverslip. A good starting point would be **20 rows x 10 cols**, increase or decrease from here.
-    * For **Magnification**, leave it at 450. 
+    * Leave the **Magnification** at 450x. 
     * Click **Image stub** to start imaging. 
 
 ![17 EM stub acquire](https://github.com/user-attachments/assets/4925c3b2-aaa3-4999-8c28-cba154b3b6ee)
@@ -134,9 +134,9 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 After ribbon mapping and before imaging regions of interest (ROI) at higher resolution, it might be necessary to map sections at higher resolution, e.g. 100/200 nm pixel size to visualise appropriate features and also making sure that the ROI placement is accurate. 
 
-25. Under **Main controls** button **[24]**, **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
-26. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
-27. Perform the steps below. The imaging parameters below worked well for a 200 nm pixel size. 
+29. Under **Main controls** button **[24]**, **tile grids** **[25]**, click on the **dropdown arrow** and select **GRID0** **[26]**.
+30. Click the **tiles settings** button **[27]**, a pop up box for **GRID0 acquisition settings** will appear **[28]**. 
+31. Perform the steps below. The imaging parameters below worked well for a 200 nm pixel size. 
     * Under **Size (rows/columns)**, increase the number of **rows and columns** to cover section ribbons, using the **SEM stub image** as a guide **[29]**.
     * Under **Tile size (px)**, select **1400 x 900**.
     * Under **Tile overlap in pixels**, choose **81 px**. See the note below for more information.
@@ -150,48 +150,48 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![19 Grid settings](https://github.com/user-attachments/assets/76b3a733-b973-45a0-a054-b75f3fa8da8a)
 
-28. A **grid0 tile** will be created **[30]**. 
+32. A **grid0 tile** will be created **[30]**. 
 
-29. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear **[31]**, click on **select all tiles in Grid0**.
+33. Check that all tiles are all selected, if not, right click on Grid0. A pop up window with options will appear **[31]**, click on **select all tiles in Grid0**.
 
-30. Under **main controls**, click **start acquisition** **[32]**. 
+34. Under **main controls**, click **start acquisition** **[32]**. 
 
 ![20  Grid options](https://github.com/user-attachments/assets/e6fc05d4-a50d-4079-968a-cd3ba511be6b)
 
-31. Once the acquisition is completed, **SEM images** will be displayed in the viewport.
+35. Once the acquisition is completed, **SEM images** will be displayed in the viewport.
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 
-32. For the sample being imaged, copy the corresponding **overlaid RL/WF image** (generated in **step 8iii** of the "lateral stitching and overlay of RF and WF images" in the tomoSTORM workflow) and the **data.mass.json** file (generated in **step 12** of the "annotating section positions and selecting ROIs using napari mass" in the Array tomography workflow) into the folder created in **step 12** of this workflow.
+36. For the sample being imaged, copy the corresponding **overlaid RL/WF image** (generated in **step 8iii** of the "lateral stitching and overlay of RF and WF images" in the tomoSTORM workflow) and the **data.mass.json** file (generated in **step 12** of the "annotating section positions and selecting ROIs using napari mass" in the Array tomography workflow) into the folder created in **step 12** of this workflow.
 
-33. In SBEMimage, select the **Array** tab **[33]** and click the **file browser button** to the right of **Array data file** **[34]**.
+37. In SBEMimage, select the **Array** tab **[33]** and click the **file browser button** to the right of **Array data file** **[34]**.
 
 ![21 Open ArrayTab](https://github.com/user-attachments/assets/0efe0af2-4832-4e29-b8b4-326235b19cd7)
 
-34. A pop up window **"Select Array data file"** will appear. Select the **data.mass.json** file **[35]** and click **open** to import the file **[36]**.
+38. A pop up window **"Select Array data file"** will appear. Select the **data.mass.json** file **[35]** and click **open** to import the file **[36]**.
 
 ![22 Upload json file](https://github.com/user-attachments/assets/aa70400e-f87a-44b6-ab81-419a5ff767ec)
 
-35. This will generate a **template grid for each ROI** corresponding to the **section number**, allowing for imaging settings for each **ROI** to be customisable. It will also generate a **Set/ multiple Sets** (set O, Set 1 etc) corresponding to the number of **regions of interest**.
+39. This will generate a **template grid for each ROI** corresponding to the **section number**, allowing for imaging settings for each **ROI** to be customisable. It will also generate a **Set/ multiple Sets** (set O, Set 1 etc) corresponding to the number of **regions of interest**.
 
 <img width="800" height="750" alt="23 ROIs template" src="https://github.com/user-attachments/assets/de823ca4-1cd4-475b-93d2-761d19d37b58" />
 
-36. Click the **file browser button** to the right of **Array image file** **[37]**. 
+40. Click the **file browser button** to the right of **Array image file** **[37]**. 
 
 ![24 Import LM image](https://github.com/user-attachments/assets/c9f24fe9-29e4-41e1-833c-63f64f799702)
 
-37. A pop up window **"Import image"** will appear **[38]**. Perform the following;
+41. A pop up window **"Import image"** will appear **[38]**. Perform the following;
     * Click the **Folder** icon **[39]** to select and import the **overlaid RL/WF image** file corresponding to the sample on the microscope. 
     * The **Name/description** **[40]** should already be imported. If not, give it a name/description.
     * The **Pixel size**, **Image centre** and **Rotation** are automatically populated if they are present in the metadata. To ensure these are present in the metadata, images must be saved in a suitable format such as **ome.tif**.
     * Change the **Transparency** to 50.00 **[41]**. 
     * Click **OK** **[42]**. 
 
-38. The **Overlaid RL/WF image** will be imported and displayed in the main viewport window **[43]**.
+42. The **Overlaid RL/WF image** will be imported and displayed in the main viewport window **[43]**.
 
 ![25 Imported image](https://github.com/user-attachments/assets/489969ad-d220-486d-b534-9c893f22a2e9)
 
-39. Align the **overlaid RL/WF image** to the **SEM stub image/grid0** as follows;
+43. Align the **overlaid RL/WF image** to the **SEM stub image/grid0** as follows;
 
     * Right click on the **overlaid RL/WF image**, this will open the pop up window with options **[44]**. Click on **Modify imported images**. 
     * This will open a pop up window **"Modify images"** **[45]**.
@@ -210,7 +210,7 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
 
 ![28 Flip and rotate](https://github.com/user-attachments/assets/26adaa6a-bd46-4f87-b2ac-71a11fba5290)
 
-40. If the images do not align, it maybe necessary to **rotate the imported image** until it aligns. To do this, perform the following steps;
+44. If the images do not align, it maybe necessary to **rotate the imported image** until it aligns. To do this, perform the following steps;
 
     * Repeat steps **[39]**, point 1 - 5 to open up the **Modify image** window. 
     * Change the **Rotation angle** **[52]**, use smaller increments. 
@@ -218,23 +218,23 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
     * Move the **imported image** to align. 
     * Repeat the steps above until the images align.
 
-42. Once the images are aligned **[53]**, click **Create ROI grids** **(54)** in the **Array** tab of SBEMimage. 
+45. Once the images are aligned **[53]**, click **Create ROI grids** **(54)** in the **Array** tab of SBEMimage. 
 
 ![29 Create ROIs](https://github.com/user-attachments/assets/f73b9095-6b7d-4127-ac46-ee74f99f8e84)
 
-41. This will **create ROIs** for **region of interest 1** (indicate in red) **[55]**, and  **region of interest 2** (indicate in green) **[56]** to be imaged in **array tomography mode**, which can be adjusted depending on the **pixel size** needed.
+46. This will **create ROIs** for **region of interest 1** (indicate in red) **[55]**, and  **region of interest 2** (indicate in green) **[56]** to be imaged in **array tomography mode**, which can be adjusted depending on the **pixel size** needed.
 
 ![30 Created ROIs](https://github.com/user-attachments/assets/dc21a8db-f4c5-458b-9a74-382001f0aab8)
 
 ### Imaging high resolution (e.g. 10 nm pixel size)
 
-42. In the **Array** tab of SBEMimage, click on **Select all** button **[57]**, and then click on **Check** button **[58]** to **activate the ROIs**. 
+47. In the **Array** tab of SBEMimage, click on **Select all** button **[57]**, and then click on **Check** button **[58]** to **activate the ROIs**. 
 
 ![31 ActivateROIs](https://github.com/user-attachments/assets/e9544350-21a8-4700-9c13-28833a49df83)
 
-43. Right click on the  **Set** button **[59]**, a pop up box will appear **[60]**.
+48. Right click on the  **Set** button **[59]**, a pop up box will appear **[60]**.
 
-44. Perform the following;
+49. Perform the following;
     * Under **ROI**, select **ROI 0.0**
     * Under **Size (rows and columns)**, leave to the **default**.
     * Under **Tile size (px)**, select **3840 x 2400**.
@@ -246,23 +246,23 @@ After ribbon mapping and before imaging regions of interest (ROI) at higher reso
     * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
-45.  Navigate to **ROI 0.0** **[61]**, and right click. If this is not possible (it is because ROI 0.0 is inside of ROI 1.1), therefore repeat **step 44** to change settings for  **R0I 1.1**. 
+50.  Navigate to **ROI 0.0** **[61]**, and right click. If this is not possible (it is because ROI 0.0 is inside of ROI 1.1), therefore repeat **step 44** to change settings for  **R0I 1.1**. 
 
-46. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**. Repeat this step for **ROI 0.0**.
+51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**. Repeat this step for **ROI 0.0**.
 
 ![32 Propagate settings](https://github.com/user-attachments/assets/d04ae068-4813-4b1c-a043-4eea8e79d22e)
 
-47. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1 (in red) and 2 (in green)** **[64]**. 
+52. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1 (in red) and 2 (in green)** **[64]**. 
 
 ![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
 
-48. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism**, and brightness and contrast if needed.
+53. Find a cell to **focus on** near **ROI 0.0**, zoom in high (20000 to 40000x) to check if the cell is in focus. If not, perform **focus** and correct **astigmatism**, and brightness and contrast if needed.
 
-49. SBEMimage does not adjust the number of tiles depending on the **pixel size**, therefore this needs to be adjusted manually. To do this, open imaging parameters for **ROI 0.0** and increase the **number of tiles**. A good starting point would be **3 x 3**. 
+54. SBEMimage does not adjust the number of tiles depending on the **pixel size**, therefore this needs to be adjusted manually. To do this, open imaging parameters for **ROI 0.0** and increase the **number of tiles**. A good starting point would be **3 x 3**. 
   
 **Note:** The above step adjust tiles from the corner, not from the centre, therefore the placement of the ROI might have slightly shifted and needs to be verified before imaging at **high dwell time**.  
 
-50. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following to set the working distance (WD);
+55. Under **Focus tool** button **[65]**, select **ROI 0.0** **[66]** and perform the following to set the working distance (WD);
 
     * Under **ROI 0.0**, choose **Tile 0** **[67]** and click **set** **[68]**. A pop up box **"Set Focus/Stigm"** will appear **[69]**. Select **Get current parameters for SEM** and click **OK**.
     * Repeat the above step for all the **tiles in this set**.
@@ -271,23 +271,23 @@ Note: On the latest SBEMimage version, it is possible to get the WD of all tiles
 
 ![34 Set WD](https://github.com/user-attachments/assets/5dc5fa34-7670-49af-9281-c48c3b1db788)
 
-51. Under **Main controls** button **[70]**, click **start acquisition** **[71]**.
+56. Under **Main controls** button **[70]**, click **start acquisition** **[71]**.
 
 ![35 Acquire](https://github.com/user-attachments/assets/65e55816-e481-48a7-984c-f2451dfe0916)
 
-52. Once the acquisition is completed, **acquired tile** will be displayed in the viewport **[72]**.
+57. Once the acquisition is completed, **acquired tile** will be displayed in the viewport **[72]**.
 
-53. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the **region of interest** is in the **centre of the screen**, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will **indicate the position of the region of interest, drag the tile and place it in the centre in this position** and **re-acquire the ROI**.
+58. Check that the **acquired ROI** is within the **tile**. If not, move the tile or increase the tile size if needed and re-image until the ROI is within the tile. Or in the **Phenom interface**, make sure the **region of interest** is in the **centre of the screen**, then go back to **SBEMimage**, and click on the **stage button** **[73]**. This will **indicate the position of the region of interest, drag the tile and place it in the centre in this position** and **re-acquire the ROI**.
 
 <img width="800" height="700" alt="36 Stage Tool" src="https://github.com/user-attachments/assets/426b7a2e-524f-4dd9-8f5f-d1816b23f4e4" />
 
-54. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** **[60]** and **re-acquire the tile**.
+59. Once the ROI is confirmed to be within the tile, change the **Dwell time (us)** to **10 us** and **Image bit depth** to **16 bit** **[60]** and **re-acquire the tile**.
 
-55. Repeat step **48 to 54** until **all the ROIs are acquired**. 
+60. Repeat step **53 to 59** until **all the ROIs are acquired**. 
 
-56. It is possible to **acquire multiple ROIs** at a time. We recommend starting with **maximum of 5 ROIs**. To do this **perform step 48 to 54 for all ROIs**. 
+61. It is possible to **acquire multiple ROIs** at a time. We recommend starting with **maximum of 5 ROIs**. To do this **perform step 53 to 59 for all ROIs**. 
 
-57. Once done, assess if all the tiles were **acquired optimally**. If yes, you could increase the number of ROIs, if no then we advise acquiring ROIs one at a time.
+62. Once done, assess if all the tiles were **acquired optimally**. If yes, you could increase the number of ROIs, if no then we advise acquiring ROIs one at a time.
 
 ##  NOTES
 

@@ -8,7 +8,7 @@ This manual is orientative and shows a limited example. For further information 
 
 In this case we will apply the method to the overlay between super-resolution and electron microscopy images, but the same steps can be applied to any other pair of images.
 
-# 1. Prepare SR images
+# Prepare SR images
 
 1. **Adjust Contrast and Bit Depth**:
 
@@ -35,7 +35,7 @@ At this point, we can we can improve the SR image with a simple background subst
 
 <img width="400" alt="fiji_background_substracted" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/6aaa7650-6da5-4837-843c-2901cdf2e92d">
 
-# 2. Transform Images with BigWarp
+# Transform Images with BigWarp
 
 Once the contrast is set in both images, we can transform them. 
 
@@ -73,7 +73,7 @@ When overlaying two stacks that are already aligned, the landmarks for the trans
 2. For other sections, import landmarks via **File > Import Landmarks** after the images are opened with BigWarp.
 3. Transform and export the new image, you can press **T** and **F** to check that they are correct.
 
-# 3. Overlay images in FIJI
+# Overlay images in FIJI
 
 Once the images are transformed, we are ready to overlay them.
 

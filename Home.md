@@ -133,10 +133,10 @@ The previous steps will have generated aligned image stacks from WF, SMLM and EM
    Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow). *Note: This step is optional but recommended to ensure better alignment.*
 
 18. **Transform images using the BigWarp plugin in FIJI**  
-   Learn how to transform the images with BigWarp [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#2-transform-images-with-bigwarp)  
+   Learn how to transform the images with BigWarp [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#transform-images-with-bigwarp)  
 
 19. **Overlay LM images onto EM images**  
-   To merge the datasets, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#3-overlay-images-in-fiji)  
+   To merge the datasets, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#overlay-images-in-fiji)  
 
    Refer to the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#faq) for detailed explanations, tips, and troubleshooting guidance.  
 

@@ -162,7 +162,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
 
 ### Importing section and ROI position data from napari-mass to SBEMimage
 
-36. For the sample being imaged, copy the corresponding **overlaid RL/WF image** generated in [**Lateral stitching and overlay of RF and WF images**](#Latstitch) in the tomoSTORM workflow and the **data.mass.json** file generated in [**Annotating section positions and selecting fluorescent-ROIs using napari-mass**](11.-Annotating-section-positions-and-selecting-fluorescent-ROIs-using-napari-mass) in the Array tomography workflow into the folder created in **step 12** of this workflow.
+36. For the sample being imaged, copy the corresponding **overlaid RL/WF image** generated in [**Lateral stitching and overlay of RF and WF images**](#"Latstitch") in the tomoSTORM workflow and the **data.mass.json** file generated in [**Annotating section positions and selecting fluorescent-ROIs using napari-mass**](11.-Annotating-section-positions-and-selecting-fluorescent-ROIs-using-napari-mass) in the Array tomography workflow into the folder created in **step 12** of this workflow.
 
 37. In SBEMimage, select the **Array** tab **[33]** and click the **file browser button** to the right of **Array data file** **[34]**.
 

@@ -48,6 +48,8 @@ Once the individual components are assembled, configure the system for imaging b
     4. **Install the OpenAF autofocus plugin**  
    The OpenAF autofocus plugin helps maintain focus during imaging, ensuring high-quality and stable image acquisition. Follow this guide to install it: [Install the OpenAF autofocus plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#install-the-openaf-autofocus-plugin)
 
+<a name="Latstitch"></a>
+
 07. **Imaging with the tomoSTORM microscope**
 
     1. [**General introduction to tomoSTORM imaging**](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/TomoSTORM#general-introduction-to-tomostorm-imaging)

@@ -130,7 +130,7 @@ To create an aligned stack from the serial EM images, use the TrakEM2 plugin in 
 The previous steps will have generated aligned image stacks from WF, SMLM and EM imaging modes. The final step in the workflow is to align the WF images to the EM images to create a volume CLEM dataset, and the SMLM images to the EM images to create a super resolution volume CLEM dataset.
 
 17. **Prepare SMLM images for transformation**  
-   Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#bigwarp-controls). *Note: This step is optional but recommended to ensure better alignment.*
+   Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow). *Note: This step is optional but recommended to ensure better alignment.*
 
 18. **Transform images using the BigWarp plugin in FIJI**  
    Learn how to transform the images with BigWarp [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#2-transform-images-with-bigwarp)  

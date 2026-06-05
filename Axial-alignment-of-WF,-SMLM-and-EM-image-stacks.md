@@ -76,7 +76,7 @@ For sections requiring manual adjustments:
 
 9. **Adjust individual sections with landmarks** 
   - Right-click on the workspace and select **Align > Align Layers with landmarks**. 
-  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks in per section.
+  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks per section.
 
 
 10. Another way to **Adjust individual sections**  
@@ -86,7 +86,7 @@ For sections requiring manual adjustments:
 
 2. **Transform the section**  
    - Click on Layers.
-   - Right click on the section above it (e.g section1)and set channel as green.
+   - Right click on the section above it (e.g section 1) and set channel as green.
    - Right-click the image and press `T` (or select **Transform**).  
    - Drag the red channel to align to the green channel. It may be necessary to rotate the image to align it using the rotation tool (circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
    - Press `Enter` or **Apply Transform** to save changes.  

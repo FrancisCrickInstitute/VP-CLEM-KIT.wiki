@@ -212,7 +212,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
 
 44. If the images do not align, it maybe necessary to **rotate the imported image** until it aligns. To do this, perform the following steps;
 
-    * Repeat steps **[39]**, point 1 - 5 to open up the **Modify image** window. 
+    * Repeat steps **[43]**, point 1 - 5 to open up the **Modify image** window. 
     * Change the **Rotation angle** **[52]**, use smaller increments. 
     * Click **Apply**. 
     * Move the **imported image** to align. 

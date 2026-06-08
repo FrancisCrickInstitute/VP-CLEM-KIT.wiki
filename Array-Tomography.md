@@ -19,17 +19,17 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 1. Wearing gloves and using stub gripper tweezers, **insert the stub** into the Phenom Pharos sample holder.
 
-<img width="75" height="92" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
+<img width="110" height="127" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
 
 2. **Double-click** on the **Phenom Pharos User Interface icon** on the desktop to open Phenom Pharos software.
 
-<img width="75" height="92" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
+<img width="110" height="127" alt="2  Open Phenon Software" src="https://github.com/user-attachments/assets/abaec2ea-84c0-498a-b8fd-e7d9e137d2f9" />
 
 3. When the door is ready to open, **lift up the lid**.
 
 4. **Insert the sample holder** into the Phenom Pharos stage holder and **close the lid**.
 
-<img width="75" height="92" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
+<img width="110" height="127" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
 
 5. The sample will be visible in the **microscope optical camera (NavCAM)** window.
 
@@ -41,7 +41,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 7. Double-click on the **SBEMimage icon** on the desktop to open SBEMimage software.
 
-<img width="71" height="81" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
+<img width="101" height="116" alt="5 Open SBEMimage software" src="https://github.com/user-attachments/assets/ff6ae32b-3c7b-4d95-8d2b-2f49b93c9d2b" />
 
 8. This will open **SBEMimage console** pop up window.
 
@@ -246,13 +246,13 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
-50.  Navigate to **ROI 0.0** **[61]** and right click. If this is not possible because ROI 0.0 is inside ROI 1.1, repeat **step 45** to change settings for **R0I 1.1**. 
+50.  Navigate to **ROI 0.0** **[61]** and right click. Normally, this would bring up a pop up box to propagate settings for **ROI 0.0** to all the sections, however, ROI 0.0 (red box, small) in this example is now inside ROI 1.1 (green box, big). Therefore, parameters for **ROI 1.1** need to be change first to make this tile smaller too in order to access** ROI 0.0**. To change **ROI 1.1** parameters, follow step **48** and **49** above.
 
-51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**. Repeat this step for **ROI 0.0**.
+51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**.  This will propagate imaging parameters for **ROI 1.1** across all sections corresponding to this region. Repeat this step for **ROI 0.0**.
 
 ![32 Propagate settings](https://github.com/user-attachments/assets/d04ae068-4813-4b1c-a043-4eea8e79d22e)
 
-52. This will propagate imaging parameters for **ROI 0.0** and **ROI 1.1** across all sections corresponding to **region of interest 1** and **region of interest 2 [64]**. 
+52. Imaging parameters for **ROI 0.0** and **ROI 1.1** are propagated across all sections corresponding to **region of interest 1** and **region of interest 2 [64]**. 
 
 ![33 PropagatedROIs](https://github.com/user-attachments/assets/98a2176b-0ebd-4938-a5f3-eef44ed6d1be)
 
@@ -267,7 +267,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Under **ROI 0.0**, choose **Tile 0** **[67]** and click **set** **[68]**. A pop up box **"Set Focus/Stigm"** will appear **[69]**. Select **Get current parameters for SEM** and click **OK**.
     * Repeat the above step for all the **tiles in this set**.
 
-Note: On the latest SBEMimage version, it is possible to get the WD of all tiles at once by selecting e.g. ROI 0.0 and clicking **set**. A pop up box **"Set Focus/Stigm"** will appear, select **Get current parameters for SEM** and click **OK**. This will get the WD for all the tiles in this ROI. Repeat this step for all ROIs.
+**Note:** On the latest SBEMimage version, it is possible to get the **WD of all tiles at once** by selecting e.g. ROI 0.0 and clicking **set**. A pop up box **"Set Focus/Stigm"** will appear, select **Get current parameters for SEM** and click **OK**. This will get the WD for all the tiles in this ROI. Repeat this step for all ROIs.
 
 ![34 Set WD](https://github.com/user-attachments/assets/5dc5fa34-7670-49af-9281-c48c3b1db788)
 

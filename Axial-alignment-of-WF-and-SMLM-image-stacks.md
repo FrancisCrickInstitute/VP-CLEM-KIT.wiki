@@ -1,4 +1,6 @@
-This guide explains how to align stacks of images acquired from widefield fluorescence (WF), single molecule localisation microscopy (SMLM), and electron microscopy (EM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**. Stacks can be aligned automatically or manually and sometimes the combination of both. First try to align the stacks automatically using either **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**, if the results are unsatisfactory try manual alignment with TrakEM2.
+This guide explains how to align stacks of images acquired from widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**. Image stacks can be aligned automatically or manually or sometimes a combination of both. First try to align the stacks automatically using either **StackReg**, **Linear Stack Alignment with SIFT**, or **TrakEM2**. If the results are unsatisfactory or need finer adjustments, TrakEM2 allows stacks to be manually aligned.
+
+This guide provides a step-by-step example using WF images, but the same process applies to SMLM and EM images. For more challenging cases, consult the plugin documentation.
 
 ## Requirements
 
@@ -8,39 +10,43 @@ Make sure you have the following software and plugins installed:
 - [Linear Stack Alignment with SIFT plugin](https://imagej.net/plugins/linear-stack-alignment-with-sift)
 - [TrakEM2 plugin](https://imagej.net/plugins/trakem2/)
 
-This guide provides a step-by-step example using WF images, but the same process applies to SMLM and EM images. For more challenging cases, consult the plugin documentation.
-
-# Automatic alignment with StackReg, Linear Stack Alignment with SIFT and TrakEM2
-
-## Steps for automatic alignment with StackReg and Linear Stack Alignment with SIFT
+## Automatic alignment with StackReg or Linear Stack Alignment with SIFT or TrakEM2
 
 1. **Prepare images**  
-   Organise the images into a single folder. The file names should include numbers indicating the order of the sections.  
+  - Organise the images into a single folder. The file names should include numbers indicating the order of the sections.  
 
 2. **Open images in FIJI**  
-   Drag the folder into FIJI, or open it using **File > Import > Virtual Stack**.  
+  - Drag the folder into FIJI, or open it using **File > Import > Virtual Stack**.  
 <img width="500" alt="import_vstack" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/668a0ca1-c878-4af8-a013-debdecdf172d">
 
-3. **Crop the ROI (if needed)**  
-   - Use the rectangle selection tool to select the region of interest (ROI).  
-   - Press `Command + Shift + X` (or equivalent on your OS) to crop.  
+3.  **Check metadata**  
+   - Ensure the pixel size and bit depth are correct by navigating to **Image > Properties**.  
+   - Optionally, adjust the contrast and convert the image to **8-bit** format via **Image > Type > 8-bit**.
+
+4. **Crop the ROI (Optional)**  
+  - Use the rectangle selection tool to select the region of interest (ROI).  
+  - Press `Command + Shift + X` (or equivalent on your OS) to crop.  
 <img width="400" alt="ex_fullROI_WF" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/3d3560ea-95ac-489d-8da4-0f89f23578bb">
 
-## Aligning with StackReg
+5. **Save stack**  
+  - **File > Save as > tif**. 
+ 
+### Aligning with StackReg
 
-1. Navigate to **Plugins > Registration > StackReg**.  
-2. Select **Rigid Body** as the transformation method (allows rotations). If no rotations are expected, select **Translation**.  
-3. Run the algorithm and verify the results.  
+  - Navigate to **Plugins > Registration > StackReg**.  
+  - Select **Rigid Body** as the transformation method (allows rotations). If no rotations are expected, select **Translation**.  
+  - Run the algorithm and verify the results. 
+  - Save results as tif file
 
-## Aligning with Linear Stack Alignment with SIFT
+### Aligning with Linear Stack Alignment with SIFT**
 
 1. Navigate to **Plugins > Registration > Linear Stack Alignment with SIFT**.  
 2. Keep the default parameters and choose **Rigid** as the expected transformation.  
 3. Check the alignment results. If unsatisfactory, tweak the parameters and re-run.
+4. Save results as tif file.
 
-## Aligning with TrakEM2
 
-### Preparation
+### Aligning with TrakEM2
 
 1. **Organize the stack**  
    - Create a new folder containing the image stack.  
@@ -54,16 +60,16 @@ This guide provides a step-by-step example using WF images, but the same process
    - Go to **File > New > TrakEM2 (blank)** and select the folder containing the image stack.  
 
 4. **Import the stack**  
-   - Right-click in the workspace and choose **Import > Import Stack**.  
+   - Right-click on the black canvas and select **Import > Import Stack**.  
 
 <img width="500" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
   
-5. After importing the stack, right-click on the workspace and select **Align > Least Squares > Align Layers**. 
-6. Choose the range of slices to process (first and last). It is important to choose a good reference slice for alignment. 
-7. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation.
+5. After importing the stack, right-click on the canvas and select **Align > Least Squares > Align Layers**. 
+6. Choose the range of slices to process (first, reference and last). It is important to choose a good reference slice for alignment. 
+7. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation. If automatic alignment does not provide satisfactory results, manually align images using the protocol below.
 ---
 
-# Manual Alignment with TrakEM2
+## Manual Alignment with TrakEM2
 
 If automatic alignment doesn't provide satisfactory results, you can manually align images using TrakEM2 using landmarks or moving sections on top of one another. It is also possible to combine results obtained with automatic alignment with TrakEM2 with manual steps for finer adjustments.  
 

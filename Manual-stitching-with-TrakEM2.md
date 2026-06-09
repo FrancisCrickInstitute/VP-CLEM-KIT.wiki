@@ -58,23 +58,22 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
     - On the next pop-up box, select **Translation** for the expected transformation and click **OK**.
     - On the next pop-up box, select **Translation** for the desired transformation and click **OK**.
     - On the next pop-up box, check **tiles are roughly in place** box and click **OK**.
-    - Check the resulting stiched image. If the stitched image is **desirable**, proceed to step section 4 to export the stctiched imamage.
+    - Check the resulting stitched image. If the stitched image is **desirable**, proceed to step section 4 to export the stitched image.
 
-2. **Manual Stitching**  
+2. **Manual Stitching**:  
 
-If the automated sticthing does not produced desirable results after playing with different transformations and parameters, fine-tune tile positions manually.
+    - If the automated stitching does not produced desirable results after playing with different transformations and parameters, fine-tune tile positions manually. Move each tile and overlap to the next for a seamless stitch.  
 
-    - Adjust each tile position to one another for a seamless stitch.  
-    - To check if the tiles have been overlaped correctly, click on one tile and press **Space** to decrease its opacity—this helps with precise alignment. Use the **-** and **+** keys to zoom out and in. 
+💡 **Tip**: To help with the overlap, click on one tile and press **Space** to decrease its opacity. This helps with precise alignment. Use the **-** and **+** keys to zoom out and in. 
 
    <img width="800" alt="TrakEM2 to stitch tiles aligned" src="https://github.com/user-attachments/assets/f8036d25-28eb-4463-a9db-200977ff1606" />
 
 ### 4. Export Stitched Images
 
-   - Autoresize the canvas again to ensure a clean, well-fitted final image.  Right-click on the black canvas and select **Display > Autoresize canvas/LayerSet**.
+1. **Autoresize and Exporting images**: 
 
+   - Autoresize the canvas again to ensure a clean, well-fitted final image.  To do this, right-click on the black canvas and select **Display > Autoresize canvas/LayerSet**.
    - Right-click on the canvas and select **Export > Make Flat** to generate the final stitched image and save the image as tif file.
-
 
 ## FAQ  
 

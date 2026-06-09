@@ -71,7 +71,7 @@ Make sure you have the following software and plugins installed:
 
 ## Manual Alignment with TrakEM2
 
-If automatic alignment doesn't provide satisfactory results, you can manually align images using TrakEM2 using landmarks or moving sections on top of one another. It is also possible to combine results obtained with automatic alignment with TrakEM2 with manual steps for finer adjustments.  
+There are two ways to manually align images in a stack, using landmarks or moving sections on top of one another using layer overlays. It is also possible to combine results obtained with automatic alignment with manual steps on TrackEM for finer adjustments.  
 
 8.  After importing stacks in step 4,  **Unlink sections**  
    - To independently transform sections, in the **Patches** mode, unlink sections by unchecking the chain symbol below the thumbnail on the left hand side or right-click and select **Link > Unlink All**.

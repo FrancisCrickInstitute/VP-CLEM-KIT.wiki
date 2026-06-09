@@ -17,8 +17,10 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
    - Copy the corresponding tiles into the folder.  
 
 2. **Open TrakEM2 in FIJI**:  
+   - Open FIJI
    - Navigate to **File > New > TrakEM2 (blank)**.  
-   - In the dialog box that appears, select the folder containing the tiles.  
+   - In the dialog box that appears, select the folder containing the tiles.
+   - Click open.
 
 ### 2. Importing Images into TrakEM2  
 
@@ -28,13 +30,15 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
    - Optional: use [this](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2#adjusting-contrast-for-all-open-images) macro in FIJI to change all images at the same time.  
 
 2. **Import Images**:  
-   - Right-click on the black workspace and select **Import > Image**.  
+   - Right-click on the black canvas and select **Import > Import Image**.  
    - Repeat this step for all required tiles.  
    - Alternatively, drag and drop the files into the TrakEM2 canvas.  
 
 3. **Adjust Canvas Size (If Needed)**:  
-   - Right-click on the black area and select **Display > Autoresize canvas/LayerSet**.  
-   - If the tiles still do not fit on the canvas, right-click on the black area and select **Display > Resize canvas/LayerSet** and increase the width and height based on your total tile size. 
+   - Right-click on the black canvas and select **Display > Autoresize canvas/LayerSet**.  
+   - If the tiles still do not fit on the canvas, right-click and select **Display > Resize canvas/LayerSet**. Increase the width and height based on your total tile size. 
+
+💡 **Tip**: Make sure to save the EM project for each step completed so that you can go back if needed without having to start all over. To save, right-click on the black canvas and select **Project > Save as**.
 
 4. **Arrange the Tiles**:  
    - Drag the images into position.  
@@ -44,30 +48,33 @@ For this guide, we will use the **EM04788_02_substrate_02_section7** dataset, im
 
    <img width="800" alt="TrakEM2 to stitch tiles" src="https://github.com/user-attachments/assets/69aeff4e-53a5-4a89-98fc-ae71c615b780" />
 
-5. **Stitching tiles:**
+### 3. Stitching tiles
 
-    - Once the tiles are roughly in place, right-click on the canvas and select **Align > Montage all images in this layer/LayerSet**. 
-    - Select **least squares (linear feature correspondences)** and click **OK**.
+1. **Automated Stitching**: 
+
+    - Once the tiles are roughly in place, right-click on the canvas and select **Align > Montage all images in this layer**. 
+    - For the montage mode, select **least squares (linear feature correspondences)** > click **OK**.
     - On the next pop-up box, accept the **default parameter** and click **OK**.
     - On the next pop-up box, select **Translation** for the expected transformation and click **OK**.
     - On the next pop-up box, select **Translation** for the desired transformation and click **OK**.
-    - On the next pop-up box, select **tiles are roughly in place** and click **OK**.
-    - If the stitched image is **desirable**, perform **step 3.2 and 3.3** below.
-    - If the stitched image is **NOT desirable**, perform step 3 below.
+    - On the next pop-up box, check **tiles are roughly in place** box and click **OK**.
+    - Check the resulting stiched image. If the stitched image is **desirable**, proceed to step section 4 to export the stctiched imamage.
 
-### 3. Finalizing the Stitching  
+2. **Manual Stitching**  
 
-1. **Fine-Tune Tile Positions**  
-   - Adjust the tile positions for a seamless stitch.  
-   - If two images overlap, click on one and press **Space** to decrease its opacity—this helps with precise alignment.  
+If the automated sticthing does not produced desirable results after playing with different transformations and parameters, fine-tune tile positions manually.
+
+    - Adjust each tile position to one another for a seamless stitch.  
+    - To check if the tiles have been overlaped correctly, click on one tile and press **Space** to decrease its opacity—this helps with precise alignment. Use the **-** and **+** keys to zoom out and in. 
 
    <img width="800" alt="TrakEM2 to stitch tiles aligned" src="https://github.com/user-attachments/assets/f8036d25-28eb-4463-a9db-200977ff1606" />
 
-2. **Resize the Canvas (Optional)**  
-   - Resize the canvas again if necessary to ensure a clean, well-fitted final image.  
+### 4. Export Stitched Images
 
-3. **Export the Stitched Image**  
-   - Right-click on the canvas and select **Export > Make Flat** to generate the final stitched image.  
+   - Autoresize the canvas again to ensure a clean, well-fitted final image.  Right-click on the black canvas and select **Display > Autoresize canvas/LayerSet**.
+
+   - Right-click on the canvas and select **Export > Make Flat** to generate the final stitched image and save the image as tif file.
+
 
 ## FAQ  
 

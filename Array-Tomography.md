@@ -246,7 +246,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
-50.  Navigate to **ROI 0.0** **[61]** and right click. Normally, this would bring up a pop up box to propagate settings for **ROI 0.0** to all the sections. Hhowever, ROI 0.0 (red box, small) in this example is now inside ROI 1.1 (green box, big) because of the change in pixel size. Therefore, the pixel size for **ROI 1.1** needs to be changed to make this tile smaller so that ** ROI 0.0** can be selected. To change **ROI 1.1** parameters, follow step **48** and **49** above.
+50.  Navigate to **ROI 0.0** **[61]** and right click. Normally, this would bring up a pop up box to propagate settings for **ROI 0.0** to all the sections. Hhowever, **ROI 0.0** (red box, small) in this example is now inside **ROI 1.1** (green box, big) because of the change in pixel size. Therefore, the pixel size for **ROI 1.1** needs to be changed to make this tile smaller so that ** ROI 0.0** can be selected. To change the pixel size for **ROI 1.1**, please follow step **48** and **49** above.
 
 51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**.  This will propagate imaging parameters for **ROI 1.1** across all sections corresponding to this region. Repeat this step for **ROI 0.0**.
 

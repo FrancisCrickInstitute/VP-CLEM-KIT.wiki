@@ -124,7 +124,7 @@ To create an aligned stack from the serial EM images, use the TrakEM2 plugin in 
 
 # D. Correlative image processing: Overlay of LM and EM images  
 
-The previous steps will have generated aligned image stacks from WF, SMLM and EM imaging modes. The final step in the workflow is to align the WF images to the EM images to create a volume CLEM dataset, and the SMLM images to the EM images to create a super resolution volume CLEM dataset.
+The previous steps will have generated aligned image stacks from WF, SMLM and EM imaging modes. The final step in the workflow is to register the WF images to the EM images to create a volume CLEM dataset, and the SMLM images to the EM images to create a super resolution volume CLEM dataset.
 
 17. **Prepare SMLM images for transformation**  
    Follow the [instructions here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow). *Note: This step is optional but recommended to ensure better alignment.*

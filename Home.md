@@ -91,21 +91,7 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
 
 09. **Axial alignment of WF and SMLM image stacks** 
 
-This step aligns serial images from WF and SMLM into image stacks that represents the volume of the sample. This can be done automatically, manually or a combination of both. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-image-stacks)
-
-
-
-
-09. Axial alignment of WF, SMLM and EM image stacks
-
-This step [aligns serial images](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks) into an image stack that represents the volume of the sample. There are several approaches that can be used. Ensure you have downloaded the [required plugins](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#requirements).  
- 
-    1. **Automatic alignment using FIJI plugins**  
-       Use FIJI's built-in plugins for automatic alignment. Follow the detailed instructions [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#automatic-alignment-with-StackReg-Linear-Stack-Alignment-with-SIFT-and-TrakEM2)
-
-    2. **Manual alignment using TrakEM2**  
-       For more control, perform a manual alignment with TrakEM2. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF,-SMLM-and-EM-image-stacks#manual-alignment-with-trakem2) 
-
+This step aligns serial images from WF and SMLM into image stacks that represents the volume of the sample. This can be done automatically, manually or a combination of both. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-image-stacks).
 
 # C. Array tomography 
 Array tomography is a technique for slicing a sample into serial ultrathin sections, imaging those sections, and reassembling the serial images into a 3D volume _in silico_. The VP-CLEM-Kit uses a new plugin in napari, the [**napari-microscopy array section setup (napari-mass)** plugin](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/napari%E2%80%90microscopy-array-section-setup-(napari%E2%80%90mass)#napari-mass-plugin), to enable the user to select sections and fluorescent ROIs in the reflected light (RL) and widefield fluorescence (WF) images from the tomoSTORM microscope. Those selections then guide array tomography image acquisition using SBEMimage open source software on the Phenom Pharos desktop scanning electron microscope (SEM).  
@@ -147,6 +133,3 @@ The previous steps will have generated aligned image stacks from WF, SMLM and EM
    To merge the datasets, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#overlay-images-in-fiji)  
 
    Refer to the [FAQ](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Image-overlay-workflow#faq) for detailed explanations, tips, and troubleshooting guidance.  
-
-
-

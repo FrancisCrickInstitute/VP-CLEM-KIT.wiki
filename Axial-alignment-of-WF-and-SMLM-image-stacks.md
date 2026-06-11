@@ -129,8 +129,6 @@ _**Align with layer overlays**_
   - If the image does not overlay properly, it may be necessary to **rotate** the image to align it using the **rotation tool** (circle with the line). 
  - As last resort if the images still do not align, the **yellow box handles** can be used to scale the image.  
    - Press **Enter** or **right click and apply transform** to **apply the transformation to this section** or **propagate them to the last section**.
- 
-<img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 
  - Use the **mouse wheel** to move to the **next section**. 
  - Align **section 3** (now green channel) to **section 2** (now red channel) as previously described.

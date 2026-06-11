@@ -132,10 +132,10 @@ _**Align with layer overlays**_
  
 <img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 
- - Use the mouse wheel to move to the **next section**. 
- - Align **section 3** (green channel) to section 2 (red channel) as previously described.
- - Continue until all sections are aligned. 
+ - Use the **mouse wheel** to move to the **next section**. 
+ - Align **section 3** (now green channel) to **section 2** (now red channel) as previously described.
+ - Repeat the **two steps** above until all sections are aligned. 
 
-**Tip** Press space to change opacity/transparency to check the alignment.  
+**Tip** Press **space** to change opacity/transparency to check the alignment.  
 
-- Once all the sections are aligned, resize the canvas and export the stack as previously described above.
+- Once all the sections are aligned, **resize the canvas and export the stack** as previously described above.

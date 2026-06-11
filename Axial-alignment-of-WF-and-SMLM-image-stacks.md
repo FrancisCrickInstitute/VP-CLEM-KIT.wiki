@@ -98,44 +98,44 @@ There are two ways to manually align images in a stack, landmarks and layer over
 
 _**Align with landmarks**_
 
- - Right-click on the canva and select **Align > Align Layers manually with landmarks**. 
+ - Right-click on the canvas and select **Align > Align Layers manually with landmarks**. 
 
-<img width="1072" height="873" alt="landmarks" src="https://github.com/user-attachments/assets/664ce1f4-3b0c-4b53-9b0f-29f476c61fcf" />
+<img width="500" alt="landmarks" src="https://github.com/user-attachments/assets/664ce1f4-3b0c-4b53-9b0f-29f476c61fcf" />
 
  - Add landmarks on each of the section to be transormed. A good starting point is **four landmarks** per section. For example, navigate to **section 1 and add 4 landmarks**, then use the navigation bar at the **bottom left hand corner** to move to the next section to add the same 4 landmarks. Continue to do this until the landmarks are added to all the sections to be transformed. 
 
-<img width="1065" height="876" alt="landmarks2" src="https://github.com/user-attachments/assets/a298d085-0942-4fdb-ad2e-56132f942f71" />
+<img width="500" alt="landmarks2" src="https://github.com/user-attachments/assets/a298d085-0942-4fdb-ad2e-56132f942f71" />
 
- - Play with different transformation methods.
- - Exportthe aligned stack as decribed above.
+ - Play with different **transformation methods**.
+ - Export aligned stack as decribed above.
 
 For more information on how to align layers with landmarks, please see details [here](https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html#landmarks). 
 
+**Tip:** If the automated alignment resulted in some sections aligned but others not aligned, for example **section 1-10** is aligned, **11-30** is aligned and **31-37** is aligned, use the **landmark alignment** to add landmarks on section 10 and 11 so that section 1 - 30 can be aligned and do the same for section 30 and 31.
 
-_**Align with landmarks**_
+_**Align with layer overlays**_
 
-**Adjust individual sections by moving sections**  
-   - Scroll to the image you want to transform/align (e.g section 2).  
-  
-<img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
+ - **Unlink sections** as described above.
+ - Click on **layers** and **scroll to the image you want to transform/align** (e.g section 2). This will be assigned a **green colour**. 
+ - **Right-click on the section above it** (e.g section1)and **set channel as red**.
 
-2. **Transform the section**  
-   - Click on Layers.
-   - Right click on the section above it (e.g section1)and set channel as green.
-   - Right-click the image and press `T` (or select **Transform**).  
-   - Drag the red channel to align to the green channel. It may be necessary to rotate the image to align it using the rotation tool (circle with the line). As last resort if the images still do not align, the yellow box handles can be used to scale the image.  
-   - Press `Enter` or **Apply Transform** to save changes.  
+<img width="824" height="845" alt="assign colours" src="https://github.com/user-attachments/assets/7cc8d1f0-fe29-4b83-9385-5439881bd440" />
+
+ - Check if the sections are aligned, if not **right-click** the image and press `T` (or select **Transform**). A rotation and resizing tool (yellow box) will appear.
+
+<img width="943" height="945" alt="transorm" src="https://github.com/user-attachments/assets/f0492997-8b8e-41ff-a64a-c438c32e9f4b" />
+
+ - Drag the **green channel** over the **red channel**. 
+  - If the image does not overlay properly, it may be necessary to **rotate** the image to align it using the **rotation tool** (circle with the line). 
+ - As last resort if the images still do not align, the **yellow box handles** can be used to scale the image.  
+   - Press **Enter** or **right click and apply transform** to **apply the transformation to this section** or **propagate them to the last section**.
+ 
 <img width="500" alt="trakem2_transform" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/39774017-10b0-4b74-9567-6611941f30c9">
 
-3. **Overlay for reference**  
-   - In the **Layers** mode, set the reference image to the red channel and adjust transparency to check alignment.  
+ - Use the mouse wheel to move to the **next section**. 
+ - Align **section 3** (green channel) to section 2 (red channel) as previously described.
+ - Continue until all sections are aligned. 
 
+**Tip** Press space to change opacity/transparency to check the alignment.  
 
-https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html#landmarks
-
-4. **Resize the Canvas**  
-   - Use **Display > Rescale Display** to adjust the canvas size before saving.  
-
-5. **Save and Export**  
-   - Save the project using **File > Save As**.  
-   - Export the aligned stack via **Export > Make Flat**.  
+- Once all the sections are aligned, resize the canvas and export the stack as previously described above.

@@ -33,6 +33,8 @@ Make sure you have the following software and plugins installed:
  
 6. **Aligning the stack**
 
+We have tested three ways of aligning the images automatically, only choose one, or try others if the results were not satisfactory. 
+
 _**With StackReg**_
 
   - Navigate to **Plugins > Registration > StackReg**.  
@@ -55,11 +57,35 @@ _**With TrakEM2**_
 
 <img width="500" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
   
- - After importing the stack, right-click on the canvas and select **Align > Least Squares > Align Layers**. 
+ - Check that the default parameters are correct, and if so accept them.
 
+<img width="339" height="225" alt="accept default settings" src="https://github.com/user-attachments/assets/02eb4008-1e3b-404b-b231-f2377dff6055" />
 
-6. Choose the range of slices to process (first, reference and last). It is important to choose a good reference slice for alignment. 
-7. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation. If automatic alignment does not provide satisfactory results, manually align images using the protocol below.
+ - Right-click on the canvas and select **Align > Align Layers**. 
+<img width="1008" height="929" alt="align" src="https://github.com/user-attachments/assets/58866a74-985a-48d4-af94-df8cc3966346" />
+
+ - A pop up box will open, under mode choose ** Least Squares (linear feature correspondences)**.
+ - Select the **range of slices to process** (first, reference and last). It is important to choose a good reference slice for alignment 
+
+<img width="500" alt="Align_layers" src="https://github.com/user-attachments/assets/90a97879-5c0c-4ac1-960f-cdc2a9706119" />
+
+ - On the next pop up box, accept the default parameters.
+
+<img width="333" height="433" alt="accept default settings2" src="https://github.com/user-attachments/assets/1c830cea-d242-40ab-9aba-7dfb076998f9" />
+
+ - Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation. 
+
+<img width="314" height="375" alt="affine" src="https://github.com/user-attachments/assets/095ea658-88ae-4673-82a9-e72b2bb513d8" />
+
+<img width="285" height="231" alt="rigid" src="https://github.com/user-attachments/assets/4bf8202f-3934-4b56-820b-3e363ed4ceec" />
+
+ - Acess the results, if they are satisfactory, resize the canvas before saving the results. To do this, **right click > Display > Autoresize canvas/layer**. 
+
+ - Save and Export
+   - Save the project using **File > Save As**.  
+   - Export the aligned stack via **Export > Make Flat**. 
+
+ - If automatic alignment does not provide satisfactory results, manually align images using the protocol below.
 ---
 
 ## Manual Alignment with TrakEM2

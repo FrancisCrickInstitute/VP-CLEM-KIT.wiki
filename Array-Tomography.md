@@ -19,7 +19,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 1. Wearing gloves and using stub gripper tweezers, **insert the stub** into the Phenom Pharos sample holder.
 
-<img width="110" height="127" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
+<img width="200" height="240" alt="1  Mount sample" src="https://github.com/user-attachments/assets/9e850306-08ab-479a-b845-afc64fc9ec91"  />
 
 2. **Double-click** on the **Phenom Pharos User Interface icon** on the desktop to open Phenom Pharos software.
 
@@ -29,7 +29,7 @@ This guide explains step-by-step how to image sections in array tomography forma
 
 4. **Insert the sample holder** into the Phenom Pharos stage holder and **close the lid**.
 
-<img width="110" height="127" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
+<img width="200" height="240" alt="3  Insert sample holder" src="https://github.com/user-attachments/assets/4481166f-6efc-4161-9e02-a9ac78899a79 "  />
 
 5. The sample will be visible in the **microscope optical camera (NavCAM)** window.
 
@@ -246,7 +246,7 @@ After ribbon mapping and before imaging regions of interest (ROIs) at higher res
     * Click on **Save settings for ROI 0.0**.
     * Click **Close**.
 
-50.  Navigate to **ROI 0.0** **[61]** and right click. Normally, this would bring up a pop up box to propagate settings for **ROI 0.0** to all the sections. Hhowever, **ROI 0.0** (red box, small) in this example is now inside **ROI 1.1** (green box, big) because of the change in pixel size. Therefore, the pixel size for **ROI 1.1** needs to be changed to make this tile smaller so that ** ROI 0.0** can be selected. To change the pixel size for **ROI 1.1**, please follow step **48** and **49** above.
+50.  Navigate to **ROI 0.0** **[61]** and right click. Normally, this would bring up a pop up box to propagate settings for **ROI 0.0** to all the sections. However, **ROI 0.0** (red box, small) in this example is now inside **ROI 1.1** (green box, big) because of the change in pixel size. Therefore, the pixel size for **ROI 1.1** needs to be changed to make this tile smaller so that ** ROI 0.0** can be selected. To change the pixel size for **ROI 1.1**, please follow step **48** and **49** above.
 
 51. Once this is done, right click on **ROI 1.1** **[62]**. A pop up window with options will appear **[63]**, select **Array|Propagate properties of RO1.1. to all sections|Shortcut P**.  This will propagate imaging parameters for **ROI 1.1** across all sections corresponding to this region. Repeat this step for **ROI 0.0**.
 

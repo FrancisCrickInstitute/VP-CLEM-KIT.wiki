@@ -1,6 +1,6 @@
-This guide explains how to align stacks of images acquired from widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**. Image stacks can be aligned automatically or manually or sometimes a combination of both. First try to align the stacks automatically using either **StackReg**, **Linear Stack Alignment with SIFT**, or **TrakEM2**. If the results are unsatisfactory or need finer adjustments, TrakEM2 allows stacks to be manually aligned.
+This guide explains how to align stacks of images acquired from widefield fluorescence (WF) and single molecule localisation microscopy (SMLM) modalities using FIJI plugins like **StackReg**, **Linear Stack Alignment with SIFT**, and **TrakEM2**. Image stacks can be aligned automatically or manually or sometimes a combination of both. First try to align the stacks automatically using either **StackReg**, **Linear Stack Alignment with SIFT**, or **TrakEM2**. If the results are unsatisfactory or need finer adjustments, TrakEM2 also allows manual alignnment.
 
-This guide provides a step-by-step example using WF images, but the same process applies to SMLM and EM images. For more challenging cases, consult the plugin documentation.
+This guide provides a step-by-step example using WF images, but the same process applies to SMLM and EM images. For more challenging cases, consult the plugin documentation [here](https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html).
 
 ## Requirements
 
@@ -29,42 +29,35 @@ Make sure you have the following software and plugins installed:
 <img width="400" alt="ex_fullROI_WF" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/3d3560ea-95ac-489d-8da4-0f89f23578bb">
 
 5. **Save stack**  
-  - **File > Save as > tif**. 
+  - **File > Save as > Filename.tif**. 
  
-### Aligning with StackReg
+6. **Aligning the stack**
+
+_**With StackReg**_
 
   - Navigate to **Plugins > Registration > StackReg**.  
   - Select **Rigid Body** as the transformation method (allows rotations). If no rotations are expected, select **Translation**.  
   - Run the algorithm and verify the results. 
-  - Save results as tif file
+  - Save results as tif file.
 
-### Aligning with Linear Stack Alignment with SIFT**
+_**With Linear Stack Alignment with SIFT**_
 
-1. Navigate to **Plugins > Registration > Linear Stack Alignment with SIFT**.  
-2. Keep the default parameters and choose **Rigid** as the expected transformation.  
-3. Check the alignment results. If unsatisfactory, tweak the parameters and re-run.
-4. Save results as tif file.
+ - Navigate to **Plugins > Registration > Linear Stack Alignment with SIFT**.  
+ - Keep the default parameters and choose **Rigid** as the expected transformation.  
+ - Check the alignment results. If unsatisfactory, tweak the parameters and or transformation method and re-run.
+ - Save results as tif file.
 
+_**With TrakEM2**_
 
-### Aligning with TrakEM2
-
-1. **Organize the stack**  
-   - Create a new folder containing the image stack.  
-   - Open it in FIJI as a **virtual stack**.  
-
-2. **Check metadata**  
-   - Ensure the pixel size and bit depth are correct by navigating to **Image > Properties**.  
-   - Optionally, adjust the contrast and convert the image to **8-bit** format via **Image > Type > 8-bit**.  
-
-3. **Open TrakEM2**  
-   - Go to **File > New > TrakEM2 (blank)** and select the folder containing the image stack.  
-
-4. **Import the stack**  
-   - Right-click on the black canvas and select **Import > Import Stack**.  
+ - Create a new folder containing the image stack saved in step 5.    
+ - Navigate to **File > New > TrakEM2 (blank)** and select the folder containing the image stack.    
+ - Right-click on the black canvas and select **Import > Import Stack**.  
 
 <img width="500" alt="trakem2_import" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/4726a0c9-4778-4273-8cc3-29c0e25a8f00">
   
-5. After importing the stack, right-click on the canvas and select **Align > Least Squares > Align Layers**. 
+ - After importing the stack, right-click on the canvas and select **Align > Least Squares > Align Layers**. 
+
+
 6. Choose the range of slices to process (first, reference and last). It is important to choose a good reference slice for alignment. 
 7. Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation. If automatic alignment does not provide satisfactory results, manually align images using the protocol below.
 ---

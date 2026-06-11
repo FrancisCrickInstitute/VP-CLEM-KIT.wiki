@@ -91,18 +91,30 @@ _**With TrakEM2**_
 
 ## Manual Alignment with TrakEM2
 
-There are two ways to manually align images in a stack, using landmarks or moving sections on top of one another using layer overlays. It is also possible to combine results obtained with automatic alignment with manual steps on TrackEM for finer adjustments.  
+There are two ways to manually align images in a stack, landmarks and layer overlays. It is also possible to combine results obtained with automatic alignment with manual steps on TrackEM for finer adjustments. 
 
-8.  After importing stacks in step 4,  **Unlink sections**  
+ - After importing image stacks as described above,  **Unlink sections**. 
    - To independently transform sections, in the **Patches** mode, unlink sections by unchecking the chain symbol below the thumbnail on the left hand side or right-click and select **Link > Unlink All**.
 
-For sections requiring manual adjustments:  
+_**Align with landmarks**_
 
-9. **Align individual sections with landmarks** 
-  - Right-click on the workspace and select **Align > Align Layers with landmarks**. 
-  - In the layers mode, navigate to the sections to be transformed/aligned and add the same landmark in each of the sections. A good starting point is four landmarks in per section.
+ - Right-click on the canva and select **Align > Align Layers manually with landmarks**. 
 
-10. Or **Adjust individual sections by moving sections**  
+<img width="1072" height="873" alt="landmarks" src="https://github.com/user-attachments/assets/664ce1f4-3b0c-4b53-9b0f-29f476c61fcf" />
+
+ - Add landmarks on each of the section to be transormed. A good starting point is **four landmarks** per section. For example, navigate to **section 1 and add 4 landmarks**, then use the navigation bar at the **bottom left hand corner** to move to the next section to add the same 4 landmarks. Continue to do this until the landmarks are added to all the sections to be transformed. 
+
+<img width="1065" height="876" alt="landmarks2" src="https://github.com/user-attachments/assets/a298d085-0942-4fdb-ad2e-56132f942f71" />
+
+ - Play with different transformation methods.
+ - Exportthe aligned stack as decribed above.
+
+For more information on how to align layers with landmarks, please see details [here](https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html#landmarks). 
+
+
+_**Align with landmarks**_
+
+**Adjust individual sections by moving sections**  
    - Scroll to the image you want to transform/align (e.g section 2).  
   
 <img width="300" alt="trakem2_link" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/14f8701a-26b1-429e-afea-ca9cce5cc91f">
@@ -117,6 +129,9 @@ For sections requiring manual adjustments:
 
 3. **Overlay for reference**  
    - In the **Layers** mode, set the reference image to the red channel and adjust transparency to check alignment.  
+
+
+https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html#landmarks
 
 4. **Resize the Canvas**  
    - Use **Display > Rescale Display** to adjust the canvas size before saving.  

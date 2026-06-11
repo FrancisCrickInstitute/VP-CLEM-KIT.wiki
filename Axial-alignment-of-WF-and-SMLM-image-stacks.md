@@ -61,7 +61,7 @@ _**With TrakEM2**_
 
 <img width="339" height="225" alt="accept default settings" src="https://github.com/user-attachments/assets/02eb4008-1e3b-404b-b231-f2377dff6055" />
 
-**Note:** It is important to save the TrakEM project in each step in case you have to go back to the previous step as there is no undo buttom. To do this ** right-click on the canvas > Project > Save as**.
+**Note:** It is important to save the TrakEM project in each step in case you have to go back to the previous step as there is no undo buttom. To do this **right-click on the canvas > Project > Save as**.
 
  - Right-click on the canvas and select **Align > Align Layers**. 
 <img width="1008" height="929" alt="align" src="https://github.com/user-attachments/assets/58866a74-985a-48d4-af94-df8cc3966346" />
@@ -75,7 +75,7 @@ _**With TrakEM2**_
 
 <img width="333" height="433" alt="accept default settings2" src="https://github.com/user-attachments/assets/1c830cea-d242-40ab-9aba-7dfb076998f9" />
 
- - Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with affine for expected transformation and rigid for desired transformation. 
+ - Experiment with different transformations (e.g., **Affine** or **Rigid**) and parameters. We recomend starting with **affine for expected transformation** and **rigid for desired transformation**. 
 
 <img width="314" height="375" alt="affine" src="https://github.com/user-attachments/assets/095ea658-88ae-4673-82a9-e72b2bb513d8" />
 
@@ -83,10 +83,10 @@ _**With TrakEM2**_
 
  - Check the results, if they are satisfactory, resize the canvas before saving the results. To do this, **right click > Display > Autoresize canvas/layerset**. 
 
- - Export the aligned stack, **right click > Export > Make Flat**. 
- - Choose **8 bit** for image type,  and a **start and end slice** for the stack to export.
+ - Export the aligned stack via **right click > Export > Make Flat**. Choose **8 bit** for image type,  and a **start and end slice** to export (e.g 1-37).
 
 **Note:** If the automatic alignment does not provide satisfactory results, manually align images using the protocol below.
+
 ---
 
 ## Manual Alignment with TrakEM2

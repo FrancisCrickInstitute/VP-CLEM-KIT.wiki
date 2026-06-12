@@ -6,7 +6,7 @@ Make sure you have the following software and plugins installed:
 
 In this case we will apply the method to the overlay between super-resolution and electron microscopy images, but the same steps can be applied to any other pair of images.
 
-# Prepare SR images
+# Prepare SMLM images for transformation
 
 1. **Adjust Contrast and Bit Depth**:
 
@@ -46,14 +46,15 @@ BigWarp needs all the functionalities of a mouse, therefore it is convenient to 
 
 1. Identify a feature recognizable in both images.
 2. Press **Space** to enter landmark mode.
-3. Click the feature in the SR image to create a landmark.
-4. Exit landmark mode pressing **Space** and find the same feature in the EM image.
-5. Repeat until 4 or more landmarks are set. If you are working with 3D data, add 4 landmarks on each section throughout the 3D stack.
-6. Press **T** and **F** to transform and overlay the images. An affine transformation has been tested and works better for arrays of sections.
+3. Click the feature in the SR image to create a landmark and find the same feature in the EM image.
+4. Repeat until 4 or more landmarks are set. If you are working with 3D data, add 4 landmarks on each section throughout the 3D stack.
+5. Press **T** and **F** to transform and overlay the images. 
+6. Under **settings > BigWarp options**, choose **affine transformation**. This has been tested and works better for arrays of sections.
 
 <img width="1506" alt="Screenshot 2024-06-17 at 17 36 18" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/e036b1d2-441e-44c1-8dd9-b5393bf69dda">
 
-7. Export the aligned image via **File > Export Moving Image**.
+7. Save landmarks via **File > Export landmarks**.
+8. Export the aligned image via **File > Export Moving Image**.
 
 <img width="300" alt="bigwarp_export" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/02594ea6-de72-43c7-9860-d7b6a1563421">
 
@@ -70,19 +71,21 @@ When overlaying two stacks that are already aligned, the landmarks for the trans
 2. For other sections, import landmarks via **File > Import Landmarks** after the images are opened with BigWarp.
 3. Transform and export the new image, you can press **T** and **F** to check that they are correct.
 
-# Overlay images in FIJI
+# Overlay LM images onto EM images
 
-Once the images are transformed, we are ready to overlay them.
+Once the images are transformed, we are ready to overlay/merge them. There are two ways to do this, using Overlay Image or Merge channels.
 
 1. **Using "Overlay Image":**
    - Open the two images.
    - Navigate to **Image > Overlay > Add Image**.
    - Set opacity (e.g., 50%) and choose "zero transparent".
+   - Save the overlay as tif.
 
 2. **Using Merge Channels (Recommended):**
    - Open both images.
    - Navigate to **Image > Color > Merge Channels**.
    - Assign channels to different colors.
+   - Save the overlay as tif.
 
 # FAQ
 

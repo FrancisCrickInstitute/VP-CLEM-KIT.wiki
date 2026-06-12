@@ -127,7 +127,7 @@ This command will analyse the files in the folder and save the localisation file
 For a step by step workflow for batch processing a folder, please follow the steps below.
 
 1. Drag and drop the folder with the images to be analysed in the console.
-2. Perform step 1 - 5 under **Process the blinking image** above.
+2. Perform step 1 - 5 under [Process the blinking image](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#process-the-blinking-image) above.
 3. Open TextEdit document and copy the command below.
 
 ```

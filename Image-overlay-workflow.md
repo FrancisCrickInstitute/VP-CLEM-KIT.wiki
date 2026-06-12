@@ -58,6 +58,15 @@ BigWarp needs all the functionalities of a mouse, therefore it is convenient to 
 
 <img width="300" alt="bigwarp_export" src="https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/assets/72971822/02594ea6-de72-43c7-9860-d7b6a1563421">
 
+## BigWarp Controls
+
+- **Right click**: rotate
+- **Left click**: move
+- **Command + Scroll**: zoom
+- **Space**: toggle landmark mode
+- **T**: transform
+- **F**: fuse mode (shows overlay in real-time)
+
 ### Notes:
 
 - Landmarks can be adjusted by dragging in landmark mode or deleted via right-click on the mouse.
@@ -89,33 +98,11 @@ Once the images are transformed, we are ready to overlay/merge them. There are t
 
 # FAQ
 
-
-## BigWarp Controls
-
-- **Right click**: rotate
-- **Left click**: move
-- **Command + Scroll**: zoom
-- **Space**: toggle landmark mode
-- **T**: transform
-- **F**: fuse mode (shows overlay in real-time)
-
 ## Overlay order 
 
-Normally we want to align the highest resolution measurement in the first step (for instance, if we want to align EM and WF, the highest resolution is EM). Then we use BigWarp to transform the lower resolution sections (in this case, the WF) to overlap with the higher resolution (EM).
+Normally we want to align the highest resolution measurement in the first step (for instance, if we want to align EM and WF, the highest resolution is EM). Then we use BigWarp to transform the lower resolution sections (in this case, the WF) to overlap with the higher resolution (EM). Then, when they are overlaid, as the EM is aligned, and the WF is overlaid to the EM, it will be overlaid too.
 
-Then, when they are overlaid, as the EM is aligned, and the WF is overlaid to the EM, it will be overlaid too.
-
-## Scaling Lower Resolution Images
-
-Before overlaying images of different resolutions, it is crucial to ensure that the lower resolution image is scaled to match the higher resolution image. In FIJI, this can be done as follows:
-
-1. Open both the high-resolution and low-resolution images in FIJI.
-1. Check the pixel size of each image by navigating to **Image > Properties**.
-1. Calculate the scaling factor required to match the pixel size of the higher resolution image.
-1. Resize the lower-resolution image by selecting **Image > Scale**, entering the scaling factor, and ensuring the option 'None' is selected to avoid interpolation and display the true pixelation of the image.
-1. Save the scaled image and proceed with the overlay steps as described above.
-
-## Overlaying difficult images
+## Overlaying difficult images like puncta
 
 When overlaying unknown structures from super-resolution microscopy onto electron microscopy images, the process can be challenging if the structure of interest is ambiguous. To achieve an accurate overlay, a stepwise approach can be used:
 

@@ -128,15 +128,16 @@ For a step by step workflow for batch processing a folder, please follow the ste
 
 1. Get the path of the folder with the images (called path-to-folder in this guide). Alternatively, drag and drop the folder with the images to be analysed in the console, you'll get the path.
 2. Perform step 1 - 5 under [Process the blinking image](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#process-the-blinking-image) above.
-3. Open TextEdit document and copy the command below.
+3. Open a TextEdit document and copy the command below.
 
 ```
 python -m picasso localize /path-to-folder/storm_1/ -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 ```
-4. Replace the "path-to-folder" with the pathname in step 1, the gradient and box length with the parameters determined in step 2. For example the line below will be a complete script to analyse section 4
+4. Replace the "path-to-folder" with the pathname in step 1, the `gradient` and `box length` with the parameters determined in step 2. For example the line below will be a complete script to analyse section 4.
 
+```
 python -m picasso localize /Users/lumkwad/Desktop/EM04788_03_Substrate_05/EM04788_02_Substrate_05/Analysis/section4/roi2/storm_1 -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
-
+```
 5. Determine the parameters for all the sections and add them to the TextEdit document, see example below.
 
 ```
@@ -145,9 +146,9 @@ python -m picasso localize /Users/lumkwad/Desktop/EM04788_03_Substrate_05/EM0478
 python -m picasso localize /Users/lumkwad/Desktop/EM04788_03_Substrate_05/EM04788_02_Substrate_05/Analysis/section6/roi2/storm_1 -a mle -g 2000 -bl 32 -s 0.546 -qe 0.85 -b 11 --pixelsize 145 --suffix _mle
 
 ```
-6. Save the TextEdit document with filename and end with .sh
+6. Save the TextEdit document with any filename you like and **end it with `.sh`** extension.
 
-7. Drag and drop the filename.sh to the console and run the script. This command will analyse the files in the folder and save the localisation files with and without drift correction.
+7. Drag and drop the `filename.sh` to the terminal and press enter. This command will analyse the files in the folder and save the localisation files with and without drift correction.
 
 ### Automating with scripts
 

@@ -86,6 +86,7 @@ _**With TrakEM2**_
  - Export the aligned stack via **right click > Export > Make Flat**. Choose **8 bit** for image type,  and a **start and end slice** to export (e.g 1-37).
 
 **Note:** If the automatic alignment does not provide satisfactory results, manually align images using the protocol below. If the automated alignment resulted in some sections aligned but others not aligned, for example **section 1-10** is aligned, **11-30** is aligned and **31-37** is aligned, use the **landmark alignment** to add landmarks on section 10 and 11 so that section 1 - 30 can be aligned and do the same for section 30 and 31.
+
 ---
 
 ## Manual Alignment with TrakEM2

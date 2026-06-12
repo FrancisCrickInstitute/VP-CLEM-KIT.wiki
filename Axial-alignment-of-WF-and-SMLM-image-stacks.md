@@ -131,6 +131,6 @@ _**Align with layer overlays**_
  - Align **section 3** (now green channel) to **section 2** (now red channel) as previously described.
  - Repeat the **two steps** above until all sections are aligned. 
 
-**Tip** Press **space** to change opacity/transparency to check the alignment.  
+💡 **Tip**: Press **space** to change opacity/transparency to check the alignment.  
 
 - Once all the sections are aligned, **resize the canvas and export the stack** as previously described above.

@@ -89,7 +89,7 @@ After SMLM acquisition, the data must be reconstructed to generate localisations
    Note: For more information on parameter selection, see the guide on [photon conversion parameters](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#photon-conversion-parameters)  
    Note: For more information on magnification in SMLM, read [this explanation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Localise-and-fit-single-molecules#about-magnification-in-smlm)
 
-09. **Axial alignment of WF and SMLM image stacks** 
+09. **Axial alignment of WF and SMLM image stacks**  
 This step aligns serial images from WF and SMLM into image stacks that represents the volume of the sample. This can be done automatically, manually or a combination of both. Step-by-step instructions can be found [here](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Axial-alignment-of-WF-and-SMLM-image-stacks).
 
 # C. Array tomography 
@@ -112,7 +112,7 @@ The open source software SBEMimage is connected to the Phenom Pharos through the
 14. **Array tomography on the Phenom Pharos**  
 To image serial sections and ROIs in array tomography mode on the Phenom Pharos using SBEMimage, follow [this guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Array-Tomography)
 
-15. **EM image processing: Manual lateral tile stitching**  
+15. **EM image processing: Lateral tile stitching**  
 To image large ROIs with sufficient resolution to see intracellular structures, it is likely that multiple image tiles will have been acquired on the benchtop SEM. These tiles can be stitched together to form a single image following [these instructions](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Manual-stitching-with-TrakEM2)
 
 16. **EM Image processing: Axial alignment of EM image stacks**  

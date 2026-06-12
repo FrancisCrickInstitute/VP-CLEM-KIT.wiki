@@ -134,3 +134,5 @@ _**Align with layer overlays**_
 💡 **Tip**: Press **space** to change opacity/transparency to check the alignment.  
 
 - Once all the sections are aligned, **resize the canvas and export the stack** as previously described above.
+
+For more information on how to align layers with layer overlays, please see details [here](https://www.youtube.com/watch?v=kUyXQRcKWOk&t=268s).

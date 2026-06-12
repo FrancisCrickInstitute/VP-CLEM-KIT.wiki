@@ -85,8 +85,7 @@ _**With TrakEM2**_
 
  - Export the aligned stack via **right click > Export > Make Flat**. Choose **8 bit** for image type,  and a **start and end slice** to export (e.g 1-37).
 
-**Note:** If the automatic alignment does not provide satisfactory results, manually align images using the protocol below.
-
+**Note:** If the automatic alignment does not provide satisfactory results, manually align images using the protocol below. If the automated alignment resulted in some sections aligned but others not aligned, for example **section 1-10** is aligned, **11-30** is aligned and **31-37** is aligned, use the **landmark alignment** to add landmarks on section 10 and 11 so that section 1 - 30 can be aligned and do the same for section 30 and 31.
 ---
 
 ## Manual Alignment with TrakEM2
@@ -102,16 +101,14 @@ _**Align with landmarks**_
 
 <img width="500" alt="landmarks" src="https://github.com/user-attachments/assets/664ce1f4-3b0c-4b53-9b0f-29f476c61fcf" />
 
- - Add landmarks on each of the section to be transormed. A good starting point is **four landmarks** per section. For example, navigate to **section 1 and add 4 landmarks**, then use the navigation bar at the **bottom left hand corner** to move to the next section to add the same 4 landmarks. Continue to do this until the landmarks are added to all the sections to be transformed. 
+ - Add landmarks on each of the section to be transormed. A good starting point is **four landmarks** per section. For example, navigate to **section 1 and add 4 landmarks**, then use the navigation bar at the **bottom left hand corner** to move to the next section to add the same 4 landmarks. Continue to do this until the landmarks are added to all the sections to be transformed.
+ - Press **enter** to choose the transormation method and play with different **transformation methods**.
 
 <img width="500" alt="landmarks2" src="https://github.com/user-attachments/assets/a298d085-0942-4fdb-ad2e-56132f942f71" />
 
- - Play with different **transformation methods**.
- - Export aligned stack as decribed above.
+ - Asess the results, if satiesfactory export aligned stack as decribed above.
 
 For more information on how to align layers with landmarks, please see details [here](https://syn.mrc-lmb.cam.ac.uk/acardona/INI-2008-2011/trakem2_manual.html#landmarks). 
-
-**Tip:** If the automated alignment resulted in some sections aligned but others not aligned, for example **section 1-10** is aligned, **11-30** is aligned and **31-37** is aligned, use the **landmark alignment** to add landmarks on section 10 and 11 so that section 1 - 30 can be aligned and do the same for section 30 and 31.
 
 _**Align with layer overlays**_
 
@@ -125,10 +122,10 @@ _**Align with layer overlays**_
 
 <img width="943" height="945" alt="transorm" src="https://github.com/user-attachments/assets/f0492997-8b8e-41ff-a64a-c438c32e9f4b" />
 
- - Drag the **green channel** over the **red channel**. 
-  - If the image does not overlay properly, it may be necessary to **rotate** the image to align it using the **rotation tool** (circle with the line). 
- - As last resort if the images still do not align, the **yellow box handles** can be used to scale the image.  
-   - Press **Enter** or **right click and apply transform** to **apply the transformation to this section** or **propagate them to the last section**.
+ - Drag the **green channel image** over the **red channel**. 
+   - If the image does not overlay properly, it may be necessary to **rotate** the image to align it using the **rotation tool** (circle with the line). 
+   - As last resort if the images still do not align, the **yellow box handles** can be used to scale the image.  
+ - Press **Enter** or **right click and apply transform**. Choose either to **apply the transformation to this section** or **propagate them to the last section**.
 
  - Use the **mouse wheel** to move to the **next section**. 
  - Align **section 3** (now green channel) to **section 2** (now red channel) as previously described.

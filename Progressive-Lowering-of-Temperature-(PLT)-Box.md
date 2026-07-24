@@ -6,17 +6,18 @@ The PLT Box is used as part of the [EasyIRF protocol](https://github.com/Francis
 
 The PLT Box consists of an off-the-shelf compressor-based portable cooler with custom electronics. The electronics comprise two boards — a **controller board** and an **LED panel board** — connected by a ribbon cable, keeping heat-producing components outside the cooler.
 
-<img width="302" height="198" alt="Alpicool C9" src="https://github.com/user-attachments/assets/6e3f12ad-046c-4f68-bed9-fefb0f60b56e" />
-<img width="244" height="198" alt="Philips TB5301" src="https://github.com/user-attachments/assets/84e4977b-7ff2-4d1e-a739-caadaf1861b1" />
+Two cooler boxes have been tested: the **Alpicool C20** and the **Philips TB5301**. Both perform similarly; the Philips reaches −20 °C slightly faster.
 
-Two cooler boxes have been tested: the **Alpicool C9** and the **Philips TB5301**. Both perform similarly; the Philips reaches −20 °C slightly faster.
+![Freezers tested](https://placehold.co/600x400?text=Freezers+tested "Freezers tested.")
+
+**Figure 1.** Freezers tested.
 
 ---
 
 ## What to order
 
 ### Cooler box
-Either an Alpicool C9 or a Philips TB5301 (or equivalent compressor-based cooler accepting 12–24 V DC).
+Either an Alpicool C20 or a Philips TB5301 (or equivalent compressor-based cooler accepting 12–24 V DC).
 
 ### PCBs
 Order the assembled PCBs using the [Manufacturing Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) (BOM, Gerbers, Pick and Place). See the [PCB ordering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards) for step-by-step instructions.
@@ -25,7 +26,7 @@ Order the assembled PCBs using the [Manufacturing Files](https://github.com/Fran
 The controller board is designed to work with a [Mean Well GST220A24-R7B](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) 24 V PSU. This PSU can also power the cooler via dedicated screw terminals (most compressor coolers accept 12–24 V).
 
 ### 3D printed enclosure and acrylic sheet
-Print the enclosure and acrylic lid from the manufacturing files in the [repository](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box). You will need **10× M3 heat-set threaded inserts**: 8 for the enclosure walls and lid, and 2 dedicated to the XT60 panel-mount connector. The acrylic lid is transparent so the OLED is visible without opening the box.
+Print the enclosure and cut the acrylic lid using the manufacturing files in the [repository](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box). You will need **10× M3×5mm heat-set threaded inserts**: 8 for the enclosure walls and lid, and 2 dedicated to the XT60 panel-mount connector. The acrylic lid is transparent so the OLED is visible without opening the box.
 
 > **Adapting to a different freezer:** The enclosure design can be modified to re-route cable exits to whichever sides suit your freezer geometry. The acrylic lid can also be modified to rotate the OLED display orientation if needed. Both source files are in the repository.
 
@@ -34,7 +35,7 @@ Print the enclosure and acrylic lid from the manufacturing files in the [reposit
 |-----------|------|------|
 | XT60 panel-mount female connector (freezer power) | — | [Amazon](https://www.amazon.co.uk/dp/B0DBV3KZRX) |
 | Panel-mount PSU connector | Kycon KPJX-PM-4S-S | [Digikey](https://www.digikey.co.uk/en/products/detail/kycon-inc/KPJX-PM-4S-S/9990082) |
-| Panel-mount power switch | — | — |
+| Panel-mount power switch | RS 180-375 | [RS Components](https://uk.rs-online.com/web/p/rocker-switches/0180375) |
 | Spade connectors (for power switch wiring) | RS 208-2464 | [RS Components](https://uk.rs-online.com/web/p/spade-connectors/2082464) |
 
 ### LED panel mounting
@@ -42,7 +43,7 @@ Print the enclosure and acrylic lid from the manufacturing files in the [reposit
 
 ### Wiring components
 - Ferrule crimping tool + assorted ferrules (strongly recommended for all screw terminal connections)
-- Hook-up wire, minimum **22 AWG** for all connections between panel-mount components and the PCB. Example: [RS 1805910](https://uk.rs-online.com/web/p/hook-up-wire/1805910)
+- Hook-up wire, minimum **16 AWG** for all connections between panel-mount components and the PCB. Example: [RS 208-1069](https://uk.rs-online.com/web/p/hook-up-wire/2081069)
 
 ### I2C peripherals
 | Component | Link |
@@ -56,7 +57,7 @@ Print the enclosure and acrylic lid from the manufacturing files in the [reposit
 ### Other
 - Three K-type thermocouple probes with bare wire ends (connected directly to screw terminals on the PCB)
 - MicroSD card (FAT32 formatted)
-- Ribbon cable, 30 cm ([Amazon](https://www.amazon.co.uk/dp/B0GFVGLCDG))
+- Ribbon cable, 30 cm ([Amazon](https://www.amazon.co.uk/dp/B0GFVGLCDG), or [Digikey](https://www.digikey.co.uk/en/products/detail/molex/0150200665/22207279))
 
 ---
 
@@ -79,50 +80,56 @@ Cut the acrylic plate on a laser cutter using the [manufacturing files](https://
 
 ### Step 1 — Prepare the 3D printed enclosure
 
-> [IMAGE: Enclosure with threaded inserts being pressed in]
-
 1. Press **10× M3 heat-set threaded inserts** into the recesses using a soldering iron: 8 for the enclosure walls and acrylic plate mounting points, and 2 for the XT60 connector.
-3. Fit the panel-mount components into their cutouts on the enclosure:
+
+![Enclosure with threaded inserts](https://placehold.co/600x400?text=Enclosure+with+threaded+inserts "Enclosure with threaded inserts.")
+
+**Figure 2.** Enclosure with threaded inserts being pressed in.
+
+2. Fit the panel-mount components into their cutouts on the enclosure:
    - **PSU connector** ([Kycon KPJX-PM-4S-S](https://www.digikey.co.uk/en/products/detail/kycon-inc/KPJX-PM-4S-S/9990082)) — solder wires to the connector pins before fitting; secure with **M2.5×? mm screws** *(length TBC)*.
    - **Power switch** — snaps into its cutout. Wire it up after mounting using [spade connectors](https://uk.rs-online.com/web/p/spade-connectors/2082464) (RS 208-2464).
    - **XT60 panel-mount female connector** ([Amazon](https://www.amazon.co.uk/dp/B0DBV3KZRX)) — solder wires to the connector before fitting; secure into the 2 dedicated heat-set inserts with **countersunk M3×? mm screws** *(length TBC)*.
 
-> [IMAGE: Enclosure with panel-mount components fitted]
+![Enclosure with panel-mount components](https://placehold.co/600x400?text=Enclosure+with+panel-mount+components "Enclosure with panel-mount components.")
+
+**Figure 3.** Enclosure with panel-mount components fitted.
 
 > **Tip:** For the PSU and XT60 connectors, solder and tin the wires before fitting — access becomes difficult once they are locked in. The power switch is the exception: snap it in first, then attach the spade connectors. Use ferrules on all wire ends going into screw terminals, and minimum 22 AWG wire throughout.
 
 > **Adapting to a different freezer:** The enclosure cable exits can be repositioned in the 3D model to suit your freezer geometry. The acrylic lid can also be modified to rotate the OLED display orientation. Source files are in the repository.
 
-### Step 2 — Mount the LED panel inside the freezer
-
-> [IMAGE: LED panel with adhesive spacers attached to the back]
+### Step 2 — Mount the components on the freezer
 
 1. Attach [adhesive PCB spacers](https://www.digikey.co.uk/en/products/detail/essentra-components/CBABS015A/8030527) to the back (non-LED side) of the LED panel. These lift the board off the surface and allow air circulation.
+
+![LED panel with adhesive spacers](https://placehold.co/600x400?text=LED+panel+with+adhesive+spacers "LED panel with adhesive spacers.")
+
+**Figure 4.** LED panel with adhesive spacers attached to the back.
+
 2. Clean and dry the inside surface of the freezer lid. Peel the spacer adhesive and press the LED panel firmly onto the lid, LEDs facing downward into the chamber. Hold in place for a minute to allow the adhesive to set.
-3. Fit the **magnetic door switch**: fix the sensor half to the freezer body and the magnet to the lid, at a position where they align when the lid is closed. Route the sensor cable out of the freezer.
-4. Attach the **enclosure** (containing the controller PCB) to the top of the freezer lid using strips of [double-sided foam tape](https://www.accu.co.uk/double-sided-foam-tape/768139-HDSFT-10-12-PE-BL). Use enough strips to accommodate the surface texture of the lid.
+
+3. Attach the **enclosure** (containing the controller PCB) to the top of the freezer lid using strips of [double-sided foam tape](https://www.accu.co.uk/double-sided-foam-tape/768139-HDSFT-10-12-PE-BL). Use enough strips to accommodate the surface texture of the lid.
 
 > **Important — ribbon cable alignment:** Before fixing the enclosure permanently, position it so that the controller PCB (on top of the lid) sits directly above the LED panel PCB (on the underside of the lid). The 30 cm ribbon cable connecting them should have some slack but must not be under tension or sharply bent. Adjust the enclosure position before the foam tape sets.
 
-> [IMAGE: LED panel mounted on freezer lid interior; enclosure taped to lid top; door switch fitted]
+4. Fit the **magnetic door switch**: fix the sensor half to the freezer body and the magnet to the lid, at a position where they align when the lid is closed. Route the sensor cable out of the freezer.
+
+![Components attached to the freezer](https://placehold.co/600x400?text=Components+attached+to+the+freezer "Components attached to the freezer.")
+
+**Figure 5.**: Enclosure taped to lid top; door switch fitted.
 
 ### Step 3 — Assemble the enclosure
 
-> [IMAGE: Controller board with ribbon cable and STEMMA connections]
+![Controller board connections](https://placehold.co/600x400?text=Controller+board+connections "Controller board connections.")
+
+**Figure 6.** Controller board with ribbon cable and STEMMA connections.
 
 1. Connect the [30 cm ribbon cable](https://www.amazon.co.uk/dp/B0GFVGLCDG) between the LED panel and the controller board.
-2. Place the controller PCB into the 3D printed enclosure and secure it with **4× M3×6 mm screws** into the threaded inserts.
-3. Mount the **OLED** and **rotary encoder** boards onto the acrylic plate with M2.5 screws — orientation is screw → acrylic plate → board → nut:
-   - OLED: **M2.5×A mm** screws + nuts *(length TBC)*
-   - Encoder: **M2.5×B mm** screws + nuts *(length TBC)*
-4. Connect the **I2C chain** using STEMMA QT cables:
-   - **10 cm cable** from the STEMMA QT connector on the PCB to the OLED display.
-   - **5 cm cable** from the OLED to the rotary encoder.
-5. Secure the acrylic plate onto the enclosure with **4× M3×8 mm button-head screws**. The OLED should be visible through the clear plate.
 
-### Step 4 — Wiring
+![Controller board wiring](https://placehold.co/600x400?text=Controller+board+wiring "Controller board wiring.")
 
-> [IMAGE: Controller board screw terminals with labelled wires]
+**Figure 7.** Controller board screw terminals with labelled wires.
 
 Crimp a ferrule onto every wire end before inserting it into a screw terminal. This prevents stray strands and makes connections more reliable.
 
@@ -132,13 +139,37 @@ Crimp a ferrule onto every wire end before inserting it into a screw terminal. T
 
 3. **Freezer power (XT60):** Cut the original car-power connector off the freezer's DC cable. Solder the cable directly to an [XT60 male plug](https://www.amazon.co.uk/dp/B0DBV3KZRX). The panel-mount XT60 female on the enclosure then connects via wires to the cooler screw terminals on the board. This allows the controller to switch the freezer on/off via GPIO33.
 
-4. **Magnetic door switch:** Route the switch cable to the enclosure and connect the two wires to the door-switch screw terminals on the board. Polarity does not matter for the normally-closed switch.
 
-5. **Thermocouples:** Connect up to three K-type probes (bare wire ends) directly into the thermocouple screw terminals on the PCB (T1, T2, T3). Suggested placement: one near the sample, one near the LED panel, one for ambient reference.
+2. Place the controller PCB into the 3D printed enclosure and secure it with **4× M3×6 mm screws** into the threaded inserts.
+3. Mount the **OLED** and **rotary encoder** boards onto the acrylic plate with M2.5 screws — orientation is screw → acrylic plate → board → nut:
+   - OLED: **M2.5×A mm** screws + nuts *(length TBC)*
+   - Encoder: **M2.5×B mm** screws + nuts *(length TBC)*
+4. Connect the **I2C chain** using STEMMA QT cables:
+   - **10 cm cable** from the STEMMA QT connector on the PCB to the OLED display.
+   - **5 cm cable** from the OLED to the rotary encoder.
+5. Secure the acrylic plate onto the enclosure with **4× M3×8 mm button-head screws**. The OLED should be visible through the clear plate.
 
-> [IMAGE: Fully wired enclosure before lid is closed]
+### Step 4 — External Wiring
+
+1. **Magnetic door switch:** Route the switch cable to the enclosure and connect the two wires to the door-switch screw terminals on the board. Polarity does not matter for the normally-closed switch.
+
+2. **Thermocouples:** Connect up to three K-type probes (bare wire ends) directly into the thermocouple screw terminals on the PCB (T1, T2, T3). Suggested placement: one near the sample, one near the LED panel, one for ambient reference.
+
+
+3. **Cooler:** Connect the modifier cooler cable to the XT60 port on the back of the enclosure
+
+4. **PSU:** Connect the PSU wire to the circular port on the back of the enclosure.
+
+![Control board wired](https://placehold.co/600x400?text=Control+board+wired "Control board wired.")
+
+**Figure 8.** Fully wired enclosure before lid is closed and cooler cable connected on the back of the enclosure.
 
 > **Secure all cables on the door.** The ribbon cable and thermocouple wires run across a moving surface and can be damaged by repeated opening and closing of the lid. Once wiring is complete, route them flat against the door and fix them in place with tape — electrical tape works well, but any tape that holds securely is fine. Make sure there is enough slack for the lid to open fully without pulling on any connection.
+
+![Secure wiring](https://placehold.co/600x400?text=Secure+wiring "Secure wiring.")
+
+**Figure 9.** Secure wires and ribbon cable with tape at the edge of the cooler door.
+
 
 ### Step 5 — Flash the firmware
 
@@ -171,6 +202,11 @@ Crimp a ferrule onto every wire end before inserting it into a screw terminal. T
    - **Partition Scheme:** `Default 4MB with spiffs` (or `Huge APP` if you get a "sketch too large" error)
    - **Upload Speed:** `921600`
    - **Port:** the COM/tty port that appears when you plug in the board
+
+![Flashing parameters](https://placehold.co/600x400?text=Flashing parameters "Flashing parameters.")
+
+**Figure 10.** Flashing parameters on Arduino software.
+
 
    > **Note on compile time:** The first compile is slow (2–5 min) because the WiFi/networking stack is large — this is normal. Subsequent compiles are much faster as Arduino caches unchanged files. Make sure the cache is enabled under **File → Preferences → "Compiler warnings"** (the cache folder should be set).
 

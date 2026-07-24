@@ -1,320 +1,234 @@
-Progressive Lowering of Temperature (PLT) is a method for low temperature dehydration of biological cells and tissues using solvents such as ethanol or acetone. Dehydration of the sample as the temperature drops from 4°C to -20°C is followed by infiltration with a methacrylate resin such as LR White at -20°C, and then by UV polymerisation of the resin at -20°C, before returning the sample to room temperature for sectioning and imaging. PLT is used as part of the EasyIRF protocol to preserve fluorescence into resin for post-embedding correlative light and electron microscopy. The PLT Box replaces the automated freeze substitution unit and liquid nitrogen normally used for In Resin Fluorescence protocols, making the EasyIRF protocol cheaper and more accessible for light microscopy facilities and low resource situations. 
+# PLT Box
 
-The PLT Box consists of an off-the-shelf compressor-based portable cooler box, modified with custom electronics. The electronics are designed to be manufactured as a single board, which can then be snapped into two boards: the controller Printed Circuit Board (PCB) and the LED panel PCB. The two panels can then be connected together with an A to A, 60 pin, FPC cable thus keeping most of the heat producing electronics on the outside of cooler box.  
+Progressive Lowering of Temperature (PLT) is a method for low-temperature dehydration of biological cells and tissues using solvents such as ethanol or acetone. The sample is dehydrated as the temperature drops from 4 °C to −20 °C, infiltrated with a methacrylate resin (e.g. LR White) at −20 °C, and then UV-polymerised at −20 °C before returning to room temperature for sectioning and imaging.
 
+The PLT Box is used as part of the [EasyIRF protocol](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT) to preserve fluorescence into resin for post-embedding correlative light and electron microscopy (CLEM). It replaces the automated freeze-substitution unit and liquid nitrogen normally required for In-Resin Fluorescence protocols, making the EasyIRF protocol cheaper and more accessible.
 
-<img width="302" height="198" alt="alpicool" src="https://github.com/user-attachments/assets/6e3f12ad-046c-4f68-bed9-fefb0f60b56e" />
-<img width="244" height="198" alt="philips" src="https://github.com/user-attachments/assets/84e4977b-7ff2-4d1e-a739-caadaf1861b1" /> 
+The PLT Box consists of an off-the-shelf compressor-based portable cooler with custom electronics. The electronics comprise two boards — a **controller board** and an **LED panel board** — connected by a ribbon cable, keeping heat-producing components outside the cooler.
 
+<img width="302" height="198" alt="Alpicool C9" src="https://github.com/user-attachments/assets/6e3f12ad-046c-4f68-bed9-fefb0f60b56e" />
+<img width="244" height="198" alt="Philips TB5301" src="https://github.com/user-attachments/assets/84e4977b-7ff2-4d1e-a739-caadaf1861b1" />
 
-Two cooler boxes have been tested: An Alpicool C9 and a Philips TB5301. They both performed similarly with the Philips reaching -20 °C faster. The cooler boxes need to be slightly modified to allow for the mounting of the LED panel.  
-
-The PCB design files can be found in [documentation](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics).
-
-A first version of the board was designed for testing the premises (light intensity, temperatures, curing times) while a second version was designed to address findings from the first, specifically:
-* On board modulation of the LED intensity
-* Smaller (in dimensions) LED panel with a denser LED pattern
-* On board 3-point temperature monitoring
-* Safety features: Thermal fuses, UV interlock and smart control
-<img width="597" height="374" alt="v1" src="https://github.com/user-attachments/assets/c134c37c-9260-4754-9f62-9d3e742b1845" />
-<img width="229" height="438" alt="v2" src="https://github.com/user-attachments/assets/b7ec7990-14fa-4593-9904-1b599c72e5a7" />
-
-
-# PLT Box Control System
-
-**Precision UV illumination for progressive lowering of temperature sample preparation**
+Two cooler boxes have been tested: the **Alpicool C9** and the **Philips TB5301**. Both perform similarly; the Philips reaches −20 °C slightly faster.
 
 ---
 
-## Overview
+## What to order
 
-The PLT Box Control System is a purpose-built electronics platform designed for controlled UV illumination in PLT workflows. Built around the ESP32 microcontroller, this system integrates precision LED control, multi-point temperature monitoring, safety interlocks, and comprehensive data logging into a compact, research-ready package. Developed by the VP-CLEM-KIT team, this system enables reproducible sample preparation protocols to be run with full environmental monitoring and traceability.
+### Cooler box
+Either an Alpicool C9 or a Philips TB5301 (or equivalent compressor-based cooler accepting 12–24 V DC).
 
----
-
-## Repository Resources
-
-| Resource | Description |
-|----------|-------------|
-| [Firmware Source](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware/UV_Cryo_V5_20.ino) | ESP32 Arduino firmware (V5.20) |
-| [Manufacturing Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) | BOM, Gerbers, Pick and Place |
-| [EDA Project](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/EDA) | EasyEDA schematic and PCB design |
-
----
-
-## Ordering the Assembled PCBs
-
-To order the assembled circuit boards download the Manufacturing Files from the link above and follow this [guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards).
-
----
-## Other Components to Order
+### PCBs
+Order the assembled PCBs using the [Manufacturing Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) (BOM, Gerbers, Pick and Place). See the [PCB ordering guide](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards) for step-by-step instructions.
 
 ### Power supply
-The contoller board is meant to be used with a [Mean Well GST220A24-R7B
-](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) power supply. The power supply can also power the freezer (most compressor automotive freezers accept 12 to 24V) via dedicated screw terminals.
+The controller board is designed to work with a [Mean Well GST220A24-R7B](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) 24 V PSU. This PSU can also power the cooler via dedicated screw terminals (most compressor coolers accept 12–24 V).
 
-### Stand-offs for LED panel mounting
-It is highly recommended to mount the LED panel to the lid of the freezer using [stand-offs](https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0225/25558529) in order to provide enough convection cooling though the back of the panel board. 
+### 3D printed enclosure and acrylic sheet
+Print the enclosure and acrylic lid from the manufacturing files in the [repository](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box). You will need **10× M3 heat-set threaded inserts**: 8 for the enclosure walls and lid, and 2 dedicated to the XT60 panel-mount connector. The acrylic lid is transparent so the OLED is visible without opening the box.
 
----
-## Key Features
+> **Adapting to a different freezer:** The enclosure design can be modified to re-route cable exits to whichever sides suit your freezer geometry. The acrylic lid can also be modified to rotate the OLED display orientation if needed. Both source files are in the repository.
 
-### Precision UV LED Control
+### Panel-mount components (fitted to the enclosure)
+| Component | Part | Link |
+|-----------|------|------|
+| XT60 panel-mount female connector (freezer power) | — | [Amazon](https://www.amazon.co.uk/dp/B0DBV3KZRX) |
+| Panel-mount PSU connector | Kycon KPJX-PM-4S-S | [Digikey](https://www.digikey.co.uk/en/products/detail/kycon-inc/KPJX-PM-4S-S/9990082) |
+| Panel-mount power switch | — | — |
+| Spade connectors (for power switch wiring) | RS 208-2464 | [RS Components](https://uk.rs-online.com/web/p/spade-connectors/2082464) |
 
-| Specification | Value |
-|---------------|-------|
-| Control Resolution | 0-100% in 5% increments |
-| PWM Frequency | 120 Hz |
-| PWM Resolution | 10-bit (1024 levels) |
-| Interface | Rotary encoder with push-button |
-| Response | Real-time adjustment, <10ms latency |
+### LED panel mounting
+[Adhesive PCB spacers](https://www.digikey.co.uk/en/products/detail/essentra-components/CBABS015A/8030527) — used to fix the LED panel to the inside of the freezer lid with no drilling required.
 
-The system drives a 120-element UV LED array through dedicated constant-current drivers (AL5809), ensuring uniform illumination intensity across the treatment area. PWM modulation enables fine-grained intensity control while maintaining spectral consistency.
+### Wiring components
+- Ferrule crimping tool + assorted ferrules (strongly recommended for all screw terminal connections)
+- Hook-up wire, minimum **22 AWG** for all connections between panel-mount components and the PCB. Example: [RS 1805910](https://uk.rs-online.com/web/p/hook-up-wire/1805910)
 
----
+### I2C peripherals
+| Component | Link |
+|-----------|------|
+| Adafruit I2C QT Rotary Encoder with NeoPixel | [Adafruit 4991 / Digikey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4991/14302511) |
+| 0.96" OLED display (SSD1306 I2C, 128×64) | [Adafruit 938 / Digikey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/938/5774238) |
+| Magnetic door switch | [Adafruit 375 / Digikey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/375/6691113) |
+| STEMMA QT cable 10 cm (PCB → OLED) | [Adafruit 4210 / Digikey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4210/10230021) |
+| STEMMA QT cable 5 cm (OLED → encoder) | [Adafruit 4399 / Digikey](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/4399/10824268) |
 
-### Automatic Safety Interlock
-
-| Parameter | Value |
-|-----------|-------|
-| Sensor | VL53L0X Time-of-Flight |
-| Range | 0-1000 mm |
-| Threshold | 1000 mm (configurable) |
-| Response | Immediate LED shutoff |
-| Recovery | Automatic when door closes |
-
-A proximity-based door interlock automatically disables UV output when the chamber door is opened. The VL53L0X ToF sensor provides reliable detection independent of ambient lighting conditions. When the door closes, UV output resumes at the previously configured intensity level.
-
----
-
-### Multi-Channel Temperature Monitoring
-
-| Channel | Interface | Temperature Range |
-|---------|-----------|-------------------|
-| T1 | MAX31855 (K-type thermocouple) | -200 to +1350 C |
-| T2 | MAX31855 (K-type thermocouple) | -200 to +1350 C |
-| T3 | MAX31855 (K-type thermocouple) | -200 to +1350 C |
-
-Three independent thermocouple channels enable simultaneous monitoring of sample, chamber, and environmental temperatures. Hardware SPI communication ensures reliable readings even in electrically noisy environments. Built-in filtering rejects transient errors and sensor faults.
+### Other
+- Three K-type thermocouple probes with bare wire ends (connected directly to screw terminals on the PCB)
+- MicroSD card (FAT32 formatted)
+- Ribbon cable, 30 cm ([Amazon](https://www.amazon.co.uk/dp/B0GFVGLCDG))
 
 ---
 
-### Integrated Data Logging
+## Manufacturing
 
-| Feature | Specification |
-|---------|---------------|
-| Storage | MicroSD card (FAT32) |
-| Format | CSV with ISO timestamps |
-| Interval | 1 minute |
-| Recorded Parameters | Time, PWM%, Temperatures (x3), Distance, Door state |
-| Hot-swap | Supported with safe eject |
+### PCBs
+Order the assembled PCBs as described in the [What to order](#what-to-order) section above. The **controller board** and **LED panel board** are manufactured as two separate PCBs.
 
-All operational parameters are logged to removable SD storage for post-experiment analysis and protocol documentation. The system supports hot-insertion of SD cards and performs continuous health monitoring during active logging sessions to prevent data corruption.
+### 3D printed enclosure
+Print the enclosure body from the [manufacturing files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box) on any FDM printer.
 
-**Sample Log Entry:**
-```
-timestamp,pwm,enabled,T1_C,T2_C,T3_C,Dist_mm,Door
-2025-01-13 14:32:00,75,1,-196.2,-194.8,22.5,45,CLOSED
-```
+### Acrylic plate
+Cut the acrylic plate on a laser cutter using the [manufacturing files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box).
+
+> **Optional finishing:** The reference build uses laser engraving to add two touches. The **top surface** has labels engraved next to each connector hole and wire entry point for easy identification. The **bottom surface** is fully engraved except for a clear window over the OLED — this gives the plate a frosted appearance, hides the internal components, and makes the OLED stand out cleanly. Both are cosmetic; a plain-cut plate works fine if you don't have access to a laser engraver.
 
 ---
 
-### Web-Based Monitoring Interface
+## Assembly guide
 
-| Parameter | Value |
-|-----------|-------|
-| Connectivity | WiFi Access Point |
-| Network SSID | `PLT_Box` |
-| Hostname | `pltbox.local` (mDNS) |
-| Protocol | HTTP |
-| Update Rate | 1 Hz |
+### Step 1 — Prepare the 3D printed enclosure
 
-Connect any WiFi-enabled device to access real-time monitoring via the built-in web interface. Live trend plots display PWM output, distance readings, and all three temperature channels. Time synchronization from the connected device ensures accurate log timestamps.
+> [IMAGE: Enclosure with threaded inserts being pressed in]
 
-**Web Interface Features:**
-- Real-time value display with status indicators
-- Rolling trend charts (60-point history)
-- One-click time synchronization
-- Door open/close status indication
-- Mobile-responsive layout
+1. Press **10× M3 heat-set threaded inserts** into the recesses using a soldering iron: 8 for the enclosure walls and acrylic plate mounting points, and 2 for the XT60 connector.
+3. Fit the panel-mount components into their cutouts on the enclosure:
+   - **PSU connector** ([Kycon KPJX-PM-4S-S](https://www.digikey.co.uk/en/products/detail/kycon-inc/KPJX-PM-4S-S/9990082)) — solder wires to the connector pins before fitting; secure with **M2.5×? mm screws** *(length TBC)*.
+   - **Power switch** — snaps into its cutout. Wire it up after mounting using [spade connectors](https://uk.rs-online.com/web/p/spade-connectors/2082464) (RS 208-2464).
+   - **XT60 panel-mount female connector** ([Amazon](https://www.amazon.co.uk/dp/B0DBV3KZRX)) — solder wires to the connector before fitting; secure into the 2 dedicated heat-set inserts with **countersunk M3×? mm screws** *(length TBC)*.
 
----
+> [IMAGE: Enclosure with panel-mount components fitted]
 
-### Local Display
+> **Tip:** For the PSU and XT60 connectors, solder and tin the wires before fitting — access becomes difficult once they are locked in. The power switch is the exception: snap it in first, then attach the spade connectors. Use ferrules on all wire ends going into screw terminals, and minimum 22 AWG wire throughout.
 
-| Display | 0.96" OLED (128x64 pixels) |
-|---------|----------------------------|
-| Interface | I2C @ 100 kHz |
-| Update Rate | 1 Hz minimum |
-| Shown Parameters | PWM%, T1/T2/T3, Distance, Door state, Time |
+> **Adapting to a different freezer:** The enclosure cable exits can be repositioned in the 3D model to suit your freezer geometry. The acrylic lid can also be modified to rotate the OLED display orientation. Source files are in the repository.
 
-The integrated OLED display provides at-a-glance system status without requiring network connectivity. A distinctive "R" badge indicates active recording to SD card.
+### Step 2 — Mount the LED panel inside the freezer
 
----
+> [IMAGE: LED panel with adhesive spacers attached to the back]
 
-## Hardware Architecture
+1. Attach [adhesive PCB spacers](https://www.digikey.co.uk/en/products/detail/essentra-components/CBABS015A/8030527) to the back (non-LED side) of the LED panel. These lift the board off the surface and allow air circulation.
+2. Clean and dry the inside surface of the freezer lid. Peel the spacer adhesive and press the LED panel firmly onto the lid, LEDs facing downward into the chamber. Hold in place for a minute to allow the adhesive to set.
+3. Fit the **magnetic door switch**: fix the sensor half to the freezer body and the magnet to the lid, at a position where they align when the lid is closed. Route the sensor cable out of the freezer.
+4. Attach the **enclosure** (containing the controller PCB) to the top of the freezer lid using strips of [double-sided foam tape](https://www.accu.co.uk/double-sided-foam-tape/768139-HDSFT-10-12-PE-BL). Use enough strips to accommodate the surface texture of the lid.
 
-### Core Components
+> **Important — ribbon cable alignment:** Before fixing the enclosure permanently, position it so that the controller PCB (on top of the lid) sits directly above the LED panel PCB (on the underside of the lid). The 30 cm ribbon cable connecting them should have some slack but must not be under tension or sharply bent. Adjust the enclosure position before the foam tape sets.
 
-For full component details, see the [Bill of Materials (BOM)](../../blob/main/documentation/UV%20CryoCooler/Electronics/Manufacturing%20Files/BOM.csv).
+> [IMAGE: LED panel mounted on freezer lid interior; enclosure taped to lid top; door switch fitted]
 
-| Component | Part Number | Function |
-|-----------|-------------|----------|
-| Microcontroller | ESP32-WROOM-32D (16MB) | System control, WiFi AP |
-| Thermocouple Interface | MAX31855KASA+T (x3) | K-type cold-junction compensated |
-| Distance Sensor | VL53L0CXV0DH/1 | Time-of-flight ranging |
-| OLED Display | 0.96" I2C | Local status display |
-| Gate Driver | MCP1416T-E/OT (x2) | MOSFET drive |
-| Power MOSFET | IRFH8318TRPBF (x2) | LED array switching |
-| LED Driver | AL5809-150P1-7 (x20) | Constant current (150mA) |
-| USB-Serial | CP2104-F03-GM | Programming and debug |
-| Voltage Regulator | K7805M-1000R3 | 5V/1A DC-DC |
-| LDO Regulator | AP7365-33WG-7 | 3.3V for ESP32 |
+### Step 3 — Assemble the enclosure
 
-### LED Array
+> [IMAGE: Controller board with ribbon cable and STEMMA connections]
 
-| Parameter | Value |
-|-----------|-------|
-| LED Type | NTD3528U1 UV LED |
-| Quantity | 120 elements |
-| Driver | AL5809 constant-current |
-| Configuration | 20 channels, 6 LEDs per channel |
+1. Connect the [30 cm ribbon cable](https://www.amazon.co.uk/dp/B0GFVGLCDG) between the LED panel and the controller board.
+2. Place the controller PCB into the 3D printed enclosure and secure it with **4× M3×6 mm screws** into the threaded inserts.
+3. Mount the **OLED** and **rotary encoder** boards onto the acrylic plate with M2.5 screws — orientation is screw → acrylic plate → board → nut:
+   - OLED: **M2.5×A mm** screws + nuts *(length TBC)*
+   - Encoder: **M2.5×B mm** screws + nuts *(length TBC)*
+4. Connect the **I2C chain** using STEMMA QT cables:
+   - **10 cm cable** from the STEMMA QT connector on the PCB to the OLED display.
+   - **5 cm cable** from the OLED to the rotary encoder.
+5. Secure the acrylic plate onto the enclosure with **4× M3×8 mm button-head screws**. The OLED should be visible through the clear plate.
 
----
+### Step 4 — Wiring
 
-## Electrical Specifications
+> [IMAGE: Controller board screw terminals with labelled wires]
 
-### Power
+Crimp a ferrule onto every wire end before inserting it into a screw terminal. This prevents stray strands and makes connections more reliable.
 
-| Parameter | Value |
-|-----------|-------|
-| Input Voltage | 12V DC nominal |
-| Input Connector | 2.1mm barrel jack (KPJX-4S-S) |
-| System Consumption | <500mA (LEDs off) |
-| Peak Consumption | ~3.5A (full UV output) |
+1. **PSU (24 V input):** Run wires from the panel-mount PSU connector to the corresponding screw terminals on the controller board.
 
-### Communication Interfaces
+2. **Power switch:** Wire the panel-mount switch in series with the 24 V supply line to the board, using the screw terminals. The switch cuts all power to the controller PCB when off.
 
-| Bus | Pins | Devices |
-|-----|------|---------|
-| I2C | SDA=GPIO23, SCL=GPIO22 | OLED (0x3C), VL53L0X (0x29) |
-| SPI | SCK=GPIO5, MISO=GPIO19, MOSI=GPIO18 | MAX31855 x3, SD Card |
-| PWM | GPIO32 | LED driver modulation |
+3. **Freezer power (XT60):** Cut the original car-power connector off the freezer's DC cable. Solder the cable directly to an [XT60 male plug](https://www.amazon.co.uk/dp/B0DBV3KZRX). The panel-mount XT60 female on the enclosure then connects via wires to the cooler screw terminals on the board. This allows the controller to switch the freezer on/off via GPIO33.
 
-### Chip Select Assignments
+4. **Magnetic door switch:** Route the switch cable to the enclosure and connect the two wires to the door-switch screw terminals on the board. Polarity does not matter for the normally-closed switch.
 
-| Device | CS Pin |
-|--------|--------|
-| Thermocouple 1 | GPIO16 |
-| Thermocouple 2 | GPIO17 |
-| Thermocouple 3 | GPIO2 |
-| SD Card | GPIO4 |
+5. **Thermocouples:** Connect up to three K-type probes (bare wire ends) directly into the thermocouple screw terminals on the PCB (T1, T2, T3). Suggested placement: one near the sample, one near the LED panel, one for ambient reference.
 
-### Encoder Interface
+> [IMAGE: Fully wired enclosure before lid is closed]
 
-| Signal | GPIO | Notes |
-|--------|------|-------|
-| Channel A | GPIO35 | Interrupt-driven, external pull-up |
-| Channel B | GPIO34 | Interrupt-driven, external pull-up |
-| Button | GPIO14 | Internal pull-up, toggles logging |
+> **Secure all cables on the door.** The ribbon cable and thermocouple wires run across a moving surface and can be damaged by repeated opening and closing of the lid. Once wiring is complete, route them flat against the door and fix them in place with tape — electrical tape works well, but any tape that holds securely is fine. Make sure there is enough slack for the lid to open fully without pulling on any connection.
 
----
+### Step 5 — Flash the firmware
 
-## Firmware
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software) (2.x recommended) and add ESP32 board support:
+   - Go to **File → Preferences** and add this URL to *Additional Boards Manager URLs*:
+     ```
+     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+     ```
+   - Open **Tools → Board → Boards Manager**, search for `esp32`, and install **esp32 by Espressif Systems** (version 3.x).
 
-The complete firmware source is available at: [UV_Cryo_V5_20.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware/UV_Cryo_V5_20.ino)
+2. Install the required libraries via **Tools → Manage Libraries**:
 
-| Property | Value |
-|----------|-------|
-| Platform | ESP32 Arduino Core v3.x |
-| IDE Compatibility | Arduino IDE, PlatformIO |
-| Current Version | V5.20 |
+   | Library | Purpose |
+   |---------|---------|
+   | Adafruit GFX Library | Graphics primitives |
+   | Adafruit SSD1306 | OLED display driver |
+   | Adafruit seesaw Library | I2C rotary encoder |
+   | Adafruit MAX31855 library | Thermocouple interface |
+   | SD (built-in) | SD card file system |
+   | WiFi, WebServer, ESPmDNS (built-in) | Networking |
 
-### Required Libraries
+3. Download the firmware from the repository:
+   [UV_Cryo_V6.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware)
 
-| Library | Purpose |
-|---------|---------|
-| Adafruit_GFX | Graphics primitives |
-| Adafruit_SSD1306 | OLED display driver |
-| Adafruit_VL53L0X | ToF distance sensor |
-| Adafruit_MAX31855 | Thermocouple interface |
-| SD | SD card file system |
-| WiFi | ESP32 WiFi stack |
-| WebServer | HTTP server |
-| ESPmDNS | mDNS hostname resolution |
+> ⚠️ **Close the freezer lid before flashing.** The door switch is wired to GPIO12, which is a strapping pin on the ESP32. If GPIO12 is HIGH (door open) at boot, the ESP32 selects the wrong flash voltage and will fail to start. Always ensure the lid is closed — and the magnetic switch engaged — before connecting USB or pressing Upload.
+
+4. Connect the controller board to your computer via USB (the CP2104 USB-serial chip is on-board). Select:
+   - **Board:** `ESP32 Dev Module` — from the **Espressif** package installed above. Do **not** use an Adafruit ESP32 board definition; those target different hardware and can cause upload or runtime issues.
+   - **Flash Size:** `16MB` (matches the ESP32-WROOM-32D on the PCB)
+   - **Partition Scheme:** `Default 4MB with spiffs` (or `Huge APP` if you get a "sketch too large" error)
+   - **Upload Speed:** `921600`
+   - **Port:** the COM/tty port that appears when you plug in the board
+
+   > **Note on compile time:** The first compile is slow (2–5 min) because the WiFi/networking stack is large — this is normal. Subsequent compiles are much faster as Arduino caches unchanged files. Make sure the cache is enabled under **File → Preferences → "Compiler warnings"** (the cache folder should be set).
+
+5. Click **Upload**. Once complete, open the Serial Monitor (115200 baud) to verify boot messages.
+
+6. On first boot, the OLED will prompt you to set the startup time — see [Power-on](#power-on) below.
 
 ---
 
-## Mechanical
+## Using the PLT Box
 
-| Parameter | Value |
-|-----------|-------|
-| PCB Layers | 2 |
-| Mounting | 6x M3 mounting holes |
-| Thermocouple Connectors | DB125-2.54-2P (x3) |
-| LED Connections | FPC 6-pin (x2) |
-| Cooler Connection | XY103-5.0-2P screw terminal |
+### Power-on
 
-For PCB fabrication, see [Gerber Files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files).
+> ⚠️ **Always close the freezer lid before switching on.** The door switch is connected to GPIO12, an ESP32 strapping pin. If the lid is open (GPIO12 HIGH) when power is applied, the ESP32 will boot incorrectly. This applies every time the system is powered on.
 
----
+1. Insert a FAT32-formatted MicroSD card into the slot on the controller board.
+2. Connect the 24 V PSU.
+3. Turn the power switch on. The cooler will start and the OLED will display the startup time setup screen.
+4. Use the rotary encoder to set the current date and time — rotate to change each field, press to confirm. The clock has no battery backup, so this is required on every power-on for accurate log file timestamps. Time is also synced automatically once a device connects to the web interface.
 
-## Operating Modes
+### Adjusting UV intensity
 
-### Normal Operation
+Rotate the encoder knob to set UV output from 0–100% in 5% steps. The encoder's NeoPixel glows **blue** when UV is active and **red** when output is off (door open or set to 0%).
 
-1. Power on via 12V DC input
-2. Connect to `PLT_Box` WiFi network (password: see device label)
-3. Navigate to `http://pltbox.local` or device IP
-4. Adjust UV intensity via rotary encoder
-5. Monitor temperatures and logging status on OLED or web interface
+The lid interlock automatically cuts UV whenever the lid is opened, and restores the previous level when it is closed.
 
-### Data Logging
+### Data logging
 
-1. Insert FAT32-formatted MicroSD card
-2. Press encoder button to start logging
-3. "R" badge appears on OLED display
-4. Data logged every 60 seconds
-5. Press encoder button again to stop
-6. Wait for file close before removing card
+1. Press the encoder button to **start logging**. The OLED shows `LOG` in the SD field.
+2. A CSV file is created on the SD card (named by timestamp if the clock is set, otherwise `LOG_XXXX.CSV`) and updated every 60 seconds.
+3. Press the button again to **stop logging**. Wait for the OLED to update before removing the card.
 
-### Safety Interlock Behavior
+Log columns: `timestamp, pwm, enabled, T1_C, T2_C, T3_C, Door`
 
-| Door State | Distance | UV Output |
-|------------|----------|-----------|
-| Closed | <1000 mm | Active (user-set level) |
-| Open | >=1000 mm | Forced OFF (0%) |
-| Closing | Transition | Restores previous level |
+### Web interface
+
+Connect to the WiFi access point broadcast by the board:
+- **SSID:** `PltBox`
+- **Password:** `PltBox!`
+
+Open a browser and navigate to **http://cryoUV.local** (or the IP shown in the Serial Monitor). The dashboard shows live temperatures, UV output level, and door state, and syncs the clock automatically.
 
 ---
 
-## Applications
+## Resources
 
-- Controlled temperature drop from 4°C to -20°C for PLT protocols
-- Hold at -20°C during resin infiltration
-- UV polymerisation of resins at -20°C
-- Full data logging
-
----
-
-## Document Information
-
-| | |
-|---|---|
-| System | PLT Box Control System |
-| Hardware Version | V2 |
-| Firmware Version | V5.20 |
-| Document Date | January 2025 |
-| Team | VP-CLEM-Kit |
+| Resource | Link |
+|----------|------|
+| Firmware source | [UV_Cryo_V6.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware) |
+| Manufacturing files | [BOM, Gerbers, Pick & Place](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) |
+| EDA project | [EasyEDA schematic & PCB](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/EDA) |
+| PCB ordering guide | [Wiki: Ordering assembled PCBs](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards) |
+| Technical reference | [Pin assignments, electrical specs, component list](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/PLT-Box-Technical-Reference) |
 
 ---
 
 <div align="center">
 
-**Francis Crick Institute**
-
-*Research. Discovery. Innovation.*
+**Francis Crick Institute** — *Research. Discovery. Innovation.*
 
 </div>
-
-

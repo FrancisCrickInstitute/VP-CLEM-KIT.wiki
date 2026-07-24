@@ -18,13 +18,7 @@ This guide walks through the complete process of ordering fully assembled PLT Bo
 
 ## Official JLCPCB Resources
 
-For additional guidance, refer to these official resources:
-
-| Resource | Description |
-|----------|-------------|
-| [How to Place a PCBA Order](https://jlcpcb.com/help/article/how-do-i-place-a-pcba-order) | Official JLCPCB ordering tutorial |
-| [PCB Assembly FAQs](https://jlcpcb.com/help/article/pcb-assembly-faqs) | Common questions and answers |
-| [Component Orientation Fix Guide](https://github.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix) | Troubleshooting rotation issues |
+For additional guidance, refer to these official resources: [How to Place a PCBA Order](https://jlcpcb.com/help/article/how-do-i-place-a-pcba-order) 
 
 ---
 
@@ -43,8 +37,7 @@ If you already have an account, skip to Step 2.
 ## Step 2: Start a New Order
 
 1. Go to [https://jlcpcb.com](https://jlcpcb.com)
-2. Click the **Order now** button, or
-3. Click **Instant Quote** in the navigation menu
+2. Click the **Get Instant Quote** or **Order Now** button.
 
 ---
 
@@ -55,47 +48,16 @@ If you already have an account, skip to Step 2.
 3. Select `Gerbers.zip` from your downloaded files
 4. Wait for the upload and processing to complete (10-30 seconds)
 
-Once uploaded, JLCPCB will automatically detect:
-- Board dimensions
-- Number of layers
-- Drill hole count
-
-> **Verification:** Confirm the detected board dimensions match approximately 100mm x 80mm (or your expected dimensions). If significantly different, the wrong file may have been uploaded.
-
 ---
 
 ## Step 4: Configure PCB Specifications
 
-Review and adjust the PCB fabrication settings. For the PLT Box, use these recommended settings:
+PCB fabrication settings can be kept as default for ordering the PLT Box PCBs.
+Note: PCB quantity has a minimum of 5.
 
-### Basic Settings
+![PCB specifications](https://placehold.co/600x400?text=PCB+Specs "PCB specifications for ordering PLT Box PCBs.")
 
-| Parameter | Recommended Value | Notes |
-|-----------|-------------------|-------|
-| Base Material | FR-4 | Standard fibreglass laminate |
-| Layers | 2 | Auto-detected from Gerber |
-| Dimensions | Auto-detected | Verify matches expected size |
-| PCB Qty | 5 (minimum) | Adjust based on your needs |
-| Product Type | Industrial/Consumer | Select as appropriate |
-
-### Board Specifications
-
-| Parameter | Recommended Value | Notes |
-|-----------|-------------------|-------|
-| PCB Thickness | 1.6 mm | Standard thickness |
-| PCB Color | Green | Fastest production; other colours available |
-| Silkscreen | White | Standard for green boards |
-| Surface Finish | HASL (with lead) | Cost-effective; LeadFree HASL or ENIG for RoHS |
-| Outer Copper Weight | 1 oz | Standard for most designs |
-| Via Covering | Tented | Protects vias with solder mask |
-
-### Advanced Options (Optional)
-
-| Parameter | Recommended Value | Notes |
-|-----------|-------------------|-------|
-| Confirm Production File | Yes | Recommended for first order |
-| Remove Order Number | Specify a location | Or select "Yes" for clean board |
-| Flying Probe Test | Fully Test | Default, ensures connectivity |
+**Figure 1.** PCB specifications for ordering PLT Box PCBs.
 
 ---
 
@@ -107,31 +69,24 @@ This is the critical step for ordering assembled boards.
 2. Toggle the switch to **Enable** SMT Assembly
 3. The page will expand to show assembly options
 
-![JLCPCB SMT Assembly Options - Toggle switch and assembly configuration settings](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20JLCPCB%20steps.png)
 
-*Image: JLCPCB SMT Assembly options panel showing assembly type selection, side selection, and quantity settings.*
 
 ### Assembly Settings
 
-| Parameter | Recommended Value | Notes |
-|-----------|-------------------|-------|
-| PCBA Type | Economic | Standard assembly service |
-| Assembly Side | Top Side | PLT Box has components on top only |
-| PCBA Qty | Match PCB Qty | Number of boards to assemble |
-| Tooling Holes | Added by Customer | Or "Added by JLCPCB" if not in design |
-| Confirm Parts Placement | Yes | Review before production |
+PCB assembly settings can be kept as default for ordering the PLT Box PCBs.
+Note: PCB assembly quantity has a minimum of 2.
 
-> **Important:** If your design has components on both sides, select "Both Sides" but note this increases cost and lead time.
+
+![SMT Assembly options](https://placehold.co/600x400?text=Assembly+Options "SMT Assembly options.")
+
+**Figure 2.** JLCPCB SMT Assembly options panel showing assembly type selection, side selection, and quantity settings.
 
 ---
 
 ## Step 6: Upload BOM and Pick & Place Files
 
-After enabling assembly, you will see upload fields for BOM and placement data.
+After enabling assembly, click on the **Next** button. You will see top and bottom view of the PCB. After clicking on the **Next** button again, you can upload fields for BOM and placement data.
 
-![JLCPCB File Upload Interface - BOM and CPL upload buttons](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20JLCPCB%20files.png)
-
-*Image: JLCPCB interface showing the Add BOM File and Add CPL File buttons.*
 
 ### Upload BOM File
 
@@ -145,13 +100,15 @@ After enabling assembly, you will see upload fields for BOM and placement data.
 2. Select `PickAndPlace.csv` from your downloaded files
 3. Wait for processing
 
-![JLCPCB BOM and CPL Upload Complete - Files successfully uploaded](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20JLCPCB%20files1.png)
+![BOM and CPL files uploaded](https://placehold.co/600x400?text=Files+uploaded "BOM and CPL files uploaded.")
 
-*Image: JLCPCB interface after BOM and CPL files have been successfully uploaded.*
+**Figure 3.**: JLCPCB interface after BOM and CPL files have been successfully uploaded.*
 
-> **File Format Note:** JLCPCB accepts CSV files exported from EasyEDA/LCEDA. If you encounter format errors, check that the column headers match JLCPCB's expected format:
-> - BOM: `Comment`, `Designator`, `Footprint`, `LCSC Part #`
-> - CPL: `Designator`, `Mid X`, `Mid Y`, `Layer`, `Rotation`
+Note: 
+
+![Encoder error](https://placehold.co/600x400?text=Encoder+error "Encoder error.")
+
+**Figure 4.** Error related to the ROT_ENC. Click on *Continue*.
 
 ---
 
@@ -164,9 +121,9 @@ JLCPCB will attempt to match your BOM entries to their parts inventory (LCSC).
 1. Click **Next** or scroll to the parts matching section
 2. Review each component row
 
-![JLCPCB Parts Confirmation - Component matching and verification interface](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20JLCPCB%20parts%20confirmation.png)
+![Parts confirmation](https://placehold.co/600x400?text=Parts+confirmation "Parts confirmation.")
 
-*Image: JLCPCB parts confirmation screen showing matched components, stock status, and pricing information.*
+**Figure 5.** JLCPCB parts confirmation screen showing matched components, stock status, and pricing information.
 
 ### Understanding the Status Indicators
 
@@ -184,16 +141,24 @@ For any parts showing errors:
 
 1. Click the part row to expand options
 2. Use the **Search** function to find alternatives
-3. Or enter a valid LCSC part number directly
 
-### Basic vs Extended Parts
+![Parts selection](https://placehold.co/600x400?text=Parts+selection"Parts selection.")
 
-| Part Type | Description | Cost Impact |
-|-----------|-------------|-------------|
-| Basic Parts | Common components pre-loaded on JLCPCB machines | No additional fee |
-| Extended Parts | Less common parts requiring manual setup | +$3 per extended part type |
+**Figure 6.** Search Parts page showing a matching part. Click on **Select**.
 
-> **Cost Tip:** The PLT Box BOM uses mostly Basic Parts where possible. If costs are a concern, check if Extended Parts have Basic Part alternatives with similar specifications.
+Notes:
+- The *microUSBFemale* components requires a special component fee. Tick **Select** to acknowledge.
+- It is recommended to pre-order the UV leds in advance as they are rarely in stock. The components will then be sourced from **My Parts** when ordering the PCB.
+
+![Parts pre-order](https://placehold.co/600x400?text=Parts+pre-order"Parts pre-order.")
+
+**Figure 6.** [UV led orderign page](https://jlcpcb.com/partdetail/8503455-NTD3528U1/C7464740). Click on **Pre-order**.*
+
+
+![Pre-ordered parts selection](https://placehold.co/600x400?text=Pre-ordered+arts+selection "Pre-ordered parts selection.")
+
+**Figure 7.** Bill of Material page showing the UV leds sources from **My Parts**.*
+
 
 ---
 
@@ -207,38 +172,19 @@ After BOM confirmation, JLCPCB displays a visual placement preview.
 2. Examine the board rendering showing component positions
 3. Verify components appear in correct locations and orientations
 
-![JLCPCB Component Placement and Orientation Review - Visual placement verification](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20JLCPCB%20orientation%20and%20position.png)
+![Placement preview](https://placehold.co/600x400?text=Placement+preview "Placement preview.")
 
-*Image: JLCPCB placement preview showing component positions and orientations on the PCB. Use this view to verify correct placement before production.*
-
-### Check for Issues
-
-Look for:
-- **Rotated components** - ICs, connectors, or polarised parts facing wrong direction
-- **Offset components** - Parts not centred on their pads
-- **Missing components** - Parts that should appear but do not
-
-### Correcting Rotation Issues
-
-If a component appears rotated incorrectly:
-
-1. Click on the component in the preview
-2. Adjust the rotation value (0, 90, 180, 270 degrees)
-3. Or edit the CPL file and re-upload
-
-> **Common Issue:** EasyEDA and JLCPCB sometimes have different rotation conventions. ICs and connectors are most commonly affected. Always verify IC pin 1 orientation. For detailed guidance on fixing rotation issues, see the [JLCPCB Component Orientation Fix Guide](https://github.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix).
+**Figure 8.** JLCPCB placement preview showing component positions and orientations on the PCB. Use this view to verify correct placement before production.
 
 ---
 
 ## Step 9: Review Order Summary and Assembly Preview
 
-Before checkout, review the complete order summary and final assembly preview.
+Before checkout, review the complete order summary.
 
-### Final Assembly Preview
+![Order Summary](https://placehold.co/600x400?text=Order+ummary "Order Summary.")
 
-![JLCPCB Final Assembly Preview - Completed board rendering](https://raw.githubusercontent.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix/main/rootImages/SMT%20Assembly%20results.png)
-
-*Image: JLCPCB final assembly preview showing how the completed board will appear with all components placed.*
+**Figure 9.** Order Summary.*
 
 ### Cost Breakdown
 
@@ -248,18 +194,10 @@ The summary shows:
 - Component costs (from LCSC inventory)
 - Setup fees (if Extended Parts used)
 
-### PLT Box Typical Costs (Approximate)
+### Product description
 
-| Item | Typical Cost (5 boards) |
-|------|-------------------------|
-| PCB Fabrication | $2-8 |
-| SMT Assembly | $8-15 |
-| Components | $30-60 |
-| Extended Parts Setup | $0-15 |
-| **Subtotal** | **$40-100** |
-| Shipping | Varies by method |
-
-> **Note:** Costs vary based on current component pricing, quantity, and selected options. The above are estimates only.
+Select the product description as follows:
+Research\Education > Development Board
 
 ---
 
@@ -268,25 +206,19 @@ The summary shows:
 ### Save to Cart
 
 1. Click **Save to Cart** to add the order
-2. You can continue adding other projects or proceed to checkout
+2. You can start this guide again for adding the other PCB.
 
 ### Review Cart
 
-1. Click the **Cart** icon in the top navigation
-2. Verify all items and quantities are correct
+1. Click the **Cart** icon in the top navigation.
+2. Tick all the PCBs to be orders.
+3. Verify all items and quantities are correct.
 
 ### Checkout Process
 
-1. Click **Checkout** or **Secure Checkout**
+1. Click **Secure Checkout**
 2. Confirm or enter shipping address
-3. Select shipping method:
-
-| Shipping Method | Typical Time | Cost |
-|-----------------|--------------|------|
-| Global Standard Direct Line | 7-15 days | $5-15 |
-| DHL Express | 3-7 days | $20-40 |
-| FedEx | 3-7 days | $25-45 |
-
+3. Select shipping method
 4. Select payment method (PayPal, Credit Card, etc.)
 5. Review final total
 6. Click **Pay** to complete the order
@@ -315,67 +247,13 @@ If you selected "Confirm Production File", JLCPCB may email you to approve the G
 
 ---
 
-## Troubleshooting Common Issues
-
-### Gerber Upload Errors
-
-| Error | Solution |
-|-------|----------|
-| "Invalid Gerber file" | Ensure you uploaded the ZIP file, not individual Gerber files |
-| "No board outline found" | Check that the Gerber export included the board edge layer |
-| "Drill file missing" | Re-export Gerbers ensuring Excellon drill files are included |
-
-### BOM Matching Problems
-
-| Issue | Solution |
-|-------|----------|
-| Many "Part Not Found" errors | Verify LCSC part numbers are correct in source BOM |
-| "Inventory Shortage" | Order soon, or find alternative parts |
-| Extended Part fees too high | Search for Basic Part alternatives with similar specs |
-
-### Placement Issues
-
-| Issue | Solution |
-|-------|----------|
-| All components rotated 90 degrees | Coordinate system mismatch; adjust CPL file rotation column |
-| Components offset from pads | Verify EasyEDA export used correct origin point |
-| Missing components in preview | Check that component is in both BOM and CPL files |
-
-For detailed guidance on fixing component orientation issues, see the official [JLCPCB Component Orientation Fix Guide](https://github.com/JLCPCB/JLCPCB-SMT-Assembly-Components-orientation-fix) on GitHub.
-
----
-
-## After Receiving Your Boards
-
-### Inspection Checklist
-
-When your assembled boards arrive:
-
-- [ ] Verify all components are present
-- [ ] Check solder joint quality (no bridging, cold joints)
-- [ ] Verify IC orientations (pin 1 markers)
-- [ ] Inspect connector alignments
-- [ ] Look for any physical damage from shipping
-
-### First Power-Up
-
-Before applying power:
-
-1. Visual inspection complete
-2. Check for solder bridges with multimeter (continuity mode)
-3. Verify no shorts between power rails and ground
-4. Connect to bench power supply with current limit set
-5. Monitor current draw on first power-up
-
----
-
 ## Document Information
 
 | | |
 |---|---|
 | System | PLT Box Control System |
-| Guide Version | 1.1 |
-| Document Date | January 2026 |
+| Guide Version | 1.2 |
+| Document Date | July 2026 |
 | Team | CLEM-KIT |
 
 ---

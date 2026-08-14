@@ -107,7 +107,9 @@ Crimp a ferrule onto every wire end before inserting it into a screw terminal. T
 
 4. **Power switch:** Wire the panel-mount switch in series with the 24 V supply line to the board, using the screw terminals. The switch cuts all power to the controller PCB when off.
 
-5. **Freezer power (XT60):** Cut the original car-power connector off the freezer's DC cable. Solder the cable directly to an [XT60 male plug](https://www.amazon.co.uk/dp/B0DBV3KZRX). The panel-mount XT60 female on the enclosure then connects via wires to the cooler screw terminals on the board. This allows the controller to switch the freezer on/off via GPIO33.
+5. **Freezer power (XT60):** Cut the original car-power connector off the freezer's DC cable, leaving approximately **60 cm** of cable — enough to reach the enclosure with some slack. Solder the cable directly to an [XT60 male plug](https://www.amazon.co.uk/dp/B0DBV3KZRX). The panel-mount XT60 female on the enclosure then connects via wires to the cooler screw terminals on the board. This allows the controller to switch the freezer on/off via GPIO33.
+
+   > ⚠️ **Check polarity before soldering.** Identify the positive (+) and negative (−) conductors on the freezer cable (usually marked or colour-coded) and verify which pin of the XT60 plug is which before applying solder. Reversing polarity will damage the controller board.
 
 ![Freezer custom cable](images/fig4-freezer-custom-cable.png "Freezer custom cable.")
 

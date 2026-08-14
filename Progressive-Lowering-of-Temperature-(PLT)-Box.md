@@ -26,7 +26,7 @@ Order the assembled PCBs using the [Manufacturing Files](https://github.com/Fran
 The controller board is designed to work with a [Mean Well GST220A24-R7B](https://www.digikey.co.uk/en/products/detail/mean-well-usa-inc/GST220A24-R7B/7703643) 24 V PSU. This PSU can also power the cooler via dedicated screw terminals (most compressor coolers accept 12–24 V).
 
 ### 3D printed enclosure and acrylic sheet
-Print the enclosure and cut the acrylic lid using the manufacturing files in the [repository](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box). You will need **10× M3×5mm heat-set threaded inserts**: 8 for the enclosure walls and lid, and 2 dedicated to the XT60 panel-mount connector. The acrylic lid is transparent so the OLED is visible without opening the box.
+Print the enclosure and cut the acrylic lid using the manufacturing files in the [Enclosure manufacturing](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Enclosure%20manufacturing) folder. You will need **10× M3×5mm heat-set threaded inserts**: 8 for the enclosure walls and lid, and 2 dedicated to the XT60 panel-mount connector. The acrylic lid is transparent so the OLED is visible without opening the box.
 
 > **Adapting to a different freezer:** The enclosure design can be modified to re-route cable exits to whichever sides suit your freezer geometry. The acrylic lid can also be modified to rotate the OLED display orientation if needed. Both source files are in the repository.
 
@@ -67,10 +67,10 @@ Print the enclosure and cut the acrylic lid using the manufacturing files in the
 Order the assembled PCBs as described in the [What to order](#what-to-order) section above. The **controller board** and **LED panel board** are manufactured as two separate PCBs.
 
 ### 3D printed enclosure
-Print the enclosure body from the [manufacturing files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box) on any FDM printer.
+Print the enclosure body from the [PLTBox_enclosure_(3D-print).stp](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Enclosure%20manufacturing/PLTBox_enclosure_(3D-print).stp) file on any FDM printer.
 
 ### Acrylic plate
-Cut the acrylic plate on a laser cutter using the [manufacturing files](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box).
+Cut the acrylic plate on a laser cutter using the [PLTBox_enclosure_lid_(laser-cut).pdf](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Enclosure%20manufacturing/PLTBox_enclosure_lid_(laser-cut).pdf) file.
 
 > **Optional finishing:** The reference build uses laser engraving to add two touches. The **top surface** has labels engraved next to each connector hole and wire entry point for easy identification. The **bottom surface** is fully engraved except for a clear window over the OLED — this gives the plate a frosted appearance, hides the internal components, and makes the OLED stand out cleanly. Both are cosmetic; a plain-cut plate works fine if you don't have access to a laser engraver.
 
@@ -198,7 +198,7 @@ Once the door switch and thermocouples are routed, the acrylic enclosure can be 
    | WiFi, WebServer, ESPmDNS (built-in) | Networking |
 
 3. Download the firmware from the repository:
-   [UV_Cryo_V6.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware)
+   [UV_Cryo_V6-04.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Electronics/Firmware/UV_Cryo_V6-04.ino)
 
 > ⚠️ **Close the freezer lid before flashing.** The door switch is wired to GPIO12, which is a strapping pin on the ESP32. If GPIO12 is HIGH (door open) at boot, the ESP32 selects the wrong flash voltage and will fail to start. Always ensure the lid is closed — and the magnetic switch engaged — before connecting USB or pressing Upload.
 
@@ -261,9 +261,10 @@ Open a browser and navigate to **http://PLTBox.local** (or the IP shown in the S
 
 | Resource | Link |
 |----------|------|
-| Firmware source | [UV_Cryo_V6.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Firmware) |
-| Manufacturing files | [BOM, Gerbers, Pick & Place](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) |
-| EDA project | [EasyEDA schematic & PCB](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/EDA) |
+| Firmware source | [UV_Cryo_V6-04.ino](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Electronics/Firmware/UV_Cryo_V6-04.ino) |
+| PCB manufacturing files | [BOM, Gerbers, Pick & Place](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/tree/main/documentation/PLT_Box/Electronics/Manufacturing%20Files) |
+| 3D print file | [PLTBox_enclosure_(3D-print).stp](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Enclosure%20manufacturing/PLTBox_enclosure_(3D-print).stp) |
+| Laser cut file | [PLTBox_enclosure_lid_(laser-cut).pdf](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/blob/main/documentation/PLT_Box/Enclosure%20manufacturing/PLTBox_enclosure_lid_(laser-cut).pdf) |
 | PCB ordering guide | [Wiki: Ordering assembled PCBs](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/Ordering-the-assembled-Printed-Cricuit-Boards) |
 | Technical reference | [Pin assignments, electrical specs, component list](https://github.com/FrancisCrickInstitute/VP-CLEM-KIT/wiki/PLT-Box-Technical-Reference) |
 

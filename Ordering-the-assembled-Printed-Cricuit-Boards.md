@@ -55,7 +55,7 @@ If you already have an account, skip to Step 2.
 PCB fabrication settings can be kept as default for ordering the PLT Box PCBs.
 Note: PCB quantity has a minimum of 5.
 
-![PCB specifications](https://placehold.co/600x400?text=PCB+Specs "PCB specifications for ordering PLT Box PCBs.")
+![PCB specifications](images/pcb-fig1-pcb-specifications.png "PCB specifications for ordering PLT Box PCBs.")
 
 **Figure 1.** PCB specifications for ordering PLT Box PCBs.
 
@@ -77,7 +77,7 @@ PCB assembly settings can be kept as default for ordering the PLT Box PCBs.
 Note: PCB assembly quantity has a minimum of 2.
 
 
-![SMT Assembly options](https://placehold.co/600x400?text=Assembly+Options "SMT Assembly options.")
+![SMT Assembly options](images/pcb-fig2-smt-assembly-options.png "SMT Assembly options.")
 
 **Figure 2.** JLCPCB SMT Assembly options panel showing assembly type selection, side selection, and quantity settings.
 
@@ -100,13 +100,13 @@ After enabling assembly, click on the **Next** button. You will see top and bott
 2. Select `PickAndPlace.csv` from your downloaded files
 3. Wait for processing
 
-![BOM and CPL files uploaded](https://placehold.co/600x400?text=Files+uploaded "BOM and CPL files uploaded.")
+![BOM and CPL files uploaded](images/pcb-fig3-bom-cpl-uploaded.png "BOM and CPL files uploaded.")
 
-**Figure 3.**: JLCPCB interface after BOM and CPL files have been successfully uploaded.*
+**Figure 3.** JLCPCB interface after BOM and CPL files have been successfully uploaded.
 
 Note: 
 
-![Encoder error](https://placehold.co/600x400?text=Encoder+error "Encoder error.")
+![Encoder error](images/pcb-fig4-encoder-error.png "Encoder error.")
 
 **Figure 4.** Error related to the ROT_ENC. Click on *Continue*.
 
@@ -121,7 +121,7 @@ JLCPCB will attempt to match your BOM entries to their parts inventory (LCSC).
 1. Click **Next** or scroll to the parts matching section
 2. Review each component row
 
-![Parts confirmation](https://placehold.co/600x400?text=Parts+confirmation "Parts confirmation.")
+![Parts confirmation](images/pcb-fig5-parts-confirmation.png "Parts confirmation.")
 
 **Figure 5.** JLCPCB parts confirmation screen showing matched components, stock status, and pricing information.
 
@@ -142,7 +142,7 @@ For any parts showing errors:
 1. Click the part row to expand options
 2. Use the **Search** function to find alternatives
 
-![Parts selection](https://placehold.co/600x400?text=Parts+selection"Parts selection.")
+![Parts selection](images/pcb-fig6-parts-selection.png "Parts selection.")
 
 **Figure 6.** Search Parts page showing a matching part. Click on **Select**.
 
@@ -150,14 +150,14 @@ Notes:
 - The *microUSBFemale* components requires a special component fee. Tick **Select** to acknowledge.
 - It is recommended to pre-order the UV leds in advance as they are rarely in stock. The components will then be sourced from **My Parts** when ordering the PCB.
 
-![Parts pre-order](https://placehold.co/600x400?text=Parts+pre-order"Parts pre-order.")
+![Parts pre-order](images/pcb-fig7-uv-led-preorder.png "Parts pre-order.")
 
-**Figure 6.** [UV led orderign page](https://jlcpcb.com/partdetail/8503455-NTD3528U1/C7464740). Click on **Pre-order**.*
+**Figure 7.** [UV LED ordering page](https://jlcpcb.com/partdetail/8503455-NTD3528U1/C7464740). Click on **Pre-order**.
 
 
-![Pre-ordered parts selection](https://placehold.co/600x400?text=Pre-ordered+arts+selection "Pre-ordered parts selection.")
+![Pre-ordered parts selection](images/pcb-fig8-preordered-parts.png "Pre-ordered parts selection.")
 
-**Figure 7.** Bill of Material page showing the UV leds sources from **My Parts**.*
+**Figure 8.** Bill of Material page showing the UV LEDs sourced from **My Parts**.
 
 
 ---
@@ -172,9 +172,9 @@ After BOM confirmation, JLCPCB displays a visual placement preview.
 2. Examine the board rendering showing component positions
 3. Verify components appear in correct locations and orientations
 
-![Placement preview](https://placehold.co/600x400?text=Placement+preview "Placement preview.")
+![Placement preview](images/pcb-fig9-placement-preview.png "Placement preview.")
 
-**Figure 8.** JLCPCB placement preview showing component positions and orientations on the PCB. Use this view to verify correct placement before production.
+**Figure 9.** JLCPCB placement preview showing component positions and orientations on the PCB. Use this view to verify correct placement before production.
 
 ---
 
@@ -182,9 +182,9 @@ After BOM confirmation, JLCPCB displays a visual placement preview.
 
 Before checkout, review the complete order summary.
 
-![Order Summary](https://placehold.co/600x400?text=Order+ummary "Order Summary.")
+![Order Summary](images/pcb-fig10-order-summary.png "Order Summary.")
 
-**Figure 9.** Order Summary.*
+**Figure 10.** Order Summary.
 
 ### Cost Breakdown
 
@@ -211,7 +211,7 @@ Research\Education > Development Board
 ### Review Cart
 
 1. Click the **Cart** icon in the top navigation.
-2. Tick all the PCBs to be orders.
+2. Tick all the PCBs to be ordered.
 3. Verify all items and quantities are correct.
 
 ### Checkout Process

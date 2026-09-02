@@ -80,7 +80,7 @@ Cut the acrylic plate on a laser cutter using the [PLTBox_enclosure_lid_(laser-c
 
 ### Step 1 — Assemble the 3D printed enclosure
 
-1. Press **10× M3 heat-set threaded inserts** into the recesses using a soldering iron: 8 for the enclosure walls and acrylic plate mounting points, and 2 for the XT60 connector.
+1. Press **10× M3 heat-set threaded inserts** into the recesses using a soldering iron: 8 for the enclosure walls and acrylic plate mounting points, and 2 for the XT60 connector. (see [How to video](https://www.youtube.com/watch?v=P7nHyI1TwKY))
 
 ![Enclosure with threaded inserts](images/fig2-enclosure-threaded-inserts.png "Enclosure with threaded inserts.")
 
